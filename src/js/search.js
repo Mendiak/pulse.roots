@@ -4,6 +4,8 @@ import { t } from './i18n.js';
 import { debounce } from './utils.js';
 import { track } from './analytics.js';
 
+let lastTrackedSearch = null;
+
 function resetMobileList() {
   const mobileListItems = document.querySelectorAll('#mobile-genre-list li');
   mobileListItems.forEach(li => {
@@ -115,8 +117,11 @@ export function performSearch(searchTerm) {
 
   // Debounced at 300 ms by the caller, so this fires once per settled query
   // rather than once per keystroke. Mark it as a key event in GA4 to measure
-  // whether visitors actually use the tree or only read the page.
-  if (term.length >= 3) {
+  // whether visitors actually use the tree or only read the page. The guard
+  // stops the same term being counted twice when the input handler and the
+  // suggestion list both re-run the search.
+  if (term.length >= 3 && term !== lastTrackedSearch) {
+    lastTrackedSearch = term;
     track('site_search', {
       search_term: term.slice(0, 60),
       results: state.matchedNodes.length,
