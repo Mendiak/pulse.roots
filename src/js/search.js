@@ -2,6 +2,7 @@ import * as d3 from 'd3';
 import { state } from './state.js';
 import { t } from './i18n.js';
 import { escapeRegex, debounce, slugify } from './utils.js';
+import { track } from './analytics.js';
 
 function resetMobileList() {
   const mobileListItems = document.querySelectorAll('#mobile-genre-list li');
@@ -93,6 +94,16 @@ export function performSearch(searchTerm) {
   } else {
     if (searchNav) searchNav.classList.add('hidden');
     state.currentMatchIndex = -1;
+  }
+
+  // Debounced by the caller, so this fires once per settled query rather than
+  // once per keystroke. Mark it as a key event in GA4 to measure whether
+  // visitors actually use the tree or only read the page.
+  if (term.length >= 3) {
+    track('site_search', {
+      search_term: term.slice(0, 60),
+      results: state.matchedNodes.length,
+    });
   }
 }
 

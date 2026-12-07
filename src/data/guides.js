@@ -256,12 +256,12 @@ export const guides = [
     slug: 'types-of-electronic-music',
     updated: '2026-11-11',
     en: {
-      title: 'Types of Electronic Music: A Guide to 14 Families | PulseRoots',
+      title: 'Electronic Music: Types, Genres and the 14 Families | PulseRoots',
       description:
-        'What types of electronic music exist and how they relate: the 14 families of the genre tree, from techno and house to ambient, bass music and global club.',
-      h1: 'Types of electronic music: how the 14 families are organised',
+        'Electronic music explained: what it is, how its types and genres relate, and the 14 families of the genre tree, from techno and house to ambient and bass music.',
+      h1: 'Electronic music: types, genres and the 14 families',
       lead:
-        'There is no official count of electronic music genres, and any list you find will disagree with the next one. What can be done is to group styles by what they actually share: an origin, a tempo range, a set of machines and a scene. These are the 14 families PulseRoots uses, and why each one holds together.',
+        'Electronic music is music built primarily from electronic instruments and technology: synthesizers, drum machines, samplers and software. There is no official count of its genres, and any list you find will disagree with the next one. What can be done is to group styles by what they actually share: an origin, a tempo range, a set of machines and a scene. These are the 14 families PulseRoots uses, and why each one holds together.',
       updatedLabel: 'Last updated',
       timelineHeading: 'What happened',
       familiesIntro:

@@ -3,4 +3,7 @@ Allow: /
 Disallow: /pulse.roots/thanks/
 Disallow: /pulse.roots/es/thanks/
 
+# Single-file sitemap is the canonical one submitted to Search Console. The
+# index is kept in sync for tools that expect the @astrojs/sitemap layout.
+Sitemap: https://mendiak.github.io/pulse.roots/sitemap.xml
 Sitemap: https://mendiak.github.io/pulse.roots/sitemap-index.xml

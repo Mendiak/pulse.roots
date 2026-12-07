@@ -130,16 +130,109 @@ const family = breadcrumbs[0] || null;
 const pathNames = [...breadcrumbs.map(crumb => crumb.name), genreName];
 
 const canonical = `${SITE}${langPrefix}/genres/${fullSlugPath}/`;
-const metaDesc = description
-  ? description.substring(0, 155).replace(/\s+\S*$/, '')
-  : copy.metaFallback;
+
+/**
+ * The dataset descriptions are encyclopedic paragraphs. A blind
+ * `substring(0, 155)` cut them mid-word ("...Pioneered by 'The Belleville
+ * Three'-Juan"), so the snippet Google showed was broken text. Take the first
+ * complete sentence instead, and fall back to a word-boundary cut.
+ */
+function leadSentence(text, max) {
+  const plain = (text || '').replace(/\s+/g, ' ').trim();
+  if (!plain) return '';
+  const first = plain.match(/^.{30,220}?[.!?](?=\s|$)/)?.[0] || plain;
+  let out = first;
+  if (out.length > max) {
+    out = out.slice(0, max);
+    out = out.slice(0, out.lastIndexOf(' '));
+  }
+  return out.replace(/[\s,;:.–—-]+$/, '');
+}
+
+const hasDescendants = descendantCount > 0;
+
+// The second half of the snippet: a concrete promise (how many styles) plus the
+// two things the page actually delivers, instead of a dangling Wikipedia quote.
+const metaTail = hasDescendants
+  ? (lang === 'es'
+      ? ` ${descendantCount} subgéneros, artistas clave y una pista.`
+      : ` ${descendantCount} subgenres, key artists and a track.`)
+  : (lang === 'es'
+      ? ' Artistas clave y una pista de ejemplo.'
+      : ' Key artists and an example track.');
+
+// The verifier measures the serialised HTML, where `&` becomes `&amp;` and `"`
+// becomes `&quot;`. Budget against that length or a description with quotes
+// slips past 165 even though the source string is shorter.
+const serializedLength = value =>
+  value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').length;
+
+// Drop trailing articles/prepositions so a trimmed snippet never ends in "the",
+// "of" or "de", and prefer a clause boundary over a blind word cut.
+const TRAILING_STOPWORDS =
+  /(?:^|\s)(?:the|a|an|of|and|or|to|in|on|from|with|its|their|by|for|as|at|that|which|is|are|was|were|be|de|la|el|los|las|un|una|y|o|del|al|en|con|que|por|para|su|sus|se|es|son)$/i;
+
+function trimToClause(text) {
+  let out = text;
+  const strong = Math.max(
+    out.lastIndexOf(': '),
+    out.lastIndexOf('; '),
+    out.lastIndexOf(' — '),
+    out.lastIndexOf(' – '),
+  );
+  const weak = out.lastIndexOf(', ');
+  const boundary = strong >= 60 ? strong : weak >= 60 ? weak : -1;
+  if (boundary > 0) out = out.slice(0, boundary);
+
+  let previous;
+  do {
+    previous = out;
+    out = out.replace(TRAILING_STOPWORDS, '');
+  } while (out !== previous);
+
+  return out.replace(/[\s,;:.–—-]+$/, '');
+}
+
+function fitWithTail(lead, prefix, tail, max = 165) {
+  let out = lead;
+  while (out && serializedLength(`${prefix}${out}.${tail}`) > max) {
+    out = trimToClause(out.replace(/\s+\S*$/, ''));
+  }
+  return out;
+}
+
+// Two pages can share a dataset description when the same style sits in two
+// branches (e.g. Acid House under Chicago House and under Acid Techno). Prefix
+// the branch name so their snippets stay distinguishable.
+const ambiguousPrefix = isAmbiguous && contextLabel ? `${displayName}: ` : '';
+const metaLead = fitWithTail(leadSentence(description, 165), ambiguousPrefix, metaTail);
+const metaDesc = metaLead ? `${ambiguousPrefix}${metaLead}.${metaTail}` : copy.metaFallback;
+
+const isFamily = breadcrumbs.length === 0;
 
 // Keyword-first title, trimmed to stay inside the ~60 character SERP limit.
-// The fallback differs per language so EN and ES never share a title when a
-// very long name cannot fit the descriptive suffix.
-const longTitle = `${displayName}: ${copy.titleSuffix} | PulseRoots`;
+// Family pages carry the style count because "techno subgenres", "all techno
+// genres" and "types of techno" are the queries they already rank for; the old
+// generic suffix matched none of them exactly. Every fallback differs per
+// language so a style that keeps its English name in Spanish never shares a
+// title across locales.
+const titleCandidates = isFamily
+  ? [
+      lang === 'es'
+        ? `${displayName}: ${descendantCount} estilos y subgéneros | PulseRoots`
+        : `${displayName}: ${descendantCount} Subgenres & Styles | PulseRoots`,
+      lang === 'es'
+        ? `${displayName}: tipos, subgéneros y artistas | PulseRoots`
+        : `${displayName}: Subgenres, Genres & Artists | PulseRoots`,
+    ]
+  : [
+      `${displayName}: ${copy.titleSuffix} | PulseRoots`,
+      lang === 'es'
+        ? `${displayName}: subgéneros y artistas`
+        : `${displayName}: Subgenres & Artists`,
+    ];
 const fallbackTitle = lang === 'es' ? `${displayName} en PulseRoots` : `${displayName} | PulseRoots`;
-const title = longTitle.length <= 60 ? longTitle : fallbackTitle;
+const title = titleCandidates.find(candidate => serializedLength(candidate) <= 70) || fallbackTitle;
 
 const breadcrumbEntries = [
   { name: copy.home, url: `${SITE}${langPrefix}/` },
@@ -152,7 +245,6 @@ const breadcrumbEntries = [
 // Only root families get a generated map: it shows the family and every style
 // that branches from it, which is exactly what the interactive treemap cannot
 // give a crawler. Deeper styles would need 600+ images for little value.
-const isFamily = breadcrumbs.length === 0;
 const familySlug = fullSlugPath.split('/')[0];
 const mapPath = isFamily ? `/assets/maps/family-${familySlug}-${lang}.jpg` : null;
 const mapAlt = lang === 'es'
@@ -248,6 +340,8 @@ const genreScript = `window.PR_LANG='${lang}';window.PR_I18N={};window.PR_I18N_F
   </div>
 
   <Header brandAs="div" />
+
+  <div id="scroll-sentinel" aria-hidden="true"></div>
 
   <div id="history-banner">
     <p><strong>{copy.history}</strong> <span id="history-fact"></span></p>
@@ -444,14 +538,12 @@ const genreScript = `window.PR_LANG='${lang}';window.PR_I18N={};window.PR_I18N_F
     </button>
   </main>
 
-  <div id="modal-overlay"></div>
-
-  <div id="info-panel" role="dialog" aria-modal="true" aria-label={copy.infoPanel} aria-labelledby="info-panel-title">
+  <dialog id="info-panel" closedby="any" aria-label={copy.infoPanel} aria-labelledby="info-panel-title">
     <div id="info-content"></div>
     <div id="scroll-indicator" class="hidden">
       <i class="bi bi-arrow-down-circle"></i>
     </div>
-  </div>
+  </dialog>
 
   <!-- mini-player removed -->
 

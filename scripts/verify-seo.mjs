@@ -97,6 +97,7 @@ for (const page of pages.filter(p => p.isRedirect)) {
 /* ---------------------------------------------------------------- sitemap */
 const sitemapFile = path.join(DIST, 'sitemap-0.xml');
 const sitemapIndexFile = path.join(DIST, 'sitemap-index.xml');
+const singleSitemapFile = path.join(DIST, 'sitemap.xml');
 
 if (!fs.existsSync(sitemapIndexFile)) fail('sitemap-index.xml is missing');
 if (!fs.existsSync(sitemapFile)) {
@@ -105,6 +106,19 @@ if (!fs.existsSync(sitemapFile)) {
   const xml = fs.readFileSync(sitemapFile, 'utf-8');
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   const seen = new Set();
+
+  // sitemap.xml is the copy submitted to Search Console. If it ever drifts from
+  // sitemap-0.xml, Google would index a stale URL set without anyone noticing.
+  if (!fs.existsSync(singleSitemapFile)) {
+    fail('sitemap.xml is missing (run scripts/single-sitemap.mjs)');
+  } else {
+    const singleXml = fs.readFileSync(singleSitemapFile, 'utf-8');
+    if (/<sitemapindex\b/.test(singleXml)) fail('sitemap.xml is a sitemap index, expected a <urlset>');
+    const singleLocs = [...singleXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+    if (singleLocs.length !== locs.length || singleLocs.some((loc, i) => loc !== locs[i])) {
+      fail('sitemap.xml does not match sitemap-0.xml');
+    }
+  }
 
   if (locs.length === 0) fail('sitemap-0.xml has no <loc> entries');
 
@@ -295,6 +309,9 @@ if (!fs.existsSync(robotsTxt)) {
   fail('robots.txt is missing');
 } else {
   const txt = fs.readFileSync(robotsTxt, 'utf-8');
+  if (!txt.includes(`Sitemap: ${SITE}${BASE}/sitemap.xml`)) {
+    fail('robots.txt does not reference sitemap.xml');
+  }
   if (!txt.includes(`Sitemap: ${SITE}${BASE}/sitemap-index.xml`)) {
     fail('robots.txt does not reference sitemap-index.xml');
   }
