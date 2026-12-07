@@ -22,3 +22,19 @@ export function track(eventName, params = {}) {
   if (!window._gaLoaded && !hasConsent()) return;
   window.gtag('event', eventName, params);
 }
+
+/**
+ * GA4 records page_view once, when gtag loads. Because the tree opens genres by
+ * pushing history state instead of navigating, those views were invisible in
+ * Analytics. Send an explicit page_view for the pushed path.
+ */
+export function trackPageView(path, title) {
+  if (typeof window === 'undefined') return;
+  if (typeof window.gtag !== 'function') return;
+  if (!window._gaLoaded && !hasConsent()) return;
+  window.gtag('event', 'page_view', {
+    page_path: path,
+    page_title: title,
+    page_location: window.location.href,
+  });
+}

@@ -194,11 +194,15 @@ async function fetchData() {
 
 function handleUrl() {
   let genreIdentifier = null;
+  let initialRoute = false;
   const infoPanel = document.getElementById('info-panel');
 
   if (window.PR_GENRE_TO_LOAD) {
     genreIdentifier = window.PR_GENRE_TO_LOAD;
     window.PR_GENRE_TO_LOAD = null;
+    // The page was rendered by the server for this URL: its title, canonical and
+    // Open Graph tags are already correct, so the panel must not rewrite them.
+    initialRoute = true;
   } else if (window.location.pathname.includes('/genres/')) {
     const genresIndex = window.location.pathname.indexOf('/genres/');
     const pathAfterGenres = window.location.pathname.substring(genresIndex + '/genres/'.length);
@@ -223,7 +227,7 @@ function handleUrl() {
         }
         const topLevelAncestor = current.data;
         const accentColor = state.colorScale(topLevelAncestor.name || topLevelAncestor.style);
-        showInfoPanel(targetGenre, accentColor);
+        showInfoPanel(targetGenre, accentColor, { syncUrl: !initialRoute });
 
         if (state.treeRoot) {
           const genreName = targetGenre.name || targetGenre.style;

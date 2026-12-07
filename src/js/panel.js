@@ -1,6 +1,6 @@
 import { state } from './state.js';
 import { slugify, getGenrePath, truncateDescription } from './utils.js';
-import { track } from './analytics.js';
+import { track, trackPageView } from './analytics.js';
 
 const STRINGS = {
   en: {
@@ -19,9 +19,9 @@ const STRINGS = {
     buyCoffee: 'Buy me a coffee',
     reportError: 'Report an error',
     nowPlaying: 'Now Playing',
-    titleSuffix: 'Subgenres, Artists & Tracks',
+    titleSuffix: 'Subgenres & Styles',
     titleFallback: '{name} | PulseRoots',
-    homeTitle: 'Electronic Music Map & Genre Tree | PulseRoots'
+    homeTitle: 'Electronic Music Map & Genre Tree: 300+ Styles'
   },
   es: {
     share: 'Compartir',
@@ -39,9 +39,9 @@ const STRINGS = {
     buyCoffee: 'Invítame a un café',
     reportError: 'Reportar un error',
     nowPlaying: 'Reproduciendo',
-    titleSuffix: 'subgéneros, artistas y pistas',
+    titleSuffix: 'estilos y subgéneros',
     titleFallback: '{name} en PulseRoots',
-    homeTitle: 'Mapa de géneros de música electrónica | PulseRoots'
+    homeTitle: 'Mapa de géneros de música electrónica: 300+ estilos'
   }
 };
 
@@ -107,7 +107,7 @@ let currentPanelData = null;
 let panelHistory = [];
 let navigatingBack = false;
 
-export function showInfoPanel(inputData, accentColor = '#ff0066') {
+export function showInfoPanel(inputData, accentColor = '#ff0066', { syncUrl = true } = {}) {
   const genreNameForLookup = inputData.name || inputData.style;
   const genreEntry = state.genreMap.get(genreNameForLookup);
   const itemData = genreEntry ? genreEntry.data : inputData;
@@ -139,12 +139,17 @@ export function showInfoPanel(inputData, accentColor = '#ff0066') {
   const newPath = `${state.BASE_PATH}${langPrefix}/genres/${genreSlug}/`;
   const newUrl = `${window.location.origin}${newPath}`;
 
-  if (window.location.pathname !== newPath) {
+  // Only touch history and metadata on a real soft navigation. When the panel is
+  // opened from the server-rendered route, the page already ships the right
+  // title, canonical and Open Graph tags for this URL; rewriting them put a
+  // generic title back in front of crawlers and GA4 (and, on duplicate-name
+  // genres, swapped the canonical for the other branch).
+  const navigate = syncUrl && window.location.pathname !== newPath;
+
+  if (navigate) {
     history.pushState({ genre: genreNameForLookup }, '', newUrl);
   }
 
-  document.querySelector('link[rel="canonical"]').setAttribute('href', newUrl);
-  document.querySelector('meta[property="og:url"]').setAttribute('content', newUrl);
   const genreDisplayName = itemData.name || itemData.style;
   track('genre_open', {
     genre: genreDisplayName,
@@ -152,13 +157,23 @@ export function showInfoPanel(inputData, accentColor = '#ff0066') {
     language: window.PR_LANG === 'es' ? 'es' : 'en',
     nested: panelHistory.length > 0,
   });
-  const longTitle = `${genreDisplayName}: ${str('titleSuffix')} | PulseRoots`;
-  const newTitle = longTitle.length <= 60
-    ? longTitle
-    : str('titleFallback', { name: genreDisplayName });
-  document.title = newTitle;
-  document.querySelector('meta[property="og:title"]').setAttribute('content', newTitle);
-  document.querySelector('meta[name="twitter:title"]').setAttribute('content', newTitle);
+
+  if (navigate) {
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', newUrl);
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', newUrl);
+
+    const longTitle = `${genreDisplayName}: ${str('titleSuffix')} | PulseRoots`;
+    const newTitle = longTitle.length <= 60
+      ? longTitle
+      : str('titleFallback', { name: genreDisplayName });
+    document.title = newTitle;
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', newTitle);
+    document.querySelector('meta[name="twitter:title"]')?.setAttribute('content', newTitle);
+
+    // GA4 only reports the initial page_view, so a genre opened from the tree
+    // used to be invisible in Analytics. Send one explicitly for the new path.
+    trackPageView(newPath, newTitle);
+  }
 
   const themeColorMeta = document.querySelector('meta[name="theme-color"]');
   if (themeColorMeta) {
@@ -585,6 +600,7 @@ async function handlePanelClosed() {
     if (ogTitle) ogTitle.setAttribute('content', str('homeTitle'));
     const twitterTitle = document.querySelector('meta[name="twitter:title"]');
     if (twitterTitle) twitterTitle.setAttribute('content', str('homeTitle'));
+    trackPageView(homePath, str('homeTitle'));
   }
 
   const themeColorMeta = document.getElementById('meta-theme-color');
