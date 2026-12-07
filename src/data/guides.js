@@ -368,7 +368,7 @@ export const guides = [
         'Qué tipos de música electrónica existen y cómo se relacionan: las 14 familias del árbol, del techno y el house al ambient, el bass o el global club.',
       h1: 'Tipos de música electrónica: cómo se organizan las 14 familias',
       lead:
-        'No hay una cifra oficial de géneros de música electrónica, y cualquier lista que encuentres contradirá a la siguiente. Lo que sí se puede hacer es agrupar los estilos por lo que comparten de verdad: un origen, un rango de tempo, unas máquinas y una escena. Estas son las 14 familias que usa PulseRoots y por qué cada una se sostiene. Si prefieres empezar por la lista, el <a href="/pulse.roots/es/genres/">catálogo de géneros de música electrónica</a> tiene todos los estilos del árbol.',
+        'La música electrónica es música creada principalmente con instrumentos y tecnología electrónicos: sintetizadores, cajas de ritmos, samplers y software. No hay una cifra oficial de sus géneros, y cualquier lista que encuentres contradirá a la siguiente. Lo que sí se puede hacer es agrupar los estilos por lo que comparten de verdad: un origen, un rango de tempo, unas máquinas y una escena. Estas son las 14 familias que usa PulseRoots y por qué cada una se sostiene. Si prefieres empezar por la lista, el <a href="/pulse.roots/es/genres/">catálogo de géneros de música electrónica</a> tiene todos los estilos del árbol.',
       updatedLabel: 'Última actualización',
       timelineHeading: 'Qué pasó',
       familiesIntro:
