@@ -180,3 +180,34 @@
 #visualization-container.switching {
   opacity: 0;
 }
+
+/* Short intro shown above the timeline while that layout is active. */
+.timeline-intro {
+  margin: 0 0 14px;
+  padding: 18px 22px;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-2xl);
+  background: var(--panel-dark);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+
+.timeline-intro[hidden] {
+  display: none;
+}
+
+.timeline-intro-title {
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-main);
+}
+
+.timeline-intro p {
+  margin: 0;
+  max-width: 72ch;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}

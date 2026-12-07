@@ -115,6 +115,8 @@ async function fetchData() {
       window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
 
       const container = document.getElementById('visualization-container');
+      const timelineIntro = document.getElementById('timeline-intro');
+      if (timelineIntro) timelineIntro.hidden = layout !== 'timeline';
       container.classList.add('switching');
       setTimeout(() => {
         if (layout === 'timeline') {

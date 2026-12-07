@@ -385,6 +385,12 @@ const genreScript = `window.PR_LANG='${lang}';window.PR_I18N={};window.PR_I18N_F
       </div>
 
       <div id="visualization-container">
+        <div class="timeline-intro" id="timeline-intro" hidden>
+          <h2 class="timeline-intro-title" data-i18n="timeline.introTitle">{lang === 'es' ? 'Cada punto es un momento' : 'Every dot is a moment'}</h2>
+          <p data-i18n-html="timeline.intro">{lang === 'es'
+            ? 'Sigue la música electrónica desde sus primeros experimentos en 1897 hasta hoy: los inventos, las escenas y los discos que la hicieron avanzar. Pasa el cursor sobre un punto para leer qué pasó; los anillos discontinuos abren la fuente.'
+            : 'Follow electronic music from its first experiments in 1897 to today: the inventions, the scenes and the records that pushed it forward. Hover a dot to read what happened; dashed rings open a source.'}</p>
+        </div>
         <div id="loading-spinner" class="hidden">
           <div class="spinner"></div>
           <p>{copy.loading}</p>

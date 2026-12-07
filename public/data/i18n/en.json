@@ -177,8 +177,9 @@
     "timeline": "Timeline"
   },
   "timeline": {
+    "introTitle": "Every dot is a moment",
+    "intro": "Follow electronic music from its first experiments in 1897 to today: the inventions, the scenes and the records that pushed it forward. Hover a dot to read what happened; dashed rings open a source.",
     "loading": "Loading timeline...",
-    "summary": "{totalFacts} milestones · {yearSpan} years of electronic music",
     "linkWikipedia": "Wikipedia",
     "linkOfficialSite": "Official site",
     "linkLearnMore": "Learn more",

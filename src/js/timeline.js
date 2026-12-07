@@ -58,7 +58,7 @@ function renderTimeline(facts) {
   });
   const maxCount = d3.max(Object.values(countMap));
 
-  const densityTop = 10;
+  const densityTop = 30;
   const yScaleDensity = d3.scaleLinear()
     .domain([0, Math.max(maxCount * 1.3, 3)])
     .range([innerHeight - 10, densityTop]);
@@ -69,6 +69,7 @@ function renderTimeline(facts) {
   }
 
   const rootStyles = getComputedStyle(document.documentElement);
+  const isLight = document.documentElement.classList.contains('light-mode');
   const token = (name, fallback) => rootStyles.getPropertyValue(name).trim() || fallback;
   const textMuted = token('--text-muted', '#888888');
   const accentColor = token('--accent-pink', '#ff0066');
@@ -274,23 +275,6 @@ function renderTimeline(facts) {
     .attr('font-weight', 500);
 
   axisG.transition().duration(600).style('opacity', 1);
-
-  const totalFacts = facts.length;
-  const yearSpan = maxYear - minYear;
-  g.append('text')
-    .attr('class', 'tl-label')
-    .attr('x', innerWidth / 2)
-    .attr('y', -6)
-    .attr('text-anchor', 'middle')
-    .attr('fill', textMuted)
-    .attr('font-family', '"Outfit", sans-serif')
-    .attr('font-size', '12px')
-    .attr('font-weight', 500)
-    .style('opacity', 0)
-    .text(_tl('timeline.summary', { totalFacts, yearSpan }, `${totalFacts} milestones · ${yearSpan} years of electronic music`))
-    .transition()
-    .duration(600)
-    .style('opacity', 1);
 }
 
 export async function createTimeline() {

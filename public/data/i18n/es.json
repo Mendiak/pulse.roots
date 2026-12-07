@@ -177,8 +177,9 @@
     "timeline": "Línea de Tiempo"
   },
   "timeline": {
+    "introTitle": "Cada punto es un momento",
+    "intro": "Sigue la música electrónica desde sus primeros experimentos en 1897 hasta hoy: los inventos, las escenas y los discos que la hicieron avanzar. Pasa el cursor sobre un punto para leer qué pasó; los anillos discontinuos abren la fuente.",
     "loading": "Cargando línea de tiempo...",
-    "summary": "{totalFacts} hitos · {yearSpan} años de música electrónica",
     "linkWikipedia": "Wikipedia",
     "linkOfficialSite": "Sitio oficial",
     "linkLearnMore": "Saber más",
