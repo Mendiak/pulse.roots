@@ -45,8 +45,11 @@ const STRINGS = {
   }
 };
 
-function str(key, replacements = {}) {
-  const lang = (window.PR_LANG === 'es') ? 'es' : 'en';
+function prefersReducedMotion() {
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function str(key, replacements = {}) {  const lang = (window.PR_LANG === 'es') ? 'es' : 'en';
   let val = STRINGS[lang][key];
   if (val === undefined) val = STRINGS.en[key];
   if (typeof val !== 'string') return key;
@@ -111,17 +114,18 @@ export function showInfoPanel(inputData, accentColor = '#ff0066') {
 
   const infoPanel = document.getElementById('info-panel');
   const infoContent = document.getElementById('info-content');
-  const overlay = document.getElementById('modal-overlay');
   const scrollIndicator = document.getElementById('scroll-indicator');
   const genreSlug = getGenrePath(itemData);
 
+  bindDialogDismissal(infoPanel);
+
   // Rebuilding the panel destroys the Spotify iframe, which restarts the player.
   // If the same genre is already open, leave everything untouched.
-  if (infoPanel.classList.contains('visible') && infoContent.dataset.genrePath === genreSlug) {
+  if (infoPanel.open && infoContent.dataset.genrePath === genreSlug) {
     return;
   }
 
-  if (!navigatingBack && infoPanel.classList.contains('visible') && currentPanelData && currentPanelData !== itemData) {
+  if (!navigatingBack && infoPanel.open && currentPanelData && currentPanelData !== itemData) {
     panelHistory.push(currentPanelData);
   }
   currentPanelData = itemData;
@@ -161,14 +165,6 @@ export function showInfoPanel(inputData, accentColor = '#ff0066') {
     themeColorMeta.setAttribute('content', accentColor);
   }
 
-  if (!infoPanel.classList.contains('visible')) {
-    state.focusedElementBeforePanel = document.activeElement;
-  }
-  document.getElementById('main-container').setAttribute('aria-hidden', 'true');
-  document.querySelector('header').setAttribute('aria-hidden', 'true');
-  document.querySelector('footer').setAttribute('aria-hidden', 'true');
-
-  overlay.classList.add('visible');
   infoPanel.style.setProperty('--panel-accent-color', accentColor);
 
   const breadcrumbsContainer = document.createElement('div');
@@ -265,6 +261,7 @@ export function showInfoPanel(inputData, accentColor = '#ff0066') {
         width="100%"
         height="80"
         frameBorder="0"
+        loading="lazy"
         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
         title="Spotify track preview"
         style="border-radius:8px;display:block"
@@ -489,11 +486,17 @@ export function showInfoPanel(inputData, accentColor = '#ff0066') {
   scrollIndicator.onclick = () => {
     infoPanel.scroll({
       top: infoPanel.scrollTop + 200,
-      behavior: 'smooth'
+      behavior: prefersReducedMotion() ? 'auto' : 'smooth'
     });
   };
 
-  infoPanel.classList.add('visible');
+  // The native modal handles focus containment, Esc and focus return. Only the
+  // initial focus is ours: move it to the close button so the panel can be
+  // dismissed immediately from the keyboard.
+  if (!infoPanel.open) {
+    infoPanel.showModal();
+  }
+  requestAnimationFrame(() => infoPanel.classList.add('visible'));
 
   closeButton.classList.add('programmatic-focus');
   closeButton.focus();
@@ -501,44 +504,54 @@ export function showInfoPanel(inputData, accentColor = '#ff0066') {
   setTimeout(() => {
     closeButton.classList.remove('programmatic-focus');
   }, 150);
-
-  const focusableElements = infoPanel.querySelectorAll(
-    'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"]), iframe'
-  );
-  const firstElement = focusableElements[0];
-  const lastElement = focusableElements[focusableElements.length - 1];
-
-  infoPanel.onkeydown = (e) => {
-    if (e.key !== 'Tab') return;
-
-    if (e.shiftKey) {
-      if (document.activeElement === firstElement) {
-        lastElement.focus();
-        e.preventDefault();
-      }
-    } else {
-      if (document.activeElement === lastElement) {
-        firstElement.focus();
-        e.preventDefault();
-      }
-    }
-  };
 }
 
-export async function closeInfoPanel() {
+/**
+ * Native `<dialog>` handles focus, Esc and the inert background. `closedby`
+ * is still missing in Safari, so reproduce light dismiss there: press and
+ * release outside the dialog box.
+ */
+function bindDialogDismissal(dialog) {
+  if (!dialog || dialog.dataset.dismissBound === '1') return;
+  dialog.dataset.dismissBound = '1';
+
+  dialog.addEventListener('close', () => {
+    dialog.classList.remove('visible');
+    handlePanelClosed();
+  });
+
+  if ('closedBy' in HTMLDialogElement.prototype) return;
+
+  let pressedOutside = false;
+  const outside = (event) => {
+    const rect = dialog.getBoundingClientRect();
+    return event.clientX < rect.left || event.clientX > rect.right
+      || event.clientY < rect.top || event.clientY > rect.bottom;
+  };
+  dialog.addEventListener('pointerdown', (event) => {
+    pressedOutside = outside(event);
+  });
+  dialog.addEventListener('pointerup', (event) => {
+    if (pressedOutside && outside(event)) dialog.close();
+    pressedOutside = false;
+  });
+}
+
+export function closeInfoPanel() {
   const infoPanel = document.getElementById('info-panel');
-  const overlay = document.getElementById('modal-overlay');
+  if (!infoPanel) return;
+  if (infoPanel.open) infoPanel.close();
+  else handlePanelClosed();
+}
+
+async function handlePanelClosed() {
+  const infoPanel = document.getElementById('info-panel');
   const scrollIndicator = document.getElementById('scroll-indicator');
 
   panelHistory = [];
   currentPanelData = null;
 
-  document.getElementById('main-container').removeAttribute('aria-hidden');
-  document.querySelector('header').removeAttribute('aria-hidden');
-  document.querySelector('footer').removeAttribute('aria-hidden');
-
   infoPanel.classList.remove('visible');
-  overlay.classList.remove('visible');
   scrollIndicator.classList.add('hidden');
 
   const iframe = document.querySelector('#info-content iframe');
@@ -574,14 +587,10 @@ export async function closeInfoPanel() {
     if (twitterTitle) twitterTitle.setAttribute('content', str('homeTitle'));
   }
 
-  const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+  const themeColorMeta = document.getElementById('meta-theme-color');
   if (themeColorMeta) {
-    const isLight = document.body.classList.contains('light-mode');
+    const isLight = document.documentElement.classList.contains('light-mode');
     themeColorMeta.setAttribute('content', isLight ? '#f5f5f0' : '#080808');
-  }
-
-  if (state.focusedElementBeforePanel) {
-    state.focusedElementBeforePanel.focus();
   }
 }
 

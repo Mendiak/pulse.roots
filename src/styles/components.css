@@ -1,6 +1,14 @@
 /* --- Back to Top Button --- */
+#scroll-sentinel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
 #back-to-top-btn {
-  display: none;
   position: fixed;
   bottom: 30px;
   right: 30px;
@@ -16,11 +24,20 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 20px;
+  font-size: 1.25rem;
   box-shadow: var(--shadow-neon);
-  transition: opacity 0.3s, transform 0.3s, background-color 0.3s;
+  transition: opacity 0.3s, transform 0.3s, background-color 0.3s, visibility 0.3s;
   padding: 0;
   overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+#back-to-top-btn.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 #back-to-top-btn:hover {
@@ -67,8 +84,27 @@
 #scroll-progress-bar {
   height: 100%;
   background: var(--accent-gradient);
-  width: 0%;
-  transition: width 0.15s ease-out;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform 0.15s ease-out;
+}
+
+/* Native scroll-driven animation: runs on the compositor instead of a scroll
+   listener. main.js only installs the JS fallback where this is unsupported. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes grow-progress {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+
+    #scroll-progress-bar {
+      animation: grow-progress auto linear;
+      animation-timeline: scroll(root block);
+      transition: none;
+    }
+  }
 }
 
 /* --- Shuffle Button --- */
@@ -110,20 +146,44 @@
 
 /* Share Popover */
 #share-popover {
-  position: absolute;
-  top: calc(100% + 8px);
-  right: 0;
+  display: none;
+  inset: auto;
+  margin: 0;
+  margin-top: 8px;
+  padding: 0;
+  border: none;
+  background: none;
+  overflow: visible;
   z-index: 5000;
   opacity: 0;
-  visibility: hidden;
-  transform: translateY(-4px);
-  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+  transition: opacity 0.2s ease, display 0.2s allow-discrete;
 }
 
-#share-popover.visible {
+#share-popover:popover-open {
+  display: block;
   opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
+}
+
+@starting-style {
+  #share-popover:popover-open {
+    opacity: 0;
+  }
+}
+
+/* Anchor the popover to its trigger and flip it at the viewport edge where
+   supported; main.js pins it with coordinates everywhere else. */
+@supports (position-anchor: --share-btn) {
+  #header-share-btn {
+    anchor-name: --share-btn;
+  }
+
+  #share-popover {
+    position-anchor: --share-btn;
+    top: anchor(bottom);
+    left: anchor(right);
+    translate: -100% 0;
+    position-try-fallbacks: flip-block;
+  }
 }
 
 .share-popover-arrow {
@@ -163,7 +223,7 @@
   color: var(--text-main);
   cursor: pointer;
   text-decoration: none;
-  font-size: 10px;
+  font-size: 0.625rem;
   font-weight: 500;
   transition: all 0.2s ease;
   line-height: 1;
@@ -198,28 +258,25 @@
   color: var(--accent-pink);
 }
 
-body.light-mode .share-popover-content {
+html.light-mode .share-popover-content {
   background: rgba(255, 255, 255, 0.98);
   border-color: rgba(0, 0, 0, 0.1);
 }
 
-body.light-mode .share-popover-arrow {
+html.light-mode .share-popover-arrow {
   background: rgba(255, 255, 255, 0.98);
   border-color: rgba(0, 0, 0, 0.1);
 }
 
-body.light-mode .share-popover-btn {
+html.light-mode .share-popover-btn {
   color: var(--text-main);
 }
 
-body.light-mode .share-popover-btn:hover {
+html.light-mode .share-popover-btn:hover {
   background: var(--glass-bg);
 }
 
 @media (max-width: 600px) {
-  #share-popover {
-    right: -10px;
-  }
   .share-popover-arrow {
     right: 28px;
   }
@@ -245,7 +302,7 @@ body.light-mode .share-popover-btn:hover {
 
 #history-banner p {
   margin: 0;
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
 #history-banner #history-fact {
@@ -323,13 +380,13 @@ body.light-mode .share-popover-btn:hover {
   transform: translateY(-1px);
 }
 
-body.light-mode .coffee-link--pill {
+html.light-mode .coffee-link--pill {
   background: rgba(255, 221, 0, 0.15);
   border-color: rgba(255, 221, 0, 0.4);
   color: #b8860b;
 }
 
-body.light-mode .coffee-link--pill:hover {
+html.light-mode .coffee-link--pill:hover {
   background: var(--brand-coffee);
   border-color: var(--brand-coffee);
   color: var(--text-on-coffee);
@@ -428,7 +485,7 @@ body.cookie-banner-visible {
 
 #cookie-consent-banner .cookie-text p {
   margin: 0;
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.5;
   color: var(--text-muted);
 }
@@ -453,7 +510,7 @@ body.cookie-banner-visible {
   border: none;
   border-radius: var(--radius-md);
   font-family: "Outfit", sans-serif;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 500;
   cursor: pointer;
   transition: all 0.2s ease;

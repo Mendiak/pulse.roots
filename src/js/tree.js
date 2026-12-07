@@ -221,6 +221,8 @@ export function createTree(data) {
     ? d3.linkHorizontal().x(d => d.y).y(d => d.x)
     : d3.linkRadial().angle(d => d.x).radius(d => d.y);
 
+  const linkMuted = getComputedStyle(document.documentElement).getPropertyValue('--viz-link').trim() || 'rgba(255, 255, 255, 0.15)';
+
   const links = g.selectAll('.link')
     .data(root.links().filter(l => l.target.depth > 0))
     .enter()
@@ -228,9 +230,8 @@ export function createTree(data) {
     .attr('class', 'link')
     .attr('d', linkGenerator)
     .style('stroke', d => {
-      const isLight = document.body.classList.contains('light-mode');
       const topLevelAncestor = d.target.ancestors().find(ancestor => ancestor.depth === 1);
-      return topLevelAncestor ? state.colorScale(topLevelAncestor.data.name) : (isLight ? 'rgba(0, 0, 0, 0.08)' : 'rgba(255, 255, 255, 0.15)');
+      return topLevelAncestor ? state.colorScale(topLevelAncestor.data.name) : linkMuted;
     })
     .style('stroke-opacity', 0.25)
     .style('opacity', reducedMotion ? null : 0);
@@ -378,7 +379,6 @@ export function createTree(data) {
     })
     .style('font-family', FONT_FAMILY)
     .style('font-size', d => d.depth === 1 ? '14px' : '13px')
-    .style('fill', document.body.classList.contains('light-mode') ? '#1a1a1a' : '#f5f5f5')
     .style('font-weight', d => d.depth === 1 ? '500' : '400')
     .style('letter-spacing', '0.01em')
     .style('opacity', d => d.depth === 1 ? 1 : 0.85)

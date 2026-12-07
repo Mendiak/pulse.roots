@@ -13,19 +13,21 @@
 }
 
 h1 {
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text-main);
   margin: 0;
+  text-wrap: balance;
 }
 
 #logo-link .site-title {
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text-main);
   margin: 0;
+  text-wrap: balance;
 }
 
 /* Page-specific heading used on genre pages */
@@ -53,11 +55,11 @@ h1 {
   text-decoration: underline;
 }
 
-body:not(.light-mode) #logo-link h1 {
+html:not(.light-mode) #logo-link h1 {
   color: var(--text-main);
 }
 
-body.light-mode #logo-link h1 {
+html.light-mode #logo-link h1 {
   background: none;
   -webkit-text-fill-color: var(--text-main);
   color: var(--text-main);
@@ -65,8 +67,16 @@ body.light-mode #logo-link h1 {
 }
 
 p {
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.75;
+  text-wrap: pretty;
+}
+
+h2,
+h3,
+h4,
+.genre-heading {
+  text-wrap: balance;
 }
 
 h3 {

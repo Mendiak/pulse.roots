@@ -12,14 +12,14 @@ const { lang = Astro.currentLocale === 'es' ? 'es' : 'en' } = Astro.props;
 const copy = lang === 'es'
   ? {
       title: 'Cómo explorar',
-      intro: '¡Bienvenido a PulseRoots! Esta guía te ayuda a navegar por el vasto mundo de la música electrónica usando nuestras herramientas interactivas.',
-      desktop: 'En <strong>escritorio</strong>, encontrarás un <strong>treemap</strong> inmersivo que mapea visualmente las conexiones entre géneros. En <strong>móvil</strong>, los géneros están organizados en una <strong>lista de acordeón</strong> clara y accesible.',
+      intro: 'Cada estilo está colocado donde nació. Elige una familia que conozcas y sigue la rama: en cada parada tienes la historia, los artistas clave y una pista para escucharla.',
+      desktop: 'En <strong>escritorio</strong>, el árbol es un mapa vivo: pasa el cursor para ver la rama y haz clic para abrir la ficha completa. En <strong>móvil</strong> se convierte en una lista de <strong>acordeón</strong>, una rama a la vez.',
       stylesTitle: 'Estilos y subestilos',
-      styles: 'Ambas vistas comienzan con amplias "Familias" (como Techno o House) y se ramifican en estilos y subestilos específicos. Haz clic o toca cualquier género para abrir un panel con una descripción detallada y una pista de ejemplo que te ayude a entender su sonido.',
+      styles: 'Ambas vistas parten de familias amplias como Techno o House y se ramifican en estilos y subestilos. Abre cualquier género para ver su historia, sus artistas clave y una pista de ejemplo. Si prefieres leer primero el marco general, hay una <a href="/pulse.roots/es/guides/types-of-electronic-music/" class="info-box-link">guía de música electrónica</a> que explica las 14 familias.',
       timelineTitle: 'Línea de tiempo musical',
-      timeline: 'Haz clic en el botón <strong>Timeline</strong> para explorar <strong>107 hitos clave</strong> en la historia de la música electrónica, desde 1897 hasta hoy. Pasa el cursor sobre cualquier punto para leer la historia.',
+      timeline: 'El botón <strong>Timeline</strong> reparte <strong>107 hitos</strong> desde 1897 hasta hoy, para ver cuándo llegó cada sonido y en qué se convirtió.',
       artistsTitle: 'Artistas clave',
-      artists: 'Para cada género, incluimos una sección de "Artistas clave" con pioneros y músicos destacados que han moldeado su sonido.',
+      artists: 'Cada género incluye a los pioneros y músicos destacados que definieron su sonido.',
       a11yTitle: 'Accesibilidad',
       a11y: 'PulseRoots es accesible por teclado. Pulsa <strong>Tab</strong> para llegar al árbol de géneros, usa las <strong>flechas</strong> para moverte entre géneros y pulsa <strong>Enter</strong> o <strong>Espacio</strong> para abrir el panel de detalles del género seleccionado.',
       classificationTitle: 'Nota sobre la clasificación',
@@ -29,19 +29,19 @@ const copy = lang === 'es'
       listenTitle: 'Escuchar pistas',
       listen: 'Para escuchar las pistas de ejemplo, puede ser necesaria una cuenta de Spotify. El reproductor integrado ofrece una vista previa de 30 segundos para todos los usuarios. <a href="https://accounts.spotify.com/login" class="info-box-link" target="_blank" rel="noopener noreferrer">Iniciar sesión en Spotify</a> puede desbloquear la pista completa, según tu suscripción.',
       contactTitle: 'Contacto',
-      thanks: 'Gracias por visitarnos, espero que disfrutes explorando el mundo de la música electrónica.',
-      contact: 'Si tienes sugerencias, propuestas de mejora, has encontrado errores o solo quieres decir "¡Hola!", no dudes en escribirme a través de nuestra <a href="/pulse.roots/es/contact/" class="info-box-link">página de contacto</a>.',
+      thanks: 'Eso es todo. Elige una rama y empieza a escuchar.',
+      contact: '¿Un artista mal, un estilo que falta o un enlace roto? Cuéntamelo en la <a href="/pulse.roots/es/contact/" class="info-box-link">página de contacto</a>.',
     }
   : {
       title: 'How to Explore',
-      intro: 'Welcome to PulseRoots! This guide helps you navigate the vast world of electronic music using our interactive tools.',
-      desktop: 'On <strong>desktop</strong>, you\'ll find an immersive <strong>treemap</strong> that visually maps out the connections between genres. On <strong>mobile</strong>, the genres are organized into a clear and accessible <strong>accordion list</strong>.',
+      intro: 'Every style here sits where it came from. Pick a family you know and follow the branch: at every stop you get the history, the key artists and a track you can play.',
+      desktop: 'On <strong>desktop</strong>, the tree is a live map: hover to preview a branch, click to open the full entry. On <strong>mobile</strong>, it becomes an <strong>accordion list</strong>, one branch at a time.',
       stylesTitle: 'Styles and Substyles',
-      styles: 'Both views start with broad "Families" (like Techno or House) and branch down into specific styles and substyles. Click or tap on any genre to open a panel with a detailed description and a sample track to help you understand its unique sound.',
+      styles: 'Both views start with broad families such as Techno or House, then branch into specific styles and substyles. Open any genre for its history, its key artists and a sample track. If you would rather read the frame first, there is a <a href="/pulse.roots/guides/types-of-electronic-music/" class="info-box-link">guide to electronic music</a> that explains the 14 families.',
       timelineTitle: 'Music History Timeline',
-      timeline: 'Click the <strong>Timeline</strong> button to explore <strong>107 key milestones</strong> in electronic music history, from 1897 to the present day. Hover over any dot to read the story.',
+      timeline: 'The <strong>Timeline</strong> button spreads <strong>107 milestones</strong> from 1897 to today, so you can see when a sound arrived and what it became.',
       artistsTitle: 'Key Artists',
-      artists: 'For each genre, we\'ve included a "Key Artists" section featuring pioneers and standout musicians who have significantly shaped its sound.',
+      artists: 'Each genre includes the pioneers and standout musicians who shaped its sound.',
       a11yTitle: 'Accessibility',
       a11y: 'PulseRoots is keyboard-accessible. Press <strong>Tab</strong> to reach the genre tree, then use the <strong>arrow keys</strong> to move between genres and press <strong>Enter</strong> or <strong>Space</strong> to open the details panel for the selected genre.',
       classificationTitle: 'Note on Classification',
@@ -51,8 +51,8 @@ const copy = lang === 'es'
       listenTitle: 'Listening to Tracks',
       listen: 'To listen to the example tracks, a Spotify account may be required. The embedded player provides a 30-second preview for all users. <a href="https://accounts.spotify.com/login" class="info-box-link" target="_blank" rel="noopener noreferrer">Logging into Spotify</a> may unlock the full track, depending on your subscription.',
       contactTitle: 'Contact',
-      thanks: 'Thank you for visiting, and I hope you enjoy exploring the world of electronic music.',
-      contact: 'If you have any suggestions, improvement proposals, if you\'ve found any errors, or just want to say \'Hi!\', feel free to write to me through our <a href="/pulse.roots/contact/" class="info-box-link">contact page</a>.',
+      thanks: 'That\'s it. Pick a branch and start listening.',
+      contact: 'Found a wrong artist, a missing style or a broken link? Send it through the <a href="/pulse.roots/contact/" class="info-box-link">contact page</a>.',
     };
 ---
 
@@ -62,7 +62,7 @@ const copy = lang === 'es'
   <p set:html={copy.desktop} />
 
   <h2><i class="bi bi-soundwave" aria-hidden="true"></i> {copy.stylesTitle}</h2>
-  <p>{copy.styles}</p>
+  <p set:html={copy.styles} />
 
   <h2><i class="bi bi-clock-history" aria-hidden="true"></i> {copy.timelineTitle}</h2>
   <p set:html={copy.timeline} />

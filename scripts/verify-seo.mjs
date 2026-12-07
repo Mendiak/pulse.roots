@@ -320,6 +320,32 @@ if (!fs.existsSync(robotsTxt)) {
   }
 }
 
+/* ------------------------------------------------------------------ llms.txt */
+const llmsFile = path.join(DIST, 'llms.txt');
+if (!fs.existsSync(llmsFile)) {
+  fail('llms.txt is missing (run scripts/build-llms-txt.mjs)');
+} else {
+  const llms = fs.readFileSync(llmsFile, 'utf-8');
+  if (!llms.startsWith('# PulseRoots')) fail('llms.txt has no H1 title');
+  if (!llms.includes(`${SITE}${BASE}/sitemap.xml`)) fail('llms.txt does not link to sitemap.xml');
+
+  // The list is generated from the datasets, so a family or guide that exists
+  // but never reached llms.txt means the generator drifted.
+  const sitemapXml = fs.existsSync(singleSitemapFile)
+    ? fs.readFileSync(singleSitemapFile, 'utf-8')
+    : '';
+  const sitemapLocs = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+  const familyUrls = sitemapLocs.filter(loc =>
+    new RegExp(`^${SITE}${BASE}/genres/[^/]+/$`).test(loc)
+  );
+  const guideUrls = sitemapLocs.filter(loc =>
+    new RegExp(`^${SITE}${BASE}/guides/[^/]+/$`).test(loc)
+  );
+  for (const url of [...familyUrls, ...guideUrls]) {
+    if (!llms.includes(url)) fail(`llms.txt is missing ${url}`);
+  }
+}
+
 /* ------------------------------------------------------------ structured data */
 for (const page of pages) {
   const blocks = [...page.html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];

@@ -132,6 +132,7 @@ const structuredData = JSON.stringify({
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
 
   <title>{title}</title>
 
@@ -144,7 +145,21 @@ const structuredData = JSON.stringify({
       ? 'noindex, follow'
       : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}
   >
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#080808" id="meta-theme-color">
+
+  <!-- Resolve the theme before first paint: stored preference first, then the
+       OS colour scheme. Mirrors theme.js without waiting for the bundle. -->
+  <script is:inline>
+    (function() {
+      try {
+        var stored = localStorage.getItem('theme');
+        var light = stored ? stored === 'light' : window.matchMedia('(prefers-color-scheme: light)').matches;
+        if (light) document.documentElement.classList.add('light-mode');
+        var meta = document.getElementById('meta-theme-color');
+        if (meta) meta.setAttribute('content', light ? '#f5f5f0' : '#080808');
+      } catch (e) {}
+    })();
+  </script>
 
   <meta property="og:title" content={ogTitle}>
   <meta property="og:description" content={ogDescription}>
@@ -183,24 +198,27 @@ const structuredData = JSON.stringify({
 
   <script type="application/ld+json" set:html={structuredData}></script>
 
+  <!-- Speculation Rules: prerender genre pages on hover so navigation feels
+       instant. Ignored by browsers without support. -->
+  <script type="speculationrules">
+    {
+      "prerender": [
+        {
+          "where": { "href_matches": "/pulse.roots/genres/**" },
+          "eagerness": "moderate"
+        }
+      ]
+    }
+  </script>
+
   <link rel="alternate" hreflang="en" href={enHref}>
   {hasSpanish && <link rel="alternate" hreflang="es" href={esHref}>}
   <link rel="alternate" hreflang="x-default" href={enHref}>
 </head>
 <body>
-  <script is:inline>
-    (function() {
-      try {
-        if (localStorage.getItem('theme') === 'light') {
-          document.body.classList.add('light-mode');
-        }
-      } catch(e) {}
-    })();
-  </script>
-
   <CookieConsent />
 
-  <div id="cookie-consent-banner">
+  <div id="cookie-consent-banner" role="region" aria-label={lang === 'es' ? 'Consentimiento de cookies' : 'Cookie consent'}>
     <div class="cookie-content">
       <div class="cookie-text">
         {lang === 'es' ? (
@@ -223,10 +241,12 @@ const structuredData = JSON.stringify({
       const btn = document.getElementById('theme-toggle-btn');
       if (!btn) return;
       const icon = btn.querySelector('i');
-      const savedTheme = localStorage.getItem('theme');
-      if (savedTheme === 'light') {
+      if (document.documentElement.classList.contains('light-mode')) {
         icon.classList.replace('bi-moon', 'bi-sun');
         btn.setAttribute('aria-label', 'Switch to Dark Mode');
+        btn.setAttribute('aria-pressed', 'true');
+      } else {
+        btn.setAttribute('aria-pressed', 'false');
       }
     })();
   </script>

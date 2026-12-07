@@ -16,7 +16,7 @@ select {
   border: 1px solid var(--glass-border);
   background: var(--overlay-2);
   border-radius: var(--radius-lg);
-  font-size: 14px;
+  font-size: 0.875rem;
   font-family: inherit;
   color: var(--text-main);
   transition: all 0.3s ease;
@@ -36,15 +36,15 @@ select:focus {
   box-shadow: 0 0 0 4px rgba(255, 0, 102, 0.15);
 }
 
-body.light-mode input,
-body.light-mode textarea,
-body.light-mode select {
+html.light-mode input,
+html.light-mode textarea,
+html.light-mode select {
   background: var(--secondary-dark);
   border-color: var(--color-input-border);
   color: var(--text-main);
 }
 
-body.light-mode select option {
+html.light-mode select option {
   background: var(--secondary-dark);
   color: var(--text-main);
 }

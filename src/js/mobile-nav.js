@@ -1,7 +1,6 @@
 import { t } from './i18n.js';
 import { state } from './state.js';
 import { slugify } from './utils.js';
-import { showInfoPanel } from './panel.js';
 
 export function createMobileNav(items, parentElement, parentColor = null, path = '') {
   items.forEach((item, index) => {
@@ -13,8 +12,9 @@ export function createMobileNav(items, parentElement, parentColor = null, path =
 
     const listItem = document.createElement('li');
     const isButton = item.substyles && item.substyles.length > 0;
-    const itemElement = document.createElement(isButton ? 'button' : 'div');
-    if (isButton) itemElement.setAttribute('type', 'button');
+    const itemElement = document.createElement('button');
+    itemElement.type = 'button';
+    if (!isButton) itemElement.classList.add('genre-item-leaf');
 
     itemElement.dataset.action = 'toggle';
     itemElement.dataset.itemData = JSON.stringify(item);
@@ -65,21 +65,15 @@ export function createMobileNav(items, parentElement, parentColor = null, path =
       subList.id = subListId;
       subList.setAttribute('role', 'region');
       subList.setAttribute('aria-labelledby', buttonId);
+      // Collapsed branches stay in the DOM (and in find-in-page) but leave the
+      // tab order and the accessibility tree until they open.
+      subList.inert = true;
       createMobileNav(item.substyles, subList, currentColor, `${baseId}-`);
 
       listItem.appendChild(itemElement);
       listItem.appendChild(subList);
     } else {
       itemElement.dataset.action = 'info';
-      itemElement.setAttribute('role', 'button');
-      itemElement.setAttribute('tabindex', '0');
-
-      itemElement.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          showInfoPanel(item, currentColor);
-        }
-      });
 
       listItem.appendChild(itemElement);
     }
@@ -107,6 +101,7 @@ export function restoreAccordionState() {
         const controllingButton = document.querySelector(`[aria-controls="${id}"]`);
         if (subList && controllingButton) {
           subList.classList.add('expanded');
+          subList.inert = false;
           controllingButton.setAttribute('aria-expanded', 'true');
         }
       });

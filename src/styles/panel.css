@@ -71,35 +71,15 @@
   cursor: pointer;
 }
 
-/* Overlay for the modal effect */
-#modal-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.5);
-  backdrop-filter: blur(2px);
-  -webkit-backdrop-filter: blur(2px);
-  z-index: 1000;
-  opacity: 0;
-  transition: opacity 0.4s ease;
-  pointer-events: none;
-}
-
-#modal-overlay.visible {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-/* --- Info Panel (Modal) --- */
+/* --- Info Panel (native modal dialog) --- */
 
 #info-panel {
   position: fixed;
-  bottom: 0;
-  left: 50%;
+  inset: auto auto 0 50%;
+  margin: 0;
   width: 95%;
   max-width: 720px;
+  max-height: 85dvh;
   background: var(--panel-dark);
   backdrop-filter: blur(25px) saturate(180%);
   -webkit-backdrop-filter: blur(25px) saturate(180%);
@@ -115,35 +95,33 @@
   border: 1px solid var(--glass-border);
   border-bottom: none;
   border-top: 3px solid var(--panel-accent-color, var(--accent-pink));
-  z-index: 3000;
-  max-height: 85vh;
   overflow-y: auto;
-  overscroll-behavior-y: contain;
   box-sizing: border-box;
 }
 
-
-
-/* --- Custom Scrollbar for the Info Panel (WebKit browsers) --- */
-#info-panel::-webkit-scrollbar {
-  width: 10px;
+/* The browser makes the page inert, contains focus and closes on Esc. Keep
+   scroll gestures inside the dialog instead of chaining to the page. */
+#info-panel:modal {
+  overscroll-behavior: contain;
 }
 
-#info-panel::-webkit-scrollbar-track {
-  background: transparent;
-  border-radius: var(--radius-lg);
+#info-panel::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
 }
-
-#info-panel::-webkit-scrollbar-thumb {
-  background-color: var(--glass-border);
-  border-radius: var(--radius-lg);
-  border: 2px solid transparent;
-  background-clip: content-box;
-}
-
 
 #info-panel.visible {
   transform: translate(-50%, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #info-panel {
+    transform: translate(-50%, 0);
+    transition: none;
+  }
 }
 
 #scroll-indicator {
@@ -574,6 +552,11 @@
 
 /* --- Panel Hero (Unified Embed + Info) --- */
 
+#info-content {
+  container-type: inline-size;
+  container-name: panel;
+}
+
 .panel-hero {
   display: flex;
   flex-direction: column;
@@ -598,6 +581,21 @@
   display: block;
   width: 100%;
   height: 80px;
+}
+
+/* The player and the metadata sit side by side when the panel itself is wide
+   enough, regardless of the viewport: the panel is 95% wide on phones. */
+@container panel (min-width: 540px) {
+  .panel-hero {
+    flex-direction: row;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .panel-hero-embed {
+    flex: 0 0 320px;
+    max-width: 320px;
+  }
 }
 
 .panel-hero-info {

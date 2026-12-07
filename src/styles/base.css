@@ -1,3 +1,8 @@
+:root {
+  /* Required for transitions to intrinsic keywords (accordion height: auto). */
+  interpolate-size: allow-keywords;
+}
+
 * {
   box-sizing: border-box;
   -webkit-font-smoothing: antialiased;
@@ -6,6 +11,12 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 ::selection {
@@ -41,6 +52,20 @@ body {
   pointer-events: none;
   opacity: 0.6;
 }
-body.light-mode #particles-canvas {
+html.light-mode #particles-canvas {
   opacity: 0.2;
+}
+
+/* Cross-document view transitions (progressive enhancement; ignored where
+   unsupported). */
+@view-transition {
+  navigation: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
 }

@@ -38,7 +38,7 @@
 
   #logo-link h1,
   #logo-link .site-title {
-    font-size: 16px;
+    font-size: 1rem;
     margin: 0;
     max-width: 130px;
     overflow: hidden;
@@ -99,10 +99,10 @@
     max-width: 100%;
     order: 2;
     position: relative;
-    max-height: 150px;
+    block-size: 150px;
     overflow: hidden;
     padding-bottom: 60px;
-    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: block-size 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
   .info-box::after {
@@ -118,7 +118,7 @@
   }
 
   .info-box.is-expanded {
-    max-height: 8000px;
+    block-size: auto;
     overflow: visible;
   }
 

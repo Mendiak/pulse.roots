@@ -24,6 +24,7 @@ const t = currentLang === 'es'
       about: 'Sobre PulseRoots',
       guides: 'Guías',
       privacy: 'Política de Privacidad',
+      cookieSettings: 'Configuración de cookies',
       sitemap: 'Mapa del sitio',
       genres: 'Géneros',
       allGenres: 'Todos los géneros',
@@ -44,6 +45,7 @@ const t = currentLang === 'es'
       about: 'About',
       guides: 'Guides',
       privacy: 'Privacy Policy',
+      cookieSettings: 'Cookie settings',
       sitemap: 'Sitemap',
       genres: 'Genres',
       allGenres: 'All genres',
@@ -142,6 +144,7 @@ try {
         <li><a class="footer-link" href={`${basePath}/${langPrefix}about/`}><i class="bi bi-info-circle"></i> <span>{t.about}</span></a></li>
         <li><a class="footer-link" href={`${basePath}/${langPrefix}guides/`}><i class="bi bi-journal-text"></i> <span>{t.guides}</span></a></li>
         <li><a class="footer-link" href={`${basePath}/${langPrefix}privacy/`}><i class="bi bi-shield-lock"></i> <span>{t.privacy}</span></a></li>
+        <li><button type="button" class="footer-link" id="cookie-settings-btn"><i class="bi bi-toggle-on"></i> <span>{t.cookieSettings}</span></button></li>
         <li><a class="footer-link" href={`${basePath}/${langPrefix}sitemap/`}><i class="bi bi-diagram-3"></i> <span>{t.sitemap}</span></a></li>
       </ul>
     </nav>

@@ -1,65 +1,94 @@
 import * as d3 from 'd3';
 import { state } from './state.js';
 
+const THEME_META_COLORS = { light: '#f5f5f0', dark: '#080808' };
+
+function root() {
+  return document.documentElement;
+}
+
+function isLightTheme() {
+  return root().classList.contains('light-mode');
+}
+
+function cssVar(name, fallback) {
+  const value = getComputedStyle(root()).getPropertyValue(name).trim();
+  return value || fallback;
+}
+
+function syncChrome(light) {
+  const meta = document.getElementById('meta-theme-color');
+  if (meta) meta.setAttribute('content', light ? THEME_META_COLORS.light : THEME_META_COLORS.dark);
+}
+
 export function initThemeToggle() {
   const themeToggleBtn = document.getElementById('theme-toggle-btn');
   if (!themeToggleBtn) return;
 
   const themeIcon = themeToggleBtn.querySelector('i');
 
-  const savedTheme = localStorage.getItem('theme');
-  if (savedTheme === 'light') {
-    document.body.classList.add('light-mode');
-    state.colorScale = d3.scaleOrdinal(d3.schemeTableau10);
-    themeIcon.classList.replace('bi-moon', 'bi-sun');
-    themeToggleBtn.setAttribute('aria-label', 'Switch to Dark Mode');
-    updateD3Colors(true);
-  } else {
-    document.body.classList.remove('light-mode');
-    state.colorScale = d3.scaleOrdinal(d3.schemeTableau10);
-    d3.selectAll('.node text').style('fill', '#fff');
-    d3.selectAll('.link').style('stroke', d => {
-      const topLevelAncestor = d.target.ancestors().find(ancestor => ancestor.depth === 1);
-      return topLevelAncestor ? state.colorScale(topLevelAncestor.data.name) : 'rgba(255, 255, 255, 0.2)';
-    });
-    themeIcon.classList.replace('bi-sun', 'bi-moon');
-    themeToggleBtn.setAttribute('aria-label', 'Switch to Light Mode');
+  function applyTheme(light, persist) {
+    root().classList.toggle('light-mode', light);
+    if (persist) {
+      try {
+        localStorage.setItem('theme', light ? 'light' : 'dark');
+      } catch {
+        /* Storage can be blocked; the visual toggle still works. */
+      }
+    }
+
+    themeIcon.classList.replace(light ? 'bi-moon' : 'bi-sun', light ? 'bi-sun' : 'bi-moon');
+    themeToggleBtn.setAttribute('aria-label', light ? 'Switch to Dark Mode' : 'Switch to Light Mode');
+    themeToggleBtn.setAttribute('aria-pressed', light ? 'true' : 'false');
+
+    syncChrome(light);
+    recolorLinks();
+    refreshTimeline();
   }
 
+  // The timeline draws its own SVG text with colours read at render time.
+  function refreshTimeline() {
+    if (state.currentLayout !== 'timeline') return;
+    import('./timeline.js').then(({ createTimeline }) => createTimeline());
+  }
+
+  // Keep the icon, aria state and browser chrome in sync with the theme the
+  // head script already resolved (stored preference or system setting).
+  applyTheme(isLightTheme(), false);
+
   themeToggleBtn.addEventListener('click', () => {
-    document.body.classList.toggle('light-mode');
-    const isLight = document.body.classList.contains('light-mode');
-    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    applyTheme(!isLightTheme(), true);
+  });
 
-    state.colorScale = d3.scaleOrdinal(d3.schemeTableau10);
-    updateD3Colors(isLight);
-
-    if (isLight) {
-      themeIcon.classList.replace('bi-moon', 'bi-sun');
-      themeToggleBtn.setAttribute('aria-label', 'Switch to Dark Mode');
-    } else {
-      themeIcon.classList.replace('bi-sun', 'bi-moon');
-      themeToggleBtn.setAttribute('aria-label', 'Switch to Light Mode');
+  // If the visitor never chose a theme, follow the OS while the page is open.
+  const media = window.matchMedia('(prefers-color-scheme: light)');
+  media.addEventListener('change', (event) => {
+    let stored = null;
+    try {
+      stored = localStorage.getItem('theme');
+    } catch {
+      /* ignore */
     }
+    if (stored) return;
+    const light = event.matches;
+    root().classList.toggle('light-mode', light);
+    themeIcon.classList.replace(light ? 'bi-moon' : 'bi-sun', light ? 'bi-sun' : 'bi-moon');
+    themeToggleBtn.setAttribute('aria-label', light ? 'Switch to Dark Mode' : 'Switch to Light Mode');
+    themeToggleBtn.setAttribute('aria-pressed', light ? 'true' : 'false');
+    syncChrome(light);
+    recolorLinks();
+    refreshTimeline();
   });
 }
 
-function updateD3Colors(isLight) {
-  const linkColor = d => {
+function recolorLinks() {
+  const muted = cssVar('--viz-link', 'rgba(255, 255, 255, 0.15)');
+
+  d3.selectAll('.link').style('stroke', function (d) {
+    if (!d || !d.target) return muted;
     const topLevelAncestor = d.target.ancestors().find(ancestor => ancestor.depth === 1);
-    return topLevelAncestor ? state.colorScale(topLevelAncestor.data.name) : (isLight ? 'rgba(0, 0, 0, 0.2)' : 'rgba(255, 255, 255, 0.2)');
-  };
-
-  d3.selectAll('.node circle').style('fill', d => {
-    const topLevelAncestor = d.ancestors().find(ancestor => ancestor.depth === 1);
-    if (topLevelAncestor) {
-      return state.colorScale(topLevelAncestor.data.name);
-    }
-    return '#999';
+    return topLevelAncestor ? state.colorScale(topLevelAncestor.data.name) : muted;
   });
-
-  d3.selectAll('.link').style('stroke', linkColor);
-  d3.selectAll('.node text').style('fill', isLight ? '#1a1a1a' : '#fff');
 }
 
 export function initFullscreen() {

@@ -9,7 +9,7 @@
   padding: 8px 16px;
   border-radius: 0 0 8px 8px;
   font-family: "Outfit", sans-serif;
-  font-size: 14px;
+  font-size: 0.875rem;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -22,6 +22,10 @@
 
 /* --- Root Variables & General Styles --- */
 :root {
+  /* Let the browser theme native UI (scrollbars, form controls, canvas) and
+     resolve prefers-color-scheme before the theme script runs. */
+  color-scheme: dark;
+
   /* Modern Color Palette — Monochromatic + Magenta Accent */
   --bg-dark: #080808;
   --panel-dark: rgba(17, 17, 17, 0.85);
@@ -126,11 +130,24 @@
   --header-icon-size: 18px;
   --header-radius: 8px;
   --header-group-radius: 10px;
-  --header-transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --header-transition: background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Browser UI (scrollbars) and D3 fallback colours */
+  --scrollbar-thumb: rgba(255, 255, 255, 0.22);
+  --scrollbar-track: transparent;
+  --viz-link: rgba(255, 255, 255, 0.15);
+  --viz-grid: rgba(255, 255, 255, 0.06);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 }
 
 /* Light Mode Variables — Editorial / Artbook */
-body.light-mode {
+html.light-mode {
+  color-scheme: light;
+
   --bg-dark: #f5f5f0;
   --panel-dark: rgba(255, 255, 255, 0.95);
   --secondary-dark: rgba(255, 255, 255, 1);
@@ -150,125 +167,129 @@ body.light-mode {
   --shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.1);
   --shadow-neon: 0 0 15px rgba(230, 0, 92, 0.12);
   --header-glass: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(240, 239, 234, 0.9));
+  --scrollbar-thumb: rgba(0, 0, 0, 0.28);
+  --scrollbar-track: transparent;
+  --viz-link: rgba(0, 0, 0, 0.12);
+  --viz-grid: rgba(0, 0, 0, 0.06);
   background-color: var(--bg-dark);
   background-image:
     radial-gradient(ellipse at 50% 0%, rgba(0, 0, 0, 0.02) 0%, transparent 60%);
 }
 
-body.light-mode #tooltip {
+html.light-mode #tooltip {
   background: var(--panel-dark);
   backdrop-filter: var(--glass-blur);
 }
 
-body.light-mode header h1 {
+html.light-mode header h1 {
   color: var(--text-main);
 }
 
-body.light-mode #clear-button,
-body.light-mode #shuffle-button,
-body.light-mode #fullscreen-btn,
-body.light-mode #header-share-btn,
-body.light-mode #theme-toggle-btn,
-body.light-mode #header-contact-btn {
+html.light-mode #clear-button,
+html.light-mode #shuffle-button,
+html.light-mode #fullscreen-btn,
+html.light-mode #header-share-btn,
+html.light-mode #theme-toggle-btn,
+html.light-mode #header-contact-btn {
   color: var(--text-main);
 }
 
-body.light-mode #clear-button:hover,
-body.light-mode #shuffle-button:hover,
-body.light-mode #fullscreen-btn:hover,
-body.light-mode #header-share-btn:hover,
-body.light-mode #theme-toggle-btn:hover,
-body.light-mode #header-contact-btn:hover {
+html.light-mode #clear-button:hover,
+html.light-mode #shuffle-button:hover,
+html.light-mode #fullscreen-btn:hover,
+html.light-mode #header-share-btn:hover,
+html.light-mode #theme-toggle-btn:hover,
+html.light-mode #header-contact-btn:hover {
   background: var(--glass-bg);
 }
 
-body.light-mode footer {
+html.light-mode footer {
   color: var(--text-main);
 }
 
-body.light-mode #footer-mission {
+html.light-mode #footer-mission {
   color: var(--text-muted);
 }
 
-body.light-mode #footer-links h3,
-body.light-mode #footer-social-section h3,
-body.light-mode #footer-support h3 {
+html.light-mode #footer-links h3,
+html.light-mode #footer-social-section h3,
+html.light-mode #footer-support h3 {
   color: var(--text-main);
 }
 
-body.light-mode .footer-link {
+html.light-mode .footer-link {
   color: var(--text-muted);
 }
 
-body.light-mode .footer-bottom {
+html.light-mode .footer-bottom {
   color: var(--text-muted);
 }
 
-body.light-mode #current-year {
+html.light-mode #current-year {
   color: var(--text-main);
 }
 
-body.light-mode #theme-toggle-btn:hover {
+html.light-mode #theme-toggle-btn:hover {
   color: var(--accent-pink);
   background: rgba(255, 0, 102, 0.1);
 }
 
-body.light-mode #close-panel {
+html.light-mode #close-panel {
   color: var(--text-main);
   background: var(--glass-bg);
 }
 
-body.light-mode #close-panel:hover {
+html.light-mode #close-panel:hover {
   color: var(--accent-pink);
   background: rgba(255, 0, 102, 0.1);
   border-color: var(--accent-pink);
 }
 
-body.light-mode #close-panel:focus-visible {
+html.light-mode #close-panel:focus-visible {
   box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.4);
 }
 
-body.light-mode .layout-btn {
+html.light-mode .layout-btn {
   color: var(--text-main);
 }
 
-body.light-mode .layout-btn:hover {
+html.light-mode .layout-btn:hover {
   background: var(--glass-bg);
 }
 
-body.light-mode .layout-btn.active {
+html.light-mode .layout-btn.active {
   color: #fff;
 }
 
-body.light-mode #search-input {
+html.light-mode #search-input {
   background: transparent;
   border-color: transparent;
   color: var(--text-main);
 }
 
-body.light-mode #search-input::placeholder {
+html.light-mode #search-input::placeholder {
   color: #64748b;
   opacity: 1;
 }
 
 /* History Banner Light Mode */
-body.light-mode #history-banner p {
+html.light-mode #history-banner p {
   color: var(--text-muted);
 }
 
-body.light-mode #treemap {
+html.light-mode #treemap {
   background: rgba(255, 255, 255, 0.85);
 }
 
-body.light-mode #logo,
-body.light-mode #footer-logo {
+html.light-mode #logo,
+html.light-mode #footer-logo {
   filter: invert(1);
 }
 
-body.light-mode #logo:hover {
+html.light-mode #logo:hover {
   filter: invert(1) drop-shadow(0 3px 5px rgba(0, 0, 0, 0.4));
 }
 
-body.light-mode #footer-logo {
+html.light-mode #footer-logo {
   filter: invert(1) drop-shadow(0 0 10px rgba(0, 0, 0, 0.1));
 }

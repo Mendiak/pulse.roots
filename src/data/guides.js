@@ -261,7 +261,7 @@ export const guides = [
         'Electronic music explained: what it is, how its types and genres relate, and the 14 families of the genre tree, from techno and house to ambient and bass music.',
       h1: 'Electronic music: types, genres and the 14 families',
       lead:
-        'Electronic music is music built primarily from electronic instruments and technology: synthesizers, drum machines, samplers and software. There is no official count of its genres, and any list you find will disagree with the next one. What can be done is to group styles by what they actually share: an origin, a tempo range, a set of machines and a scene. These are the 14 families PulseRoots uses, and why each one holds together.',
+        'Electronic music is music built primarily from electronic instruments and technology: synthesizers, drum machines, samplers and software. There is no official count of its genres, and any list you find will disagree with the next one. What can be done is to group styles by what they actually share: an origin, a tempo range, a set of machines and a scene. These are the 14 families PulseRoots uses, and why each one holds together. If you would rather start from the list, the <a href="/pulse.roots/genres/">catalogue of electronic music genres</a> has every style in the tree.',
       updatedLabel: 'Last updated',
       timelineHeading: 'What happened',
       familiesIntro:
@@ -368,7 +368,7 @@ export const guides = [
         'Qué tipos de música electrónica existen y cómo se relacionan: las 14 familias del árbol, del techno y el house al ambient, el bass o el global club.',
       h1: 'Tipos de música electrónica: cómo se organizan las 14 familias',
       lead:
-        'No hay una cifra oficial de géneros de música electrónica, y cualquier lista que encuentres contradirá a la siguiente. Lo que sí se puede hacer es agrupar los estilos por lo que comparten de verdad: un origen, un rango de tempo, unas máquinas y una escena. Estas son las 14 familias que usa PulseRoots y por qué cada una se sostiene.',
+        'No hay una cifra oficial de géneros de música electrónica, y cualquier lista que encuentres contradirá a la siguiente. Lo que sí se puede hacer es agrupar los estilos por lo que comparten de verdad: un origen, un rango de tempo, unas máquinas y una escena. Estas son las 14 familias que usa PulseRoots y por qué cada una se sostiene. Si prefieres empezar por la lista, el <a href="/pulse.roots/es/genres/">catálogo de géneros de música electrónica</a> tiene todos los estilos del árbol.',
       updatedLabel: 'Última actualización',
       timelineHeading: 'Qué pasó',
       familiesIntro:

@@ -21,6 +21,12 @@ function loadGoogleAnalytics() {
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   window.gtag = gtag;
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+  });
   gtag('js', new Date());
   gtag('config', GA_MEASUREMENT_ID);
 }
@@ -50,6 +56,17 @@ function handleReject() {
 
 function init() {
   const consent = getConsent();
+
+  // Let visitors revisit their decision from the footer at any time.
+  const settingsBtn = document.getElementById('cookie-settings-btn');
+  if (settingsBtn) {
+    settingsBtn.addEventListener('click', () => {
+      localStorage.removeItem(COOKIE_CONSENT_KEY);
+      showBanner();
+      const acceptBtn = document.getElementById('cookie-accept-btn');
+      if (acceptBtn) acceptBtn.focus();
+    });
+  }
 
   if (consent === 'accepted') {
     loadGoogleAnalytics();

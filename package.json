@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "predev": "node scripts/build-map-images.mjs",
-    "build": "node scripts/build-map-images.mjs && astro build && node scripts/flatten-redirects.mjs && node scripts/single-sitemap.mjs",
+    "build": "node scripts/build-map-images.mjs && astro build && node scripts/flatten-redirects.mjs && node scripts/single-sitemap.mjs && node scripts/build-llms-txt.mjs",
     "preview": "astro preview",
     "studio": "node scripts/genre-studio.mjs",
     "icons": "node scripts/build-icons.mjs",

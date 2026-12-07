@@ -1,7 +1,7 @@
 import * as d3 from 'd3';
 import { state } from './state.js';
 import { t } from './i18n.js';
-import { escapeRegex, debounce, slugify } from './utils.js';
+import { debounce } from './utils.js';
 import { track } from './analytics.js';
 
 function resetMobileList() {
@@ -12,8 +12,25 @@ function resetMobileList() {
     if (!itemElement) return;
     const nameSpan = itemElement.querySelector('.genre-name');
     itemElement.classList.remove('searched-item');
-    if (nameSpan) nameSpan.innerHTML = nameSpan.dataset.originalText;
+    if (nameSpan) nameSpan.textContent = nameSpan.dataset.originalText;
   });
+}
+
+// Highlights the first match with real nodes instead of injecting HTML.
+function highlightTerm(element, text, term) {
+  const index = text.toLowerCase().indexOf(term);
+  if (index === -1) {
+    element.textContent = text;
+    return;
+  }
+  const mark = document.createElement('mark');
+  mark.className = 'search-highlight';
+  mark.textContent = text.slice(index, index + term.length);
+  element.replaceChildren(
+    document.createTextNode(text.slice(0, index)),
+    mark,
+    document.createTextNode(text.slice(index + term.length))
+  );
 }
 
 function filterMobileList(term) {
@@ -28,13 +45,13 @@ function filterMobileList(term) {
 
     if (isMatch) {
       itemElement.classList.add('searched-item');
-      const regex = new RegExp(`(${escapeRegex(term)})`, 'gi');
-      nameSpan.innerHTML = originalText.replace(regex, '<mark class="search-highlight">$1</mark>');
+      highlightTerm(nameSpan, originalText, term);
 
       let parent = li.parentElement;
       while (parent && parent.id !== 'mobile-genre-list') {
         if (parent.classList.contains('sub-list')) {
           parent.classList.add('expanded');
+          parent.inert = false;
           const controllingButton = document.querySelector(`[aria-controls="${parent.id}"]`);
           if (controllingButton) {
             controllingButton.setAttribute('aria-expanded', 'true');
@@ -96,9 +113,9 @@ export function performSearch(searchTerm) {
     state.currentMatchIndex = -1;
   }
 
-  // Debounced by the caller, so this fires once per settled query rather than
-  // once per keystroke. Mark it as a key event in GA4 to measure whether
-  // visitors actually use the tree or only read the page.
+  // Debounced at 300 ms by the caller, so this fires once per settled query
+  // rather than once per keystroke. Mark it as a key event in GA4 to measure
+  // whether visitors actually use the tree or only read the page.
   if (term.length >= 3) {
     track('site_search', {
       search_term: term.slice(0, 60),
@@ -177,12 +194,17 @@ export function setupDesktopSearch() {
 
   const debouncedSearch = debounce((term) => performSearch(term), 300);
 
+  function closeSuggestions() {
+    suggestionsContainer.innerHTML = '';
+    suggestionsContainer.classList.add('hidden');
+    searchInput.setAttribute('aria-expanded', 'false');
+    searchInput.removeAttribute('aria-activedescendant');
+  }
+
   function updateSuggestions(term) {
     currentFocus = -1;
     if (!term) {
-      suggestionsContainer.innerHTML = '';
-      suggestionsContainer.classList.add('hidden');
-      searchInput.setAttribute('aria-expanded', 'false');
+      closeSuggestions();
       return;
     }
 
@@ -191,7 +213,7 @@ export function setupDesktopSearch() {
       .slice(0, 10);
 
     if (matches.length > 0) {
-      suggestionsContainer.innerHTML = '';
+      suggestionsContainer.replaceChildren();
       matches.forEach((match, index) => {
         const name = match.data.name || match.data.style;
         const familyNode = match.parent ? (function getRoot(node) {
@@ -206,18 +228,21 @@ export function setupDesktopSearch() {
 
         const div = document.createElement('div');
         div.className = 'suggestion-item';
+        div.id = `search-suggestion-${index}`;
         div.setAttribute('role', 'option');
         div.setAttribute('aria-selected', 'false');
-        div.innerHTML = `
-          <span class="suggestion-name">${name}</span>
-          <span class="suggestion-family">${familyNode}</span>
-        `;
+
+        const nameSpan = document.createElement('span');
+        nameSpan.className = 'suggestion-name';
+        nameSpan.textContent = name;
+        const familySpan = document.createElement('span');
+        familySpan.className = 'suggestion-family';
+        familySpan.textContent = familyNode;
+        div.append(nameSpan, familySpan);
 
         div.addEventListener('click', async () => {
           searchInput.value = name;
-          suggestionsContainer.innerHTML = '';
-          suggestionsContainer.classList.add('hidden');
-          searchInput.setAttribute('aria-expanded', 'false');
+          closeSuggestions();
 
           performSearch(name);
 
@@ -234,13 +259,12 @@ export function setupDesktopSearch() {
       suggestionsContainer.classList.remove('hidden');
       searchInput.setAttribute('aria-expanded', 'true');
     } else {
-      suggestionsContainer.innerHTML = '';
       const empty = document.createElement('div');
       empty.className = 'suggestions-empty';
       empty.setAttribute('role', 'option');
       empty.setAttribute('aria-disabled', 'true');
       empty.textContent = t('search.noResults');
-      suggestionsContainer.appendChild(empty);
+      suggestionsContainer.replaceChildren(empty);
       suggestionsContainer.classList.remove('hidden');
       searchInput.setAttribute('aria-expanded', 'true');
     }
@@ -272,13 +296,11 @@ export function setupDesktopSearch() {
           } else {
             performSearch(term);
           }
-          suggestionsContainer.classList.add('hidden');
-          searchInput.setAttribute('aria-expanded', 'false');
+          closeSuggestions();
         }
       }
     } else if (event.key === 'Escape') {
-      suggestionsContainer.classList.add('hidden');
-      searchInput.setAttribute('aria-expanded', 'false');
+      closeSuggestions();
     }
   });
 
@@ -290,6 +312,9 @@ export function setupDesktopSearch() {
     if (currentFocus < 0) currentFocus = (items.length - 1);
     items[currentFocus].classList.add('active');
     items[currentFocus].setAttribute('aria-selected', 'true');
+    if (items[currentFocus].id) {
+      searchInput.setAttribute('aria-activedescendant', items[currentFocus].id);
+    }
     items[currentFocus].scrollIntoView({ block: 'nearest' });
   }
 
@@ -303,9 +328,7 @@ export function setupDesktopSearch() {
   clearButton.addEventListener('click', () => {
     searchInput.value = '';
     performSearch('');
-    suggestionsContainer.innerHTML = '';
-    suggestionsContainer.classList.add('hidden');
-    searchInput.setAttribute('aria-expanded', 'false');
+    closeSuggestions();
     clearButton.classList.add('hidden');
     state.matchedNodes = [];
     state.currentMatchIndex = -1;

@@ -36,11 +36,13 @@ const jsonLd = JSON.stringify({
 ---
 
 <BaseLayout lang="en" jsonLd={jsonLd}>
-  <div id="scroll-progress-container">
+  <div id="scroll-progress-container" aria-hidden="true">
     <div id="scroll-progress-bar"></div>
   </div>
 
   <Header />
+
+  <div id="scroll-sentinel" aria-hidden="true"></div>
 
   <div id="history-banner">
     <p><strong>Music History:</strong> <span id="history-fact"></span></p>
@@ -83,14 +85,12 @@ const jsonLd = JSON.stringify({
     </button>
   </main>
 
-  <div id="modal-overlay"></div>
-
-  <div id="info-panel" role="dialog" aria-modal="true" aria-label="Genre Information" aria-labelledby="info-panel-title">
+  <dialog id="info-panel" closedby="any" aria-labelledby="info-panel-title">
     <div id="info-content"></div>
     <div id="scroll-indicator" class="hidden">
       <i class="bi bi-arrow-down-circle"></i>
     </div>
-  </div>
+  </dialog>
 
   <!-- mini-player removed -->
 

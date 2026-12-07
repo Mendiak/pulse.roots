@@ -39,7 +39,7 @@
   border: 1px solid var(--glass-border);
   background: var(--overlay-2);
   color: var(--text-main);
-  font-size: 16px;
+  font-size: 1rem;
   font-family: inherit;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -98,23 +98,18 @@
 
 .sub-list {
   padding-left: 20px;
-  max-height: 0;
+  block-size: 0;
   opacity: 0;
-  visibility: hidden;
-  overflow: hidden;
-  will-change: max-height;
-  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1),
-              opacity 0.25s ease,
-              visibility 0s 0.35s;
+  overflow: clip;
+  transition: block-size 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.25s ease;
 }
 
 .sub-list.expanded {
-  max-height: 2000px;
+  block-size: auto;
   opacity: 1;
-  visibility: visible;
-  transition: max-height 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-              opacity 0.3s ease 0.1s,
-              visibility 0s;
+  transition: block-size 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.3s ease 0.1s;
 }
 
 .genre-item {

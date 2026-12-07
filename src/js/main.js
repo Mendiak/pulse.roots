@@ -41,6 +41,10 @@ function str(key) {
 
 let mobileNavBuilt = false;
 
+function prefersReducedMotion() {
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
 function isMobileViewport() {
   return window.matchMedia('(max-width: 768px)').matches;
 }
@@ -74,10 +78,14 @@ async function fetchData() {
     renderStats(data);
 
     // The tree sizes its margins from measured label widths, so wait for the
-    // webfont to load before drawing to avoid measuring the fallback font.
+    // webfont to load before drawing to avoid measuring the fallback font. Cap
+    // the wait so a slow font CDN cannot block the whole visualization.
     if (document.fonts && document.fonts.ready) {
       try {
-        await document.fonts.ready;
+        await Promise.race([
+          document.fonts.ready,
+          new Promise(resolve => setTimeout(resolve, 1200))
+        ]);
       } catch (error) {
         console.warn('Fonts did not finish loading before rendering the tree:', error);
       }
@@ -98,8 +106,13 @@ async function fetchData() {
     function setLayout(layout) {
       if (state.currentLayout === layout) return;
       state.currentLayout = layout;
-      [treeBtn, radialBtn, timelineBtn].forEach(btn => btn && btn.classList.toggle('active', btn.id === `${layout}-layout-btn`));
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      [treeBtn, radialBtn, timelineBtn].forEach(btn => {
+        if (!btn) return;
+        const isActive = btn.id === `${layout}-layout-btn`;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
 
       const container = document.getElementById('visualization-container');
       container.classList.add('switching');
@@ -127,6 +140,7 @@ async function fetchData() {
           const subList = document.getElementById(item.getAttribute('aria-controls'));
           if (subList) {
             subList.classList.add('expanded');
+            subList.inert = false;
           }
         });
         saveAccordionState();
@@ -138,6 +152,7 @@ async function fetchData() {
           const subList = document.getElementById(item.getAttribute('aria-controls'));
           if (subList) {
             subList.classList.remove('expanded');
+            subList.inert = true;
           }
         });
         saveAccordionState();
@@ -226,7 +241,7 @@ function handleUrl() {
       }
     }
   } else {
-    if (infoPanel.classList.contains('visible')) {
+    if (infoPanel.open) {
       closeInfoPanel();
     }
   }
@@ -287,18 +302,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   }
 
-  const modalOverlay = document.getElementById('modal-overlay');
-  if (modalOverlay) modalOverlay.addEventListener('click', closeInfoPanel);
-
-  window.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') {
-      const infoPanel = document.getElementById('info-panel');
-      if (infoPanel.classList.contains('visible')) {
-        closeInfoPanel();
-      }
-    }
-  });
-
   window.addEventListener('popstate', () => {
     handleUrl();
   });
@@ -324,8 +327,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         const subListId = itemElement.getAttribute('aria-controls');
         if (subListId) {
           const subList = document.getElementById(subListId);
-          subList.classList.toggle('expanded');
-          const isExpanded = subList.classList.contains('expanded');
+          const isExpanded = subList.classList.toggle('expanded');
+          subList.inert = !isExpanded;
           itemElement.setAttribute('aria-expanded', isExpanded);
           saveAccordionState();
         }
@@ -387,22 +390,22 @@ document.addEventListener('DOMContentLoaded', async () => {
   const backToTopBtn = document.getElementById('back-to-top-btn');
 
   if (backToTopBtn) {
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 300) {
-        backToTopBtn.style.display = 'block';
-        setTimeout(() => backToTopBtn.style.opacity = '1', 10);
-      } else {
-        backToTopBtn.style.opacity = '0';
-        setTimeout(() => {
-          if (window.scrollY <= 300) backToTopBtn.style.display = 'none';
-        }, 300);
-      }
-    });
+    // A one-pixel sentinel at the top of the page replaces the scroll listener:
+    // the observer fires only when the button actually has to appear.
+    const sentinel = document.getElementById('scroll-sentinel');
+    if (sentinel && 'IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(([entry]) => {
+        backToTopBtn.classList.toggle('is-visible', !entry.isIntersecting);
+      }, { rootMargin: '300px 0px 0px 0px' });
+      observer.observe(sentinel);
+    } else {
+      backToTopBtn.classList.add('is-visible');
+    }
 
     backToTopBtn.addEventListener('click', () => {
       window.scrollTo({
         top: 0,
-        behavior: 'smooth'
+        behavior: prefersReducedMotion() ? 'auto' : 'smooth'
       });
     });
   }
@@ -422,33 +425,22 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (links[2]) links[2].href = `https://www.reddit.com/submit?url=${url}&title=${title}`;
     }
 
-    function openSharePopover() {
-      updateShareLinks();
-      sharePopover.classList.add('visible');
+    // Popover gives us light dismiss, Esc and the top layer for free.
+    sharePopover.addEventListener('beforetoggle', (event) => {
+      if (event.newState === 'open') updateShareLinks();
+    });
+
+    // Position fallback for browsers without CSS anchor positioning: pin the
+    // popover under the button, right-aligned, once it has been shown.
+    if (!CSS.supports('position-anchor', '--share-btn')) {
+      sharePopover.addEventListener('toggle', (event) => {
+        if (event.newState !== 'open') return;
+        const rect = headerShareBtn.getBoundingClientRect();
+        sharePopover.style.position = 'fixed';
+        sharePopover.style.top = `${rect.bottom + 8}px`;
+        sharePopover.style.left = `${Math.max(8, rect.right - sharePopover.offsetWidth)}px`;
+      });
     }
-
-    function closeSharePopover() {
-      sharePopover.classList.remove('visible');
-    }
-
-    headerShareBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      if (sharePopover.classList.contains('visible')) {
-        closeSharePopover();
-      } else {
-        openSharePopover();
-      }
-    });
-
-    document.addEventListener('click', (e) => {
-      if (!headerShareBtn.contains(e.target) && !sharePopover.contains(e.target)) {
-        closeSharePopover();
-      }
-    });
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeSharePopover();
-    });
 
     const popoverCopyBtn = document.getElementById('share-popover-copy');
     if (popoverCopyBtn) {
@@ -474,13 +466,21 @@ document.addEventListener('DOMContentLoaded', async () => {
   initThemeToggle();
 
   const progressBar = document.getElementById('scroll-progress-bar');
-  if (progressBar) {
-    window.addEventListener('scroll', () => {
-      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+  // The CSS scroll-driven animation does the work where supported; only run the
+  // scroll listener fallback when it is not.
+  if (progressBar && !CSS.supports('animation-timeline', 'scroll()')) {
+    let progressFrame = null;
+    const updateProgress = () => {
+      progressFrame = null;
+      const scrolled = window.scrollY;
       const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-      const scrolled = (winScroll / height) * 100;
-      progressBar.style.width = scrolled + '%';
-    });
+      const ratio = height > 0 ? Math.min(scrolled / height, 1) : 0;
+      progressBar.style.transform = `scaleX(${ratio})`;
+    };
+    window.addEventListener('scroll', () => {
+      if (progressFrame === null) progressFrame = requestAnimationFrame(updateProgress);
+    }, { passive: true });
+    updateProgress();
   }
 
   document.addEventListener('keydown', (e) => {
@@ -497,6 +497,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   initShuffle();
 
   function createRipple(e) {
+    if (prefersReducedMotion()) return;
     const btn = e.currentTarget;
     const ripple = document.createElement('span');
     ripple.className = 'ripple';
@@ -518,7 +519,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   const historyBanner = document.getElementById('history-banner');
   const historyFactSpan = document.getElementById('history-fact');
   historyFactSpan.style.opacity = '1';
-  let historyInterval;
 
   async function fetchHistoryFacts(retries = 2) {
     for (let attempt = 0; attempt <= retries; attempt++) {
@@ -537,33 +537,24 @@ document.addEventListener('DOMContentLoaded', async () => {
     return [];
   }
 
-  function displayRandomFact(facts) {
-    if (facts.length === 0) {
-      historyBanner.style.display = 'none';
-      return;
-    }
-
-    historyFactSpan.style.opacity = '0';
-    historyFactSpan.style.transform = 'translateY(8px)';
-
-    setTimeout(() => {
-      const randomIndex = Math.floor(Math.random() * facts.length);
-      const fact = facts[randomIndex];
-      historyFactSpan.innerHTML = `<strong>${fact.date}:</strong> ${fact.fact}`;
-      historyBanner.style.display = 'block';
-      requestAnimationFrame(() => {
-        historyFactSpan.style.opacity = '1';
-        historyFactSpan.style.transform = 'translateY(0)';
-      });
-    }, 500);
+  function displayFact(fact) {
+    const strong = document.createElement('strong');
+    strong.textContent = `${fact.date}:`;
+    historyFactSpan.replaceChildren(strong, document.createTextNode(` ${fact.fact}`));
+    historyBanner.style.display = 'block';
+    historyFactSpan.style.opacity = '1';
+    historyFactSpan.style.transform = 'translateY(0)';
   }
 
   async function startHistoryBanner() {
     const facts = await fetchHistoryFacts();
-    if (facts.length > 0) {
-      displayRandomFact(facts);
-      historyInterval = setInterval(() => displayRandomFact(facts), 10000);
+    if (facts.length === 0) {
+      historyBanner.style.display = 'none';
+      return;
     }
+    // One fact per visit instead of a 10 s loop: no auto-updating content
+    // (WCAG 2.2.2), no timer running in a background tab and no innerHTML.
+    displayFact(facts[Math.floor(Math.random() * facts.length)]);
   }
 
   startHistoryBanner();

@@ -15,6 +15,7 @@
   filter: drop-shadow(0 0 5px rgba(255, 0, 102, 0.3));
 }
 
+.node.searched-node text,
 .searched-node text {
   font-weight: 500;
   fill: var(--accent-pink);
@@ -29,11 +30,11 @@
 
 .active-searched-node text {
   fill: var(--accent-pink) !important;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 600;
 }
 
-body.light-mode .active-searched-node text {
+html.light-mode .active-searched-node text {
   fill: var(--accent-pink) !important;
 }
 

@@ -1,20 +1,33 @@
 export function initParticles() {
   if (window.innerWidth <= 1024) return;
 
+  const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (motionQuery.matches) return;
+
   const canvas = document.createElement('canvas');
   canvas.id = 'particles-canvas';
+  canvas.setAttribute('aria-hidden', 'true');
   document.body.insertBefore(canvas, document.body.firstChild);
   const ctx = canvas.getContext('2d');
 
   let width, height;
-  let particles = [];
+  const particles = [];
 
   function resize() {
-    width = canvas.width = window.innerWidth;
-    height = canvas.height = window.innerHeight;
+    width = window.innerWidth;
+    height = window.innerHeight;
+    // Cap the pixel ratio: 3x on phones triples the fill cost for no visible gain.
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
 
-  window.addEventListener('resize', resize);
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(resize, 200);
+  });
   resize();
 
   class Particle {
@@ -36,7 +49,7 @@ export function initParticles() {
       else if (this.y < 0) this.y = height;
     }
     draw() {
-      const isLight = document.body.classList.contains('light-mode');
+      const isLight = document.documentElement.classList.contains('light-mode');
       ctx.fillStyle = isLight ? `rgba(0, 0, 0, ${this.opacity * 0.5})` : `rgba(255, 255, 255, ${this.opacity * 0.6})`;
       ctx.beginPath();
       ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
@@ -44,14 +57,18 @@ export function initParticles() {
     }
   }
 
-  const particleCount = Math.floor((width * height) / 9000);
+  const particleCount = Math.min(140, Math.floor((width * height) / 16000));
   for (let i = 0; i < particleCount; i++) {
     particles.push(new Particle());
   }
 
-  let animationId;
+  let animationId = null;
 
   function animate() {
+    if (document.hidden || motionQuery.matches) {
+      animationId = null;
+      return;
+    }
     ctx.clearRect(0, 0, width, height);
     for (let i = 0; i < particles.length; i++) {
       particles[i].update();
@@ -60,13 +77,31 @@ export function initParticles() {
     animationId = requestAnimationFrame(animate);
   }
 
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) {
+  function start() {
+    if (animationId === null) animate();
+  }
+
+  function stop() {
+    if (animationId !== null) {
       cancelAnimationFrame(animationId);
+      animationId = null;
+    }
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stop();
+    else start();
+  });
+
+  // Honour a change of the OS motion preference without reloading.
+  motionQuery.addEventListener('change', (event) => {
+    if (event.matches) {
+      stop();
+      ctx.clearRect(0, 0, width, height);
     } else {
-      animate();
+      start();
     }
   });
 
-  animate();
+  start();
 }

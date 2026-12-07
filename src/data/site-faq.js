@@ -21,6 +21,14 @@ export const siteFaq = {
       q: 'Can I listen to an example of each genre?',
       a: 'Yes. Every genre page includes an example track linked to Spotify, so you can hear the sound being described. A Spotify account may be required for full playback; previews are available to everyone.',
     },
+    {
+      q: 'Is PulseRoots free?',
+      a: 'Yes. The tree, the timeline and every genre page are free to browse. There are no accounts, paywalls or ads; the project is supported by voluntary donations.',
+    },
+    {
+      q: 'Can I use PulseRoots for a class or an article?',
+      a: 'Yes. The tree works as a reference for lessons, playlists, articles and radio shows. Link to the genre pages you use, and credit PulseRoots plus the sources listed on each page.',
+    },
   ],
   es: [
     {
@@ -38,6 +46,14 @@ export const siteFaq = {
     {
       q: '¿Puedo escuchar un ejemplo de cada género?',
       a: 'Sí. Cada página de género incluye una pista de ejemplo enlazada a Spotify para que escuches el sonido descrito. Puede que necesites una cuenta de Spotify para la reproducción completa; las vistas previas están disponibles para todo el mundo.',
+    },
+    {
+      q: '¿PulseRoots es gratis?',
+      a: 'Sí. El árbol, la línea de tiempo y todas las páginas de género son gratuitos. No hay cuentas, muros de pago ni anuncios; el proyecto se sostiene con donaciones voluntarias.',
+    },
+    {
+      q: '¿Puedo usar PulseRoots en clase o en un artículo?',
+      a: 'Sí. El árbol sirve como referencia para clases, listas de reproducción, artículos y programas de radio. Enlaza las páginas que uses y cita a PulseRoots junto con las fuentes de cada página.',
     },
   ],
 };

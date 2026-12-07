@@ -26,8 +26,8 @@ const faq = siteFaq[lang];
 
   <p class="site-explainer-more">
     {lang === 'es'
-      ? <><a href="/pulse.roots/es/sitemap/">Ver todos los géneros</a> o <a href="/pulse.roots/es/about/">leer más sobre el proyecto</a>.</>
-      : <><a href="/pulse.roots/sitemap/">See all genres</a> or <a href="/pulse.roots/about/">read more about the project</a>.</>}
+      ? <><a href="/pulse.roots/es/sitemap/">Ver los 300+ géneros</a> o <a href="/pulse.roots/es/about/">cómo se construye el árbol</a>.</>
+      : <><a href="/pulse.roots/sitemap/">Browse all 300+ genres</a> or <a href="/pulse.roots/about/">see how the tree is built</a>.</>}
   </p>
 </section>
 
@@ -53,6 +53,7 @@ const faq = siteFaq[lang];
     color: var(--text-muted);
     line-height: 1.75;
     margin: 0 0 12px;
+    max-width: 60ch;
   }
 
   #site-explainer a {
