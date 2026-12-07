@@ -272,7 +272,7 @@ export function showInfoPanel(inputData, accentColor = '#ff0066', { syncUrl = tr
     embedDiv.className = 'panel-hero-embed';
     embedDiv.innerHTML = `
       <iframe
-        src="https://open.spotify.com/embed/track/${itemData.spotify_track_id}?utm_source=generator"
+        src="https://open.spotify.com/embed/track/${itemData.spotify_track_id}?utm_source=generator&theme=0"
         width="100%"
         height="80"
         frameBorder="0"
