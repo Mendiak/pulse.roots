@@ -18,13 +18,46 @@ const ICONS = [
   'arrow-down-circle', 'arrow-left', 'arrow-repeat', 'arrow-up',
   'arrow-up-circle', 'arrow-up-right-circle', 'bullseye', 'check-circle-fill',
   'check-lg', 'chevron-down', 'chevron-right', 'chevron-up', 'clipboard',
-  'clock-history', 'code-slash', 'compass', 'cup-hot', 'diagram-3',
-  'diagram-3-fill', 'envelope', 'exclamation-triangle', 'facebook', 'fullscreen',
-  'github', 'info-circle', 'info-circle-fill', 'journal-text', 'keyboard',
-  'lightbulb', 'moon', 'patch-question', 'person-check', 'reddit', 'send',
-  'share', 'share-fill', 'shield-lock', 'shuffle', 'soundwave', 'spotify',
-  'tag-fill', 'twitter-x', 'vector-pen', 'wikipedia', 'x-lg',
+  'clipboard-check-fill', 'clock-history', 'code-slash', 'compass', 'cup-hot',
+  'diagram-3', 'diagram-3-fill', 'envelope', 'exclamation-triangle', 'facebook',
+  'fullscreen', 'fullscreen-exit', 'github', 'info-circle', 'info-circle-fill',
+  'journal-text', 'keyboard', 'lightbulb', 'moon', 'patch-question',
+  'person-check', 'reddit', 'send', 'share', 'share-fill', 'shield-lock',
+  'shuffle', 'soundwave', 'spotify', 'sun', 'tag-fill', 'toggle-on',
+  'twitter-x', 'vector-pen', 'wikipedia', 'x-lg',
 ];
+
+// Scan every `bi-<name>` usage in src/ so a new icon can never ship as a
+// colour-filled square just because nobody remembered to add it above.
+async function verifyUsage() {
+  const files = [];
+  const walk = async dir => {
+    for (const entry of await fs.readdir(dir, { withFileTypes: true })) {
+      const full = `${dir}/${entry.name}`;
+      if (entry.isDirectory()) await walk(full);
+      else if (/\.(astro|js|mjs|css|html)$/.test(entry.name) && entry.name !== 'icons.css') files.push(full);
+    }
+  };
+  await walk('src');
+  const listed = new Set(ICONS);
+  const missing = new Map();
+  for (const file of files) {
+    const text = await fs.readFile(file, 'utf-8');
+    for (const match of text.matchAll(/\bbi-([a-z0-9]+(?:-[a-z0-9]+)*)\b/g)) {
+      const name = match[1];
+      if (!listed.has(name)) {
+        if (!missing.has(name)) missing.set(name, new Set());
+        missing.get(name).add(file);
+      }
+    }
+  }
+  if (missing.size) {
+    const detail = [...missing].map(([name, where]) => `  - bi-${name} (${[...where].join(', ')})`).join('\n');
+    throw new Error(`icon(s) used in src/ but missing from ICONS in scripts/build-icons.mjs:\n${detail}`);
+  }
+}
+
+await verifyUsage();
 
 const escape = svg => svg
   .replace(/\s+/g, ' ')
