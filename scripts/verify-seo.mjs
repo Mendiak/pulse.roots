@@ -98,6 +98,9 @@ for (const page of pages.filter(p => p.isRedirect)) {
 const sitemapFile = path.join(DIST, 'sitemap-0.xml');
 const sitemapIndexFile = path.join(DIST, 'sitemap-index.xml');
 const singleSitemapFile = path.join(DIST, 'sitemap.xml');
+// Second, never-submitted path for Search Console when the first one stays
+// "Pending" forever. Both must stay byte-identical to sitemap-0.xml.
+const altSitemapFile = path.join(DIST, 'sitemaps', 'all.xml');
 
 if (!fs.existsSync(sitemapIndexFile)) fail('sitemap-index.xml is missing');
 if (!fs.existsSync(sitemapFile)) {
@@ -107,16 +110,22 @@ if (!fs.existsSync(sitemapFile)) {
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   const seen = new Set();
 
-  // sitemap.xml is the copy submitted to Search Console. If it ever drifts from
-  // sitemap-0.xml, Google would index a stale URL set without anyone noticing.
-  if (!fs.existsSync(singleSitemapFile)) {
-    fail('sitemap.xml is missing (run scripts/single-sitemap.mjs)');
-  } else {
-    const singleXml = fs.readFileSync(singleSitemapFile, 'utf-8');
-    if (/<sitemapindex\b/.test(singleXml)) fail('sitemap.xml is a sitemap index, expected a <urlset>');
-    const singleLocs = [...singleXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
-    if (singleLocs.length !== locs.length || singleLocs.some((loc, i) => loc !== locs[i])) {
-      fail('sitemap.xml does not match sitemap-0.xml');
+  // sitemap.xml (and its twin sitemaps/all.xml) is the copy submitted to
+  // Search Console. If either drifts from sitemap-0.xml, Google would index a
+  // stale URL set without anyone noticing.
+  for (const [label, file] of [
+    ['sitemap.xml', singleSitemapFile],
+    ['sitemaps/all.xml', altSitemapFile],
+  ]) {
+    if (!fs.existsSync(file)) {
+      fail(`${label} is missing (run scripts/single-sitemap.mjs)`);
+      continue;
+    }
+    const copy = fs.readFileSync(file, 'utf-8');
+    if (/<sitemapindex\b/.test(copy)) fail(`${label} is a sitemap index, expected a <urlset>`);
+    const copyLocs = [...copy.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+    if (copyLocs.length !== locs.length || copyLocs.some((loc, i) => loc !== locs[i])) {
+      fail(`${label} does not match sitemap-0.xml`);
     }
   }
 
@@ -163,6 +172,20 @@ for (const page of pages) {
 }
 for (const [href, count] of brokenLinks) {
   fail(`broken internal link (${count}x): ${href}`);
+}
+
+// Trailing-slash canonicalisation: every page canonical ends in `/`, so an
+// internal link to a directory without the slash costs a redirect hop (and,
+// for /pulse.roots/es, splits GA/landing-page reports from the real URL).
+for (const page of pages) {
+  const hrefs = [...page.html.matchAll(/href="(\/pulse\.roots[^"]*)"/g)].map(m => m[1]);
+  for (const raw of new Set(hrefs)) {
+    const href = raw.replace(/[?#].*$/, '');
+    if (href === '/pulse.roots') continue;
+    if (href.endsWith('/')) continue;
+    if (/\.[a-z0-9]+$/i.test(href)) continue; // files and legacy .html redirects
+    fail(`${page.url} links to a non-canonical URL without trailing slash: ${raw}`);
+  }
 }
 
 /* --------------------------------------------------------------- metadata */
@@ -312,8 +335,8 @@ if (!fs.existsSync(robotsTxt)) {
   if (!txt.includes(`Sitemap: ${SITE}${BASE}/sitemap.xml`)) {
     fail('robots.txt does not reference sitemap.xml');
   }
-  if (!txt.includes(`Sitemap: ${SITE}${BASE}/sitemap-index.xml`)) {
-    fail('robots.txt does not reference sitemap-index.xml');
+  if (txt.includes('sitemap-index.xml') || txt.includes('sitemap-0.xml')) {
+    fail('robots.txt still advertises the sitemap index/part; keep one flat sitemap.xml');
   }
   if (!/Disallow:\s*\/pulse\.roots\/thanks\//.test(txt)) {
     fail('robots.txt does not disallow /thanks/');

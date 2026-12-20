@@ -1,5 +1,5 @@
 /**
- * Publish a plain `/sitemap.xml` next to Astro's sitemap index.
+ * Publish plain `/sitemap.xml` copies next to Astro's sitemap index.
  *
  * `@astrojs/sitemap` always writes `sitemap-index.xml` + `sitemap-0.xml`, even
  * when the site only has a few hundred URLs. Search Console has shown the
@@ -8,9 +8,14 @@
  * it counts anything. The site is far below the 50,000-URL / 50 MB limit, so a
  * single `<urlset>` is all we need.
  *
+ * Two flat copies are written:
+ *   - `sitemap.xml` (advertised in llms.txt, the page head and docs),
+ *   - `sitemaps/all.xml` (a second path on purpose: Search Console can keep a
+ *     submitted sitemap URL in "Pending" for a long time without ever fetching
+ *     it, and a never-submitted path gets picked up as a fresh request).
+ *
  * `sitemap-0.xml` is kept untouched (it is what the index points to and what
- * `verify-seo.mjs` validates); `sitemap.xml` is a byte-identical copy that is
- * submitted to Search Console and advertised in robots.txt.
+ * `verify-seo.mjs` validates); both flat copies are byte-identical to it.
  *
  *   node scripts/single-sitemap.mjs
  */
@@ -20,7 +25,10 @@ import path from 'node:path';
 
 const DIST = path.resolve('dist');
 const source = path.join(DIST, 'sitemap-0.xml');
-const target = path.join(DIST, 'sitemap.xml');
+const targets = [
+  path.join(DIST, 'sitemap.xml'),
+  path.join(DIST, 'sitemaps', 'all.xml'),
+];
 
 if (!fs.existsSync(source)) {
   console.error('dist/sitemap-0.xml not found. Run `astro build` first.');
@@ -37,7 +45,9 @@ if (/<sitemapindex\b/.test(xml)) {
   process.exit(1);
 }
 
-fs.writeFileSync(target, xml, 'utf-8');
-
 const urls = (xml.match(/<loc>/g) || []).length;
-console.log(`Wrote dist/sitemap.xml (${urls} URLs) from dist/sitemap-0.xml.`);
+for (const target of targets) {
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  fs.writeFileSync(target, xml, 'utf-8');
+  console.log(`Wrote ${path.relative(process.cwd(), target)} (${urls} URLs) from dist/sitemap-0.xml.`);
+}

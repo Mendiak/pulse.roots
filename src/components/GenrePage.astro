@@ -211,19 +211,22 @@ const metaDesc = metaLead ? `${ambiguousPrefix}${metaLead}.${metaTail}` : copy.m
 const isFamily = breadcrumbs.length === 0;
 
 // Keyword-first title, trimmed to stay inside the ~60 character SERP limit.
-// Family pages carry the style count because "techno subgenres", "all techno
-// genres" and "types of techno" are the queries they already rank for; the old
-// generic suffix matched none of them exactly. Every fallback differs per
-// language so a style that keeps its English name in Spanish never shares a
-// title across locales.
+// Family pages carry the style count and the words their queries actually use
+// ("techno subgenres", "techno genres", "types of techno", "techno styles"),
+// while every fallback differs per language so a style that keeps its English
+// name in Spanish never shares a title across locales.
+const familyBase = /music$/i.test(displayName) ? displayName : `${displayName} Music`;
 const titleCandidates = isFamily
   ? [
       lang === 'es'
-        ? `${displayName}: ${descendantCount} estilos y subgéneros | PulseRoots`
-        : `${displayName}: ${descendantCount} Subgenres & Styles | PulseRoots`,
+        ? `${displayName}: ${descendantCount} tipos, subgéneros y estilos | PulseRoots`
+        : `${familyBase}: ${descendantCount} Subgenres, Genres & Types | PulseRoots`,
       lang === 'es'
-        ? `${displayName}: tipos, subgéneros y artistas | PulseRoots`
-        : `${displayName}: Subgenres, Genres & Artists | PulseRoots`,
+        ? `${displayName}: subgéneros, tipos y artistas | PulseRoots`
+        : `${familyBase}: Subgenres, Genres & Types | PulseRoots`,
+      lang === 'es'
+        ? `${displayName}: subgéneros y estilos | PulseRoots`
+        : `${displayName}: Subgenres & Styles | PulseRoots`,
     ]
   : [
       `${displayName}: ${copy.titleSuffix} | PulseRoots`,

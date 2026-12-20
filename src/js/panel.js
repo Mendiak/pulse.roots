@@ -585,7 +585,7 @@ async function handlePanelClosed() {
   }
 
   if (window.location.pathname.includes('/genres/')) {
-    const homePath = `${state.BASE_PATH}${window.PR_LANG === 'es' ? '/es' : '/'}`;
+    const homePath = `${state.BASE_PATH}${window.PR_LANG === 'es' ? '/es/' : '/'}`;
     history.pushState(null, '', homePath);
 
     // Keep the document metadata in sync with the URL the panel is closing to,

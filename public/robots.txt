@@ -3,7 +3,8 @@ Allow: /
 Disallow: /pulse.roots/thanks/
 Disallow: /pulse.roots/es/thanks/
 
-# Single-file sitemap is the canonical one submitted to Search Console. The
-# index is kept in sync for tools that expect the @astrojs/sitemap layout.
+# Google only reads robots.txt at the origin root, so these Sitemap lines do
+# not affect Googlebot on a github.io project page; they are kept for crawlers
+# that honour per-directory robots files. The sitemap that matters is the flat
+# urlset at /sitemap.xml, submitted in Search Console.
 Sitemap: https://mendiak.github.io/pulse.roots/sitemap.xml
-Sitemap: https://mendiak.github.io/pulse.roots/sitemap-index.xml
