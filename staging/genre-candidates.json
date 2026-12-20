@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-20",
   "candidates": [
     {
       "id": "dub",
@@ -844,7 +844,7 @@
         "Kwaito",
         "Amapiano"
       ],
-      "status": "draft",
+      "status": "published",
       "priority": 3,
       "placement": {
         "verdict": "substyle",
@@ -856,31 +856,35 @@
           ]
         ],
         "rationale": "Variante de amapiano con tempo y bajo propios, con escena sudafricana activa. Amapiano ya está; falta su rama.",
-        "sources": [],
-        "reviewed": false
+        "sources": [
+          "no hay wikipedia"
+        ],
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "3-Step / Sgija is a South African electronic music movement that blends the roots of Afro House with influences from Amapiano and traditional African rhythms. Defined by its distinctive three-step syncopated grooves, organic percussion, deep basslines and hypnotic atmospheres, it delivers an immersive, tribal and minimalistic sound that bridges African musical heritage with contemporary electronic music, designed for both the dancefloor and deeper listening.",
+      "description_es": "El 3-Step / Sgija es una corriente de música electrónica originaria de Sudáfrica que combina las raíces del Afro House con influencias del Amapiano y los ritmos tradicionales africanos. Se caracteriza por sus patrones rítmicos sincopados de tres golpes, percusiones orgánicas, bajos profundos y atmósferas hipnóticas. Un sonido envolvente, tribal y minimalista que fusiona tradición africana y electrónica contemporánea, pensado tanto para la pista de baile como para una escucha inmersiva.",
+      "example": "Thakzin - The Magnificent Dance",
+      "spotify_track_id": "79YHhdAJp2IXcDxLllHX5K",
       "key_artists": [
         {
           "name": "Felo Le Tee",
-          "url": ""
+          "url": "6k8odn7NzzTT4K3NBNtsfV"
         },
         {
           "name": "DBN Gogo",
-          "url": ""
+          "url": "3Oa0mJQWQrUOqJ8fcLuu7l"
         },
         {
           "name": "Sfarzo Rtee",
-          "url": ""
+          "url": "2kzWkuJM5Na5hINP7akcJj"
         }
       ],
       "wikipedia_url": "",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-20",
+      "publishedAt": "2026-12-20T07:01:47.174Z",
+      "publishedUrl": "/genres/house/kwaito/amapiano/sgija-3-step/"
     },
     {
       "id": "afrobeats",
@@ -935,7 +939,7 @@
         "Chill-out",
         "Synthwave"
       ],
-      "status": "draft",
+      "status": "published",
       "priority": 2,
       "placement": {
         "verdict": "substyle",
@@ -944,30 +948,32 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Synthwave#Darksynth"
         ],
-        "reviewed": false
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "Darksynth is a subgenre of electronic music heavily inspired by 1980s horror, science fiction and action movie soundtracks. It blends elements of Synthwave, Industrial and EBM with aggressive synthesizers, distorted basslines, hard-hitting drums and dark, cinematic atmospheres. Its sound evokes futuristic urban landscapes, neon-lit streets, tension and dystopian worlds, delivering an intense, retrofuturistic and high-energy listening experience.",
+      "description_es": "El Darksynth es un subgénero de la música electrónica inspirado en las bandas sonoras del cine de terror, ciencia ficción y acción de los años 80. Combina elementos del Synthwave, Industrial y EBM con sintetizadores agresivos, bajos distorsionados, baterías contundentes y atmósferas oscuras y cinematográficas. Su sonido evoca paisajes urbanos futuristas, neones, tensión y mundos distópicos, creando una experiencia intensa, retrofuturista y cargada de energía.",
+      "example": "Carpenter Brut - Turbo Killer",
+      "spotify_track_id": "10qbHF920zH5K8C8IcE5AL",
       "key_artists": [
         {
           "name": "Perturbator",
-          "url": ""
+          "url": "244uLu9lkdw39BJwlul3k8"
         },
         {
           "name": "Carpenter Brut",
-          "url": ""
+          "url": "1l2oLiukA9i5jEtIyNWIEP"
         },
         {
           "name": "Dance with the Dead",
-          "url": ""
+          "url": "2KtnZQwMQJN3uyI8eHZRvm"
         }
       ],
-      "wikipedia_url": "",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Synthwave#Darksynth",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-20",
+      "publishedAt": "2026-12-20T07:05:35.696Z",
+      "publishedUrl": "/genres/chill-out/synthwave/darksynth/"
     },
     {
       "id": "outrun",

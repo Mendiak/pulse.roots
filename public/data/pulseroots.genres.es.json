@@ -2667,7 +2667,30 @@
                                 "url": "0N3AcLTAS3vcx93PxN2Agb"
                             }
                         ],
-                        "wikipedia_url": "https://en.wikipedia.org/wiki/Amapiano"
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Amapiano",
+                        "substyles": [
+                            {
+                                "style": "Sgija / 3-step",
+                                "description": "El 3-Step / Sgija es una corriente de música electrónica originaria de Sudáfrica que combina las raíces del Afro House con influencias del Amapiano y los ritmos tradicionales africanos. Se caracteriza por sus patrones rítmicos sincopados de tres golpes, percusiones orgánicas, bajos profundos y atmósferas hipnóticas. Un sonido envolvente, tribal y minimalista que fusiona tradición africana y electrónica contemporánea, pensado tanto para la pista de baile como para una escucha inmersiva.",
+                                "example": "Thakzin - The Magnificent Dance",
+                                "spotify_track_id": "79YHhdAJp2IXcDxLllHX5K",
+                                "key_artists": [
+                                    {
+                                        "name": "Felo Le Tee",
+                                        "url": "6k8odn7NzzTT4K3NBNtsfV"
+                                    },
+                                    {
+                                        "name": "DBN Gogo",
+                                        "url": "3Oa0mJQWQrUOqJ8fcLuu7l"
+                                    },
+                                    {
+                                        "name": "Sfarzo Rtee",
+                                        "url": "2kzWkuJM5Na5hINP7akcJj"
+                                    }
+                                ],
+                                "substyles": []
+                            }
+                        ]
                     }
                 ]
             }
@@ -5185,7 +5208,31 @@
                         "url": "3PALZKWkpwjRvBsRmhlVSS"
                     }
                 ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Synthwave"
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Synthwave",
+                "substyles": [
+                    {
+                        "style": "Darksynth",
+                        "description": "El Darksynth es un subgénero de la música electrónica inspirado en las bandas sonoras del cine de terror, ciencia ficción y acción de los años 80. Combina elementos del Synthwave, Industrial y EBM con sintetizadores agresivos, bajos distorsionados, baterías contundentes y atmósferas oscuras y cinematográficas. Su sonido evoca paisajes urbanos futuristas, neones, tensión y mundos distópicos, creando una experiencia intensa, retrofuturista y cargada de energía.",
+                        "example": "Carpenter Brut - Turbo Killer",
+                        "spotify_track_id": "10qbHF920zH5K8C8IcE5AL",
+                        "key_artists": [
+                            {
+                                "name": "Perturbator",
+                                "url": "244uLu9lkdw39BJwlul3k8"
+                            },
+                            {
+                                "name": "Carpenter Brut",
+                                "url": "1l2oLiukA9i5jEtIyNWIEP"
+                            },
+                            {
+                                "name": "Dance with the Dead",
+                                "url": "2KtnZQwMQJN3uyI8eHZRvm"
+                            }
+                        ],
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Synthwave#Darksynth",
+                        "substyles": []
+                    }
+                ]
             },
             {
                 "name": "Horror Synth",
