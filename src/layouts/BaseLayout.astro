@@ -132,7 +132,7 @@ const structuredData = JSON.stringify({
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="light dark" id="meta-color-scheme">
 
   <title>{title}</title>
 
@@ -153,6 +153,10 @@ const structuredData = JSON.stringify({
     (function() {
       try {
         var stored = localStorage.getItem('theme');
+        var schemeMeta = document.getElementById('meta-color-scheme');
+        if (schemeMeta && (stored === 'light' || stored === 'dark')) {
+          schemeMeta.setAttribute('content', stored);
+        }
         var light = stored ? stored === 'light' : window.matchMedia('(prefers-color-scheme: light)').matches;
         if (light) document.documentElement.classList.add('light-mode');
         var meta = document.getElementById('meta-theme-color');

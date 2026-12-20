@@ -58,12 +58,14 @@ const faq = siteFaq[lang];
 
   #site-explainer a {
     color: var(--accent-pink);
-    text-decoration: none;
-    border-bottom: 1px solid rgba(255, 0, 102, 0.35);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    text-decoration-color: rgba(255, 0, 102, 0.35);
   }
 
   #site-explainer a:hover {
-    border-bottom-color: var(--accent-pink);
+    text-decoration-color: var(--accent-pink);
   }
 
   .site-faq {

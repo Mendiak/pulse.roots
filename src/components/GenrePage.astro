@@ -394,8 +394,8 @@ const genreScript = `window.PR_LANG='${lang}';window.PR_I18N={};window.PR_I18N_F
             ? 'Sigue la música electrónica desde sus primeros experimentos en 1897 hasta hoy: los inventos, las escenas y los discos que la hicieron avanzar. Pasa el cursor sobre un punto para leer qué pasó; los anillos discontinuos abren la fuente.'
             : 'Follow electronic music from its first experiments in 1897 to today: the inventions, the scenes and the records that pushed it forward. Hover a dot to read what happened; dashed rings open a source.'}</p>
         </div>
-        <div id="loading-spinner" class="hidden">
-          <div class="spinner"></div>
+        <div id="loading-spinner" class="hidden" role="status">
+          <progress class="spinner" aria-label={copy.loading}></progress>
           <p>{copy.loading}</p>
         </div>
         <svg id="treemap"></svg>

@@ -186,7 +186,7 @@ async function fetchData() {
         retryBtn.addEventListener('click', () => {
           loadingSpinner.classList.remove('error');
           loadingSpinner.classList.add('hidden');
-          loadingSpinner.innerHTML = '';
+          loadingSpinner.replaceChildren();
           fetchData();
         });
       }
@@ -295,7 +295,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       mobileClearButton.classList.toggle('hidden', !term);
     });
     mobileSearchInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') e.preventDefault();
+      // Don't swallow the Enter that confirms an IME composition.
+      if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229) e.preventDefault();
     });
   }
 

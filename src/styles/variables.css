@@ -23,8 +23,10 @@
 /* --- Root Variables & General Styles --- */
 :root {
   /* Let the browser theme native UI (scrollbars, form controls, canvas) and
-     resolve prefers-color-scheme before the theme script runs. */
-  color-scheme: dark;
+     resolve prefers-color-scheme before the theme script runs. The head script
+     pins <meta name="color-scheme"> for stored overrides; the :has() rules
+     below map that meta back to the property so the cascade follows it. */
+  color-scheme: light dark;
 
   /* Modern Color Palette — Monochromatic + Magenta Accent */
   --bg-dark: #080808;
@@ -144,7 +146,15 @@
   scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 }
 
-/* Light Mode Variables — Editorial / Artbook */
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+/* Light Mode Variables - Editorial / Artbook */
 html.light-mode {
   color-scheme: light;
 

@@ -56,16 +56,13 @@ export function generateGenreTreeHtml(lang = 'en') {
 function buildTreeHtml(allGenres, lang) {
   const prefix = lang ? `/${lang}` : '';
 
-  const childrenMap = {};
-  for (const info of allGenres) {
+  const childrenMap = Object.groupBy(allGenres, info => {
     const parts = info.fullSlugPath.split('/');
-    const parentKey = parts.slice(0, -1).join('/');
-    if (!childrenMap[parentKey]) childrenMap[parentKey] = [];
-    childrenMap[parentKey].push(info);
-  }
+    return parts.slice(0, -1).join('/');
+  });
 
-  for (const key of Object.keys(childrenMap)) {
-    childrenMap[key].sort((a, b) => a.genreName.localeCompare(b.genreName));
+  for (const children of Object.values(childrenMap)) {
+    children.sort((a, b) => a.genreName.localeCompare(b.genreName));
   }
 
   function buildNestedList(parentKey) {

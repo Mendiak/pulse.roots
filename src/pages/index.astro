@@ -55,8 +55,8 @@ const jsonLd = JSON.stringify({
       </div>
 
       <div id="visualization-container">
-        <div id="loading-spinner" class="hidden">
-          <div class="spinner"></div>
+        <div id="loading-spinner" class="hidden" role="status">
+          <progress class="spinner" aria-label="Loading genres"></progress>
           <p>Loading genres...</p>
         </div>
         <div id="timeline-intro" class="timeline-intro" hidden>

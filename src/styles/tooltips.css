@@ -70,12 +70,14 @@
   color: var(--accent-pink);
   font-weight: 600;
   font-size: 0.75rem;
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: transparent;
   letter-spacing: 0.3px;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.15s ease;
+  transition: text-decoration-color 0.15s ease;
 }
 
 .tl-link:hover {
-  border-bottom-color: var(--accent-pink);
+  text-decoration-color: var(--accent-pink);
 }

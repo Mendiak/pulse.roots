@@ -156,7 +156,7 @@
   margin-bottom: 24px;
 }
 
-#info-panel h2 {
+#info-panel h1 {
   margin: 0;
   color: var(--text-main);
   font-size: 1.625rem;
@@ -182,17 +182,35 @@
 }
 
 .animate-entry > * {
+  --stagger-step: 0.1s;
   opacity: 0;
   animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-.animate-entry > *:nth-child(1) { animation-delay: 0.1s; }
-.animate-entry > *:nth-child(2) { animation-delay: 0.2s; }
-.animate-entry > *:nth-child(3) { animation-delay: 0.3s; }
-.animate-entry > *:nth-child(4) { animation-delay: 0.4s; }
-.animate-entry > *:nth-child(5) { animation-delay: 0.5s; }
-.animate-entry > *:nth-child(6) { animation-delay: 0.6s; }
-.animate-entry > *:nth-child(7) { animation-delay: 0.7s; }
+/* Modern browsers: derive each child's delay from its sibling position. */
+@supports (animation-delay: calc(sibling-index() * 0.1s)) {
+  .animate-entry > * {
+    animation-delay: calc(sibling-index() * var(--stagger-step));
+  }
+}
+
+/* Fallback for browsers without sibling-index(): fixed first seven items. */
+@supports not (animation-delay: calc(sibling-index() * 0.1s)) {
+  .animate-entry > *:nth-child(1) { animation-delay: 0.1s; }
+  .animate-entry > *:nth-child(2) { animation-delay: 0.2s; }
+  .animate-entry > *:nth-child(3) { animation-delay: 0.3s; }
+  .animate-entry > *:nth-child(4) { animation-delay: 0.4s; }
+  .animate-entry > *:nth-child(5) { animation-delay: 0.5s; }
+  .animate-entry > *:nth-child(6) { animation-delay: 0.6s; }
+  .animate-entry > *:nth-child(7) { animation-delay: 0.7s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-entry > * {
+    animation: none;
+    opacity: 1;
+  }
+}
 
 
 .panel-sticky-header {
@@ -214,7 +232,7 @@
   width: 100%;
 }
 
-#info-panel h2 i {
+#info-panel h1 i {
   color: var(--panel-accent-color, var(--accent-pink));
   font-size: 0.8em;
 }

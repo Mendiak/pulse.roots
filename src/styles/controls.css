@@ -108,14 +108,115 @@
   color: var(--accent-pink);
 }
 
-.spinner {
-  width: 50px;
-  height: 50px;
-  border: 5px solid var(--overlay-4);
-  border-top-color: var(--accent-pink);
-  border-radius: var(--radius-circle);
-  animation: spin 1s linear infinite;
+/* Indeterminate loading spinner: native <progress> supplies the busy
+   semantics; a conic gradient draws the ring and rotation drives it. */
+@property --arc-start {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@property --arc-end {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@property --progress-dash-animation {
+  syntax: "*";
+  inherits: false;
+  initial-value: , progress-dash 3s ease-in-out infinite;
+}
+
+progress.spinner:indeterminate::-webkit-progress-bar,
+progress.spinner:indeterminate::-webkit-progress-value,
+progress.spinner:indeterminate::-moz-progress-bar,
+progress.spinner:indeterminate::slider-fill {
+  display: none;
+  background: none;
+}
+
+progress.spinner:indeterminate {
+  --_from: calc(90deg + var(--arc-start, 0deg));
+  --_to: calc(90deg + var(--arc-end, 158deg));
+  --size: 50px;
+  --thickness: 5px;
+  --spinner-color: var(--accent-pink);
+  --track-color: var(--overlay-4);
+  --spinner-duration: 1s;
+  --_used-spinner-duration: var(--spinner-duration);
+
+  display: block;
   margin: 0 auto 15px;
+  position: relative;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  appearance: none;
+  -webkit-appearance: none;
+
+  background: conic-gradient(
+      from var(--_from),
+      var(--spinner-color) calc(var(--_to) - var(--_from)),
+      transparent 0
+    )
+    var(--track-color);
+  animation: progress-spin var(--_used-spinner-duration) linear infinite var(--progress-dash-animation, );
+}
+
+@supports (background-clip: border-area) {
+  progress.spinner:indeterminate {
+    background-clip: border-area;
+    border: var(--thickness) solid transparent;
+    background-origin: border-box;
+  }
+}
+
+@supports not (background-clip: border-area) {
+  progress.spinner:indeterminate {
+    --clip-boundary: calc(100% - var(--thickness));
+    mask-image: radial-gradient(
+      farthest-side,
+      transparent var(--clip-boundary),
+      black var(--clip-boundary)
+    );
+  }
+}
+
+@media (forced-colors: active) {
+  progress.spinner:indeterminate {
+    forced-color-adjust: none;
+    --spinner-color: CanvasText;
+    --track-color: Canvas;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  progress.spinner:indeterminate {
+    /* Slow down rather than stop entirely, so activity stays visible. */
+    --_used-spinner-duration: 6s;
+    --progress-dash-animation: ;
+    --arc-end: 158deg;
+  }
+}
+
+@keyframes progress-spin {
+  to {
+    rotate: 1turn;
+  }
+}
+
+@keyframes progress-dash {
+  from {
+    --arc-start: 0deg;
+    --arc-end: 3deg;
+  }
+  50% {
+    --arc-start: 100deg;
+    --arc-end: 358deg;
+  }
+  to {
+    --arc-start: 360deg;
+    --arc-end: 363deg;
+  }
 }
 
 @keyframes spin {

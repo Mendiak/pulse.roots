@@ -200,7 +200,7 @@ export function setupDesktopSearch() {
   const debouncedSearch = debounce((term) => performSearch(term), 300);
 
   function closeSuggestions() {
-    suggestionsContainer.innerHTML = '';
+    suggestionsContainer.replaceChildren();
     suggestionsContainer.classList.add('hidden');
     searchInput.setAttribute('aria-expanded', 'false');
     searchInput.removeAttribute('aria-activedescendant');
@@ -291,6 +291,10 @@ export function setupDesktopSearch() {
       currentFocus--;
       addActive(items);
     } else if (event.key === 'Enter') {
+      event.preventDefault();
+      // Confirming an IME composition (Japanese, Chinese, Korean, etc.) also
+      // fires Enter. keyCode 229 catches Safari's out-of-order composition events.
+      if (event.isComposing || event.keyCode === 229) return;
       if (currentFocus > -1) {
         if (items[currentFocus]) items[currentFocus].click();
       } else {

@@ -208,14 +208,14 @@ export function showInfoPanel(inputData, accentColor = '#ff0066', { syncUrl = tr
     breadcrumbsContainer.appendChild(breadcrumb);
   });
 
-  infoContent.innerHTML = '';
+  infoContent.replaceChildren();
   infoContent.dataset.genrePath = genreSlug;
 
   infoContent.classList.remove('animate-entry');
   void infoContent.offsetWidth;
   infoContent.classList.add('animate-entry');
 
-  const title = document.createElement('h2');
+  const title = document.createElement('h1');
   title.id = 'info-panel-title';
   title.innerHTML = `<i class="bi bi-tag-fill"></i> ${itemData.name || itemData.style}`;
 

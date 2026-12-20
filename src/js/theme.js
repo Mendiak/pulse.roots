@@ -21,20 +21,30 @@ function syncChrome(light) {
   if (meta) meta.setAttribute('content', light ? THEME_META_COLORS.light : THEME_META_COLORS.dark);
 }
 
+function syncColorScheme(stored) {
+  const meta = document.getElementById('meta-color-scheme');
+  if (meta) meta.setAttribute('content', stored ?? 'light dark');
+}
+
 export function initThemeToggle() {
   const themeToggleBtn = document.getElementById('theme-toggle-btn');
   if (!themeToggleBtn) return;
 
   const themeIcon = themeToggleBtn.querySelector('i');
+  const media = window.matchMedia('(prefers-color-scheme: light)');
 
   function applyTheme(light, persist) {
     root().classList.toggle('light-mode', light);
     if (persist) {
+      // Returning to the system default removes the override instead of pinning it.
+      const stored = light === media.matches ? null : (light ? 'light' : 'dark');
       try {
-        localStorage.setItem('theme', light ? 'light' : 'dark');
+        if (stored === null) localStorage.removeItem('theme');
+        else localStorage.setItem('theme', stored);
       } catch {
         /* Storage can be blocked; the visual toggle still works. */
       }
+      syncColorScheme(stored);
     }
 
     themeIcon.classList.replace(light ? 'bi-moon' : 'bi-sun', light ? 'bi-sun' : 'bi-moon');
@@ -61,7 +71,6 @@ export function initThemeToggle() {
   });
 
   // If the visitor never chose a theme, follow the OS while the page is open.
-  const media = window.matchMedia('(prefers-color-scheme: light)');
   media.addEventListener('change', (event) => {
     let stored = null;
     try {
@@ -78,6 +87,15 @@ export function initThemeToggle() {
     syncChrome(light);
     recolorLinks();
     refreshTimeline();
+  });
+
+  // Stay in sync when another tab changes the stored override.
+  window.addEventListener('storage', (event) => {
+    if (event.key !== 'theme') return;
+    const stored = event.newValue;
+    syncColorScheme(stored === 'light' || stored === 'dark' ? stored : null);
+    const light = stored === 'light' || (stored !== 'dark' && media.matches);
+    applyTheme(light, false);
   });
 }
 
