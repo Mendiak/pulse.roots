@@ -307,6 +307,7 @@ for (const page of indexable) {
 const expectedNoindex = page =>
   page.isRedirect ||
   page.url.includes('/thanks/') ||
+  page.url.includes('/gracias/') ||
   /\/sitemap\/$/.test(page.url) ||
   page.url.endsWith('404.html');
 

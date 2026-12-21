@@ -2,13 +2,15 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
-import { posterHref, posterIsExternal, POSTER_IMAGE, POSTER_PAGE } from '../../../data/store.js';
+import { posterHref, posterIsExternal, POSTER_IMAGE, POSTER_PAGE, POSTER_GALLERY } from '../../../data/store.js';
 
 const SITE = 'https://mendiak.github.io/pulse.roots';
 const canonical = `${SITE}/es/posters/`;
 const external = posterIsExternal();
 const href = posterHref('es');
 const linkAttrs = external ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+const title = 'Póster del árbol de géneros — Descarga digital | PulseRoots';
+const description = 'Descarga el árbol de géneros de PulseRoots en póster digital a 300 DPI: 14 familias y 311 estilos en 50×70 y 61×91 cm, en español e inglés.';
 
 const jsonLd = JSON.stringify({
   "@context": "https://schema.org",
@@ -17,10 +19,24 @@ const jsonLd = JSON.stringify({
       "@type": "WebPage",
       "@id": `${canonical}#webpage`,
       "url": canonical,
-      "name": "Póster del árbol de géneros — 50×70 cm | PulseRoots",
-      "description": "Compra el árbol de géneros de PulseRoots en póster de 50×70 cm a 300 DPI: 14 familias y 311 estilos de música electrónica en un mapa radial.",
+      "name": title,
+      "description": description,
       "isPartOf": { "@id": `${SITE}/#website` },
       "inLanguage": "es"
+    },
+    {
+      "@type": "Product",
+      "@id": `${canonical}#product`,
+      "name": "PulseRoots — Póster del árbol de géneros de música electrónica (descarga digital)",
+      "description": "Póster digital del árbol de géneros de música electrónica de PulseRoots: 14 familias y 311 estilos en un diseño radial. PNG a 300 DPI en 50×70 y 61×91 cm más SVG, en español e inglés.",
+      "image": [
+        `${SITE}/assets/posters/poster-tree-es.jpg`,
+        `${SITE}/assets/posters/poster-zoom-ramas-es.jpg`,
+        `${SITE}/assets/posters/poster-zoom-estilos-es.jpg`
+      ],
+      "brand": { "@type": "Brand", "name": "PulseRoots" },
+      "category": "Póster",
+      "isRelatedTo": { "@id": `${SITE}/#website` }
     },
     {
       "@type": "BreadcrumbList",
@@ -34,8 +50,8 @@ const jsonLd = JSON.stringify({
 ---
 
 <BaseLayout
-  title="Póster del árbol de géneros — 50×70 cm | PulseRoots"
-  description="Compra el árbol de géneros de PulseRoots en póster de 50×70 cm a 300 DPI: 14 familias y 311 estilos de música electrónica en un mapa radial."
+  title={title}
+  description={description}
   canonical={canonical}
   lang="es"
   jsonLd={jsonLd}
@@ -58,24 +74,25 @@ const jsonLd = JSON.stringify({
       </figure>
 
       <div class="poster-page__copy">
-        <span class="poster-page__kicker">PULSEROOTS · PÓSTER</span>
-        <h1>El árbol de géneros, en póster</h1>
+        <span class="poster-page__kicker">PULSEROOTS · PÓSTER DIGITAL</span>
+        <h1>El árbol de géneros, en póster digital</h1>
         <p class="poster-page__lead">
           Todo el mapa de la música electrónica en una sola lámina: 14 familias, 311 estilos y
-          todas sus ramas, dibujados como un árbol radial sobre fondo negro.
+          todas sus ramas, dibujados como un árbol radial sobre fondo negro. Lo compras una vez,
+          lo descargas al instante y lo imprimes en el tamaño que quieras.
         </p>
 
         <ul class="poster-page__features">
-          <li><i class="bi bi-diagram-3" aria-hidden="true"></i><span>14 familias y 311 estilos de música electrónica</span></li>
-          <li><i class="bi bi-aspect-ratio" aria-hidden="true"></i><span>Formato 50 × 70 cm, impresión a 300 DPI</span></li>
-          <li><i class="bi bi-printer" aria-hidden="true"></i><span>Papel mate, listo para enmarcar</span></li>
-          <li><i class="bi bi-palette" aria-hidden="true"></i><span>Diseño radial con etiquetas legibles y leyenda de familias</span></li>
-          <li><i class="bi bi-box-seam" aria-hidden="true"></i><span>Impreso y enviado bajo demanda por Printful</span></li>
+          <li><i class="bi bi-download" aria-hidden="true"></i><span>Descarga digital inmediata (ZIP) tras la compra</span></li>
+          <li><i class="bi bi-aspect-ratio" aria-hidden="true"></i><span>PNG a 300 DPI listo para imprimir en 50 × 70 cm y 61 × 91 cm (24 × 36 in)</span></li>
+          <li><i class="bi bi-translate" aria-hidden="true"></i><span>Versión en español y versión en inglés de todos los archivos</span></li>
+          <li><i class="bi bi-vector-pen" aria-hidden="true"></i><span>SVG vectorial incluido, escalable a cualquier tamaño</span></li>
+          <li><i class="bi bi-printer" aria-hidden="true"></i><span>Imprímelo en casa o en copistería; papel mate recomendado</span></li>
         </ul>
 
         <a class="poster-page__cta" href={external ? href : '/pulse.roots/es/contact/'} {...linkAttrs}>
           <i class="bi bi-bag" aria-hidden="true"></i>
-          <span>{external ? 'Comprar póster' : 'Avísame cuando esté disponible'}</span>
+          <span>{external ? 'Comprar y descargar' : 'Avísame cuando esté disponible'}</span>
           <i class="bi bi-arrow-right" aria-hidden="true"></i>
         </a>
 
@@ -87,7 +104,7 @@ const jsonLd = JSON.stringify({
         )}
 
         <p class="poster-page__meta">
-          Diseño: PulseRoots · Mikel Aramendia ·
+          Licencia de uso personal · Diseño: PulseRoots · Mikel Aramendia ·
           <a href="/pulse.roots/es/">Explora el árbol interactivo &rarr;</a>
         </p>
         <p class="poster-page__lang">
@@ -95,6 +112,21 @@ const jsonLd = JSON.stringify({
         </p>
       </div>
     </div>
+
+    <section class="poster-gallery" aria-labelledby="poster-gallery-title">
+      <h2 id="poster-gallery-title" class="poster-gallery__title">Míralo de cerca</h2>
+      <p class="poster-gallery__lead">
+        Recortes reales del diseño a resolución de impresión. Cada familia, rama y estilo está etiquetado.
+      </p>
+      <div class="poster-gallery__grid">
+        {POSTER_GALLERY.es.map(item => (
+          <figure class="poster-gallery__item">
+            <img src={item.src} alt={item.caption} width="800" height="800" loading="lazy" decoding="async" />
+            <figcaption>{item.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
   </main>
 
   <Footer />
@@ -232,6 +264,59 @@ const jsonLd = JSON.stringify({
     font-size: 0.86rem;
   }
 
+  /* Gallery */
+  .poster-gallery {
+    max-width: 1080px;
+    margin: 64px auto 0;
+  }
+
+  .poster-gallery__title {
+    margin: 0 0 6px;
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    letter-spacing: -0.02em;
+    color: var(--text-main);
+  }
+
+  .poster-gallery__lead {
+    margin: 0 0 22px;
+    font-size: 0.98rem;
+    color: var(--text-muted);
+  }
+
+  .poster-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .poster-gallery__item {
+    margin: 0;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    border: 1px solid var(--glass-border);
+    background: var(--panel-dark);
+    box-shadow: var(--shadow-md);
+  }
+
+  .poster-gallery__item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+  }
+
+  .poster-gallery__item:hover img {
+    transform: scale(1.025);
+  }
+
+  .poster-gallery__item figcaption {
+    padding: 10px 14px 12px;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+
   @media (max-width: 860px) {
     .poster-page {
       padding: 24px 16px 48px;
@@ -248,8 +333,12 @@ const jsonLd = JSON.stringify({
       width: 100%;
     }
 
-    .poster-page__copy {
-      text-align: left;
+    .poster-gallery {
+      margin-top: 44px;
+    }
+
+    .poster-gallery__grid {
+      gap: 12px;
     }
   }
 </style>

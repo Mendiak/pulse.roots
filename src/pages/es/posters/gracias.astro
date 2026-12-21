@@ -1,0 +1,192 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import { POSTER_DOWNLOAD_URL, POSTER_PAGE, POSTER_THANKS_PAGE } from '../../../data/store.js';
+
+const SITE = 'https://mendiak.github.io/pulse.roots';
+const canonical = `${SITE}/es/posters/gracias/`;
+const hasDownload = /^https?:\/\//.test(POSTER_DOWNLOAD_URL);
+const downloadAttrs = hasDownload ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+---
+
+<BaseLayout
+  title="Gracias por tu compra — PulseRoots"
+  description="Tu compra del póster de PulseRoots se ha completado. Descarga los archivos e imprímelos en casa o en copistería."
+  canonical={canonical}
+  lang="es"
+  noindex
+>
+  <Header simple brandAs="div" />
+
+  <main class="thanks-page">
+    <div class="thanks-page__card">
+      <span class="thanks-page__icon" aria-hidden="true"><i class="bi bi-check-circle-fill"></i></span>
+      <h1>¡Gracias por tu compra!</h1>
+      <p class="thanks-page__lead">
+        Tu póster de PulseRoots está listo. El ZIP incluye los PNG a 300 DPI (50×70 y 61×91 cm),
+        los SVG vectoriales y las versiones en español e inglés.
+      </p>
+
+      {hasDownload ? (
+        <a class="thanks-page__cta" href={POSTER_DOWNLOAD_URL} {...downloadAttrs}>
+          <i class="bi bi-download" aria-hidden="true"></i>
+          <span>Descargar el póster (ZIP)</span>
+        </a>
+      ) : (
+        <p class="thanks-page__note">
+          Encontrarás el enlace de descarga en el correo de confirmación de Buy Me a Coffee y en
+          tu recibo de compra.
+        </p>
+      )}
+
+      <div class="thanks-page__tips">
+        <h2>Antes de imprimir</h2>
+        <ul>
+          <li>Usa el PNG para imprentas online o copistería; pide impresión a tamaño real (sin “ajustar a la página”).</li>
+          <li>Papel mate o satinado: el fondo negro se ve más profundo y refleja menos.</li>
+          <li>Los archivos ya llevan el fondo negro a sangre y márgenes de seguridad.</li>
+          <li>El SVG es útil si la imprenta prefiere vectorial o quieres otro tamaño.</li>
+        </ul>
+        <p class="thanks-page__licence">
+          Licencia de uso personal: puedes imprimirlo para tu casa, tu estudio o como regalo. No se
+          permite la reventa ni la redistribución de los archivos.
+        </p>
+      </div>
+
+      <p class="thanks-page__links">
+        <a href={POSTER_PAGE.es}>&larr; Volver a la página del póster</a>
+        <a href="/pulse.roots/es/">Explora el árbol interactivo &rarr;</a>
+      </p>
+      <p class="thanks-page__lang">
+        <a href={POSTER_THANKS_PAGE.en} hreflang="en" lang="en">Read in English</a>
+      </p>
+    </div>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .thanks-page {
+    padding: 40px 20px 64px;
+  }
+
+  .thanks-page__card {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: clamp(24px, 5vw, 44px);
+    border-radius: var(--radius-2xl);
+    background: var(--panel-dark);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-lg);
+    color: var(--text-main);
+  }
+
+  .thanks-page__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 14px;
+    border-radius: var(--radius-circle);
+    background: rgba(255, 0, 102, 0.14);
+    color: var(--accent-pink);
+    font-size: 1.7rem;
+  }
+
+  .thanks-page__card h1 {
+    margin: 0 0 12px;
+    font-size: clamp(1.7rem, 3.4vw, 2.3rem);
+    letter-spacing: -0.02em;
+  }
+
+  .thanks-page__lead {
+    margin: 0 0 22px;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+  }
+
+  .thanks-page__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 26px;
+    border-radius: var(--radius-pill);
+    background: var(--accent-pink);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 8px 22px rgba(255, 0, 102, 0.35);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+  }
+
+  .thanks-page__cta:hover {
+    background: var(--accent-dark);
+    transform: translateY(-1px);
+  }
+
+  .thanks-page__note {
+    margin: 0 0 8px;
+    padding: 14px 16px;
+    border-radius: var(--radius-lg);
+    background: var(--overlay-2);
+    border: 1px solid var(--glass-border);
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: var(--text-main);
+  }
+
+  .thanks-page__tips {
+    margin-top: 26px;
+  }
+
+  .thanks-page__tips h2 {
+    margin: 0 0 8px;
+    font-size: 1.05rem;
+    color: var(--text-main);
+  }
+
+  .thanks-page__tips ul {
+    margin: 0 0 12px;
+    padding-left: 20px;
+    display: grid;
+    gap: 6px;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    color: var(--text-muted);
+  }
+
+  .thanks-page__licence {
+    margin: 0;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+
+  .thanks-page__links {
+    margin: 26px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 0.92rem;
+  }
+
+  .thanks-page__links a,
+  .thanks-page__lang a {
+    color: var(--accent-pink);
+    text-decoration: none;
+  }
+
+  .thanks-page__links a:hover,
+  .thanks-page__lang a:hover {
+    text-decoration: underline;
+  }
+
+  .thanks-page__lang {
+    margin: 10px 0 0;
+    font-size: 0.86rem;
+  }
+</style>

@@ -73,10 +73,14 @@ export default defineConfig({
 
   integrations: [
     sitemap({
-      // `/thanks/` is a noindex confirmation page. `/sitemap/` duplicates the
-      // family overview at `/genres/`, so it is noindex and stays out of the
-      // XML sitemap; it still passes link equity through its A-Z list.
-      filter: (page) => !page.includes('/thanks/') && !/\/sitemap\/$/.test(page),
+      // `/thanks/` and `/gracias/` are noindex confirmation pages. `/sitemap/`
+      // duplicates the family overview at `/genres/`, so it is noindex and
+      // stays out of the XML sitemap; it still passes link equity through its
+      // A-Z list.
+      filter: (page) =>
+        !page.includes('/thanks/') &&
+        !page.includes('/gracias/') &&
+        !/\/sitemap\/$/.test(page),
       serialize(item) {
         // Genre `<lastmod>` used to come from `git log` on the whole dataset, so
         // a single data commit rewrote the date for every genre page. Google
