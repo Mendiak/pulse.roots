@@ -5,6 +5,7 @@ import Footer from '../../components/Footer.astro';
 import GenreFamilies from '../../components/GenreFamilies.astro';
 import SiteExplainer from '../../components/SiteExplainer.astro';
 import ExploreIntro from '../../components/ExploreIntro.astro';
+import PosterBanner from '../../components/PosterBanner.astro';
 import { siteFaq } from '../../data/site-faq.js';
 
 const canonical = 'https://mendiak.github.io/pulse.roots/es/';
@@ -42,6 +43,8 @@ const jsonLd = JSON.stringify({
   </div>
 
   <Header />
+
+  <PosterBanner lang="es" />
 
   <div id="scroll-sentinel" aria-hidden="true"></div>
 

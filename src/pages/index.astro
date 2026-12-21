@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import GenreFamilies from '../components/GenreFamilies.astro';
 import ExploreIntro from '../components/ExploreIntro.astro';
 import SiteExplainer from '../components/SiteExplainer.astro';
+import PosterBanner from '../components/PosterBanner.astro';
 import { siteFaq } from '../data/site-faq.js';
 
 const basePath = '/pulse.roots';
@@ -41,6 +42,8 @@ const jsonLd = JSON.stringify({
   </div>
 
   <Header />
+
+  <PosterBanner lang="en" />
 
   <div id="scroll-sentinel" aria-hidden="true"></div>
 

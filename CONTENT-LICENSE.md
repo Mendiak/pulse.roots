@@ -37,6 +37,12 @@ Commercial use requires written permission. Open an issue at
 <https://github.com/Mendiak/pulse.roots/issues> or use the contact form on the
 website.
 
+The copyright holder (PulseRoots / Mikel Aramendia) may license the content
+separately for commercial purposes, including printed products such as
+posters. / El titular de los derechos (PulseRoots / Mikel Aramendia) puede
+licenciar el contenido aparte para usos comerciales, incluidos productos
+impresos como pósters.
+
 ## Not covered / No cubierto
 
 - **Code**: MIT, see [LICENSE](LICENSE).

@@ -15,16 +15,17 @@ const OUT = 'src/styles/icons.css';
 // when a class is used but missing from this list, so drift is caught by the
 // build instead of shipping a blank icon.
 const ICONS = [
-  'arrow-down-circle', 'arrow-left', 'arrow-repeat', 'arrow-up',
-  'arrow-up-circle', 'arrow-up-right-circle', 'bullseye', 'check-circle-fill',
-  'check-lg', 'chevron-down', 'chevron-right', 'chevron-up', 'clipboard',
-  'clipboard-check-fill', 'clock-history', 'code-slash', 'compass', 'cup-hot',
-  'diagram-3', 'diagram-3-fill', 'envelope', 'exclamation-triangle', 'facebook',
-  'fullscreen', 'fullscreen-exit', 'github', 'info-circle', 'info-circle-fill',
-  'journal-text', 'keyboard', 'lightbulb', 'moon', 'patch-question',
-  'person-check', 'reddit', 'send', 'share', 'share-fill', 'shield-lock',
-  'shuffle', 'soundwave', 'spotify', 'sun', 'tag-fill', 'toggle-on',
-  'twitter-x', 'vector-pen', 'wikipedia', 'x-lg',
+  'arrow-down-circle', 'arrow-left', 'arrow-repeat', 'arrow-right', 'arrow-up',
+  'arrow-up-circle', 'arrow-up-right-circle', 'aspect-ratio', 'bag', 'box-seam',
+  'bullseye', 'check-circle-fill', 'check-lg', 'chevron-down', 'chevron-right',
+  'chevron-up', 'clipboard', 'clipboard-check-fill', 'clock-history',
+  'code-slash', 'compass', 'cup-hot', 'diagram-3', 'diagram-3-fill',
+  'envelope', 'exclamation-triangle', 'facebook', 'fullscreen',
+  'fullscreen-exit', 'github', 'info-circle', 'info-circle-fill',
+  'journal-text', 'keyboard', 'lightbulb', 'moon', 'palette',
+  'patch-question', 'person-check', 'printer', 'reddit', 'send', 'share',
+  'share-fill', 'shield-lock', 'shuffle', 'soundwave', 'spotify', 'sun',
+  'tag-fill', 'toggle-on', 'twitter-x', 'vector-pen', 'wikipedia', 'x-lg',
 ];
 
 // Scan every `bi-<name>` usage in src/ so a new icon can never ship as a

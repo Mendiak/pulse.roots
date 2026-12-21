@@ -1,0 +1,255 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import { posterHref, posterIsExternal, POSTER_IMAGE, POSTER_PAGE } from '../../../data/store.js';
+
+const SITE = 'https://mendiak.github.io/pulse.roots';
+const canonical = `${SITE}/es/posters/`;
+const external = posterIsExternal();
+const href = posterHref('es');
+const linkAttrs = external ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${canonical}#webpage`,
+      "url": canonical,
+      "name": "Póster del árbol de géneros — 50×70 cm | PulseRoots",
+      "description": "Compra el árbol de géneros de PulseRoots en póster de 50×70 cm a 300 DPI: 14 familias y 311 estilos de música electrónica en un mapa radial.",
+      "isPartOf": { "@id": `${SITE}/#website` },
+      "inLanguage": "es"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": `${SITE}/es/` },
+        { "@type": "ListItem", "position": 2, "name": "Póster", "item": canonical }
+      ]
+    }
+  ]
+});
+---
+
+<BaseLayout
+  title="Póster del árbol de géneros — 50×70 cm | PulseRoots"
+  description="Compra el árbol de géneros de PulseRoots en póster de 50×70 cm a 300 DPI: 14 familias y 311 estilos de música electrónica en un mapa radial."
+  canonical={canonical}
+  lang="es"
+  jsonLd={jsonLd}
+  ogImage={`${SITE}/assets/posters/poster-tree-es.jpg`}
+  ogImageAlt="Póster radial del árbol de géneros de música electrónica de PulseRoots"
+>
+  <Header simple brandAs="div" />
+
+  <main class="poster-page">
+    <div class="poster-page__inner">
+      <figure class="poster-page__media">
+        <img
+          src={POSTER_IMAGE.es}
+          alt="Póster radial del árbol de géneros de música electrónica de PulseRoots: 14 familias y 311 estilos"
+          width="1000"
+          height="1400"
+          loading="eager"
+          decoding="async"
+        />
+      </figure>
+
+      <div class="poster-page__copy">
+        <span class="poster-page__kicker">PULSEROOTS · PÓSTER</span>
+        <h1>El árbol de géneros, en póster</h1>
+        <p class="poster-page__lead">
+          Todo el mapa de la música electrónica en una sola lámina: 14 familias, 311 estilos y
+          todas sus ramas, dibujados como un árbol radial sobre fondo negro.
+        </p>
+
+        <ul class="poster-page__features">
+          <li><i class="bi bi-diagram-3" aria-hidden="true"></i><span>14 familias y 311 estilos de música electrónica</span></li>
+          <li><i class="bi bi-aspect-ratio" aria-hidden="true"></i><span>Formato 50 × 70 cm, impresión a 300 DPI</span></li>
+          <li><i class="bi bi-printer" aria-hidden="true"></i><span>Papel mate, listo para enmarcar</span></li>
+          <li><i class="bi bi-palette" aria-hidden="true"></i><span>Diseño radial con etiquetas legibles y leyenda de familias</span></li>
+          <li><i class="bi bi-box-seam" aria-hidden="true"></i><span>Impreso y enviado bajo demanda por Printful</span></li>
+        </ul>
+
+        <a class="poster-page__cta" href={external ? href : '/pulse.roots/es/contact/'} {...linkAttrs}>
+          <i class="bi bi-bag" aria-hidden="true"></i>
+          <span>{external ? 'Comprar póster' : 'Avísame cuando esté disponible'}</span>
+          <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+
+        {!external && (
+          <p class="poster-page__note">
+            La tienda online está a punto de abrirse. Escríbeme desde el formulario de contacto y
+            te aviso en cuanto el póster se pueda comprar.
+          </p>
+        )}
+
+        <p class="poster-page__meta">
+          Diseño: PulseRoots · Mikel Aramendia ·
+          <a href="/pulse.roots/es/">Explora el árbol interactivo &rarr;</a>
+        </p>
+        <p class="poster-page__lang">
+          <a href={POSTER_PAGE.en} hreflang="en" lang="en">Read in English</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .poster-page {
+    padding: 40px 20px 64px;
+  }
+
+  .poster-page__inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+    gap: clamp(28px, 5vw, 56px);
+    align-items: center;
+  }
+
+  .poster-page__media {
+    margin: 0;
+    border-radius: var(--radius-2xl);
+    overflow: hidden;
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-lg), 0 24px 60px rgba(255, 0, 102, 0.12);
+  }
+
+  .poster-page__media img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .poster-page__kicker {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    color: var(--accent-pink);
+    margin-bottom: 10px;
+  }
+
+  .poster-page__copy h1 {
+    margin: 0 0 14px;
+    font-size: clamp(2rem, 4.2vw, 3rem);
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+    color: var(--text-main);
+  }
+
+  .poster-page__lead {
+    margin: 0 0 22px;
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+  }
+
+  .poster-page__features {
+    list-style: none;
+    margin: 0 0 26px;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+
+  .poster-page__features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: var(--text-main);
+  }
+
+  .poster-page__features i {
+    flex: 0 0 auto;
+    margin-top: 1px;
+    color: var(--accent-pink);
+    font-size: 1.05em;
+  }
+
+  .poster-page__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 26px;
+    border-radius: var(--radius-pill);
+    background: var(--accent-pink);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 8px 22px rgba(255, 0, 102, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  }
+
+  .poster-page__cta:hover {
+    background: var(--accent-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 10px 26px rgba(255, 0, 102, 0.45);
+  }
+
+  .poster-page__cta:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--bg-dark), 0 0 0 5px var(--accent-pink);
+  }
+
+  .poster-page__note {
+    margin: 14px 0 0;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+    max-width: 46ch;
+  }
+
+  .poster-page__meta {
+    margin: 22px 0 0;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+
+  .poster-page__meta a,
+  .poster-page__lang a {
+    color: var(--accent-pink);
+    text-decoration: none;
+  }
+
+  .poster-page__meta a:hover,
+  .poster-page__lang a:hover {
+    text-decoration: underline;
+  }
+
+  .poster-page__lang {
+    margin: 8px 0 0;
+    font-size: 0.86rem;
+  }
+
+  @media (max-width: 860px) {
+    .poster-page {
+      padding: 24px 16px 48px;
+    }
+
+    .poster-page__inner {
+      grid-template-columns: 1fr;
+      gap: 26px;
+    }
+
+    .poster-page__media {
+      max-width: 380px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .poster-page__copy {
+      text-align: left;
+    }
+  }
+</style>
