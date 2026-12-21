@@ -2310,6 +2310,99 @@
       "notes": "Verificar escena, artistas y ejemplo representativo antes de completar. Faltan IDs de Spotify.",
       "addedAt": "2026-12-21",
       "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "steppers-dub",
+      "style": "Steppers / Digital Dub",
+      "parentPath": [
+        "Global Club",
+        "Dub"
+      ],
+      "status": "draft",
+      "priority": 1,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [
+          [
+            "Dub"
+          ]
+        ],
+        "rationale": "Rama electrónica del dub surgida en el Reino Unido en los ochenta y noventa alrededor de los sound systems (Jah Shaka, Iration Steppas, Channel One). Se distingue del dub clásico por el bombo marcado, el subgraves digital y los efectos de sirena.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dub_music",
+          "https://djmag.com/features/history-uk-sound-system-culture",
+          "https://www.discogs.com/artist/48195-Iration-Steppas"
+        ],
+        "reviewed": false
+      },
+      "description": "Steppers (also called steppers dub or digital dub) is the UK-grown branch of dub that emerged in the 1980s and 1990s from sound-system culture in cities such as London, Leicester and Leeds. It is characterized by a heavy four-on-the-floor kick, deep sub-bass, militant snare rolls, dub sirens and dense echo effects, often built with digital equipment and played at high volume on custom rigs.\n\nPioneered and spread by Jah Shaka, Channel One Sound System and Iration Steppas, and produced by acts such as Alpha & Omega, Vibronics and Zion Train, steppers became the rhythmic bridge between classic Jamaican dub and modern bass music.",
+      "description_es": "El Steppers (también llamado steppers dub o digital dub) es la rama británica del dub que surgió en los años ochenta y noventa de la cultura de sound systems de ciudades como Londres, Leicester y Leeds. Se caracteriza por un bombo contundente a cuatro por cuatro, subgraves profundos, redobles de caja marciales, sirenas de dub y densos efectos de eco, a menudo construidos con equipos digitales y reproducidos a gran volumen en equipos personalizados.\n\nImpulsado y difundido por Jah Shaka, Channel One Sound System e Iration Steppas, y producido por proyectos como Alpha & Omega, Vibronics y Zion Train, el steppers se convirtió en el puente rítmico entre el dub clásico jamaicano y el bass music moderno.",
+      "example": "Iration Steppas - What's Wrong",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "Jah Shaka",
+          "url": ""
+        },
+        {
+          "name": "Iration Steppas",
+          "url": ""
+        },
+        {
+          "name": "Alpha & Omega",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "",
+      "notes": "Sin artículo propio en Wikipedia; fuentes de prensa especializada y Discogs. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "roots-dub",
+      "style": "Roots Dub / Classic Dub",
+      "parentPath": [
+        "Global Club",
+        "Dub"
+      ],
+      "status": "draft",
+      "priority": 2,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [
+          [
+            "Dub"
+          ]
+        ],
+        "rationale": "Dub clásico jamaicano de los setenta, definido por el trabajo de mesa de King Tubby, Scientist y Prince Jammy. Se anota como subestilo para distinguir la era raíz frente a las ramas digitales y británicas posteriores.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dub_music",
+          "https://billboard.com/music/music-news/jamaica-dub-music-reggae-electronic-music-7857092"
+        ],
+        "reviewed": false
+      },
+      "description": "Roots Dub (or classic dub) refers to the foundational Jamaican dub produced from the early 1970s onward, when engineers such as King Tubby, Lee \"Scratch\" Perry and Errol Thompson turned reggae multitracks into spacious instrumental remixes. It is characterized by warm tape saturation, prominent bass and drums, ghostly vocal fragments and creative use of tape delay, reverb and phasing.\n\nRecording engineers and studios such as King Tubby's, Studio One and Channel One, together with producers like Scientist, Prince Jammy and Mad Professor, defined the classic sound that later fed into UK steppers, dub techno and ambient dub.",
+      "description_es": "El Roots Dub (o dub clásico) es el dub jamaicano fundacional producido desde principios de los años setenta, cuando ingenieros como King Tubby, Lee \"Scratch\" Perry y Errol Thompson convirtieron las pistas de reggae en remezclas instrumentales llenas de espacio. Se caracteriza por la saturación cálida de cinta, un bajo y una batería prominentes, fragmentos vocales fantasmales y un uso creativo del delay de cinta, la reverberación y el phasing.\n\nIngenieros y estudios como los de King Tubby, Studio One y Channel One, junto a productores como Scientist, Prince Jammy y Mad Professor, definieron el sonido clásico que después alimentó el steppers británico, el dub techno y el ambient dub.",
+      "example": "Lee \"Scratch\" Perry - Disco Devil",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "King Tubby",
+          "url": ""
+        },
+        {
+          "name": "Scientist",
+          "url": ""
+        },
+        {
+          "name": "Prince Jammy",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
+      "notes": "Revisar si se solapa demasiado con la ficha padre Dub; si no se distingue lo suficiente, dejarlo como alias o mención. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
     }
   ]
 }
