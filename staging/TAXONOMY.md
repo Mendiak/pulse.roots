@@ -56,6 +56,8 @@ No todo género nuevo es una familia. El veredicto debe ser uno de estos:
 - Una escena no es un género. Etiquetas de marketing o microtendencias van a `defer`.
 - Un nodo nuevo entra al final de los hijos de su padre. El orden del árbol es curado,
   no alfabético.
+- En un mismo nivel, los nodos con hijos van antes que los que no tienen hijos: los
+  nodos hoja quedan siempre al final del grupo.
 
 ## Evidencia mínima
 

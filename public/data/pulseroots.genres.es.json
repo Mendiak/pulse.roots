@@ -227,6 +227,70 @@
                 ],
                 "substyles": [
                     {
+                        "name": "Generative & Process Music",
+                        "description": "La música generativa y de proceso es un género centrado en la música creada a través de sistemas, procesos o algoritmos automatizados, a menudo con mínima o ninguna intervención humana directa. Esta música se basa en procesos o códigos autosostenibles que permiten que las composiciones evolucionen de manera impredecible con el tiempo, produciendo paisajes sonoros complejos y no repetitivos. Estas composiciones pueden utilizar secuencias programadas, fórmulas matemáticas o datos en tiempo real, lo que da como resultado una música que parece desarrollarse de forma autónoma, ofreciendo a los oyentes una experiencia dinámica e inmersiva.",
+                        "example": "Autechre - Gantz Graf",
+                        "spotify_track_id": "5OyrWto6OxYrxHGm93W3fE",
+                        "key_artists": [
+                            {
+                                "name": "Autechre",
+                                "url": "6WH1V41LwGDGmlPUhSZLHO"
+                            },
+                            {
+                                "name": "Robert Henke",
+                                "url": "5cSssfrNDzZdX1c5qVe30y"
+                            },
+                            {
+                                "name": "Brian Eno",
+                                "url": "7MSUfLeTdDEoZiJPDSBXgi"
+                            }
+                        ],
+                        "substyles": [
+                            {
+                                "name": "Generative Music",
+                                "description": "La música generativa involucra composiciones creadas por sistemas y algoritmos autónomos que generan paisajes sonoros de forma autónoma. Este estilo produce música en continua evolución, a menudo ambiental y meditativa, que nunca se repite exactamente de la misma manera dos veces, creando una experiencia sonora orgánica y en desarrollo.",
+                                "example": "Holly Herndon - Godmother",
+                                "spotify_track_id": "525KnXoHVcXF30vj1C43yi",
+                                "key_artists": [
+                                    {
+                                        "name": "Brian Eno",
+                                        "url": "7MSUfLeTdDEoZiJPDSBXgi"
+                                    },
+                                    {
+                                        "name": "Holly Herndon",
+                                        "url": "2c9yn5DJQd5es7YMY92ikZ"
+                                    },
+                                    {
+                                        "name": "William Basinski",
+                                        "url": "6u5axd0rpDsWSmzhFfb2VB"
+                                    }
+                                ],
+                                "wikipedia_url": "https://en.wikipedia.org/wiki/Generative_music"
+                            },
+                            {
+                                "name": "Algorithmic Composition",
+                                "description": "La Composición Algorítmica utiliza algoritmos específicos y principios matemáticos para componer música, donde la estructura, la melodía y el ritmo siguen reglas o fórmulas predeterminadas. Este subgénero se centra más en la precisión de la lógica matemática, creando música estructurada, intrincada y, a menudo, altamente experimental.",
+                                "example": "Iannis Xenakis - Pithoprakta",
+                                "spotify_track_id": "5xAz6m6XOw8Bq45C807cyL",
+                                "key_artists": [
+                                    {
+                                        "name": "Iannis Xenakis",
+                                        "url": "399s62PfwKlLnrLvBjWFYB"
+                                    },
+                                    {
+                                        "name": "Max Mathews",
+                                        "url": "2ewzwWzUbQwOBnfWRfEbQr"
+                                    },
+                                    {
+                                        "name": "Ryoji Ikeda",
+                                        "url": "5y835stYdAVOoNOq5EBMxz"
+                                    }
+                                ],
+                                "wikipedia_url": "https://en.wikipedia.org/wiki/Algorithmic_composition"
+                            }
+                        ]
+                    },
+                    {
                         "name": "Glitch",
                         "description": "Glitch es un subgénero experimental de la música electrónica que enfatiza el uso de errores digitales, sonidos fragmentados y ritmos irregulares para crear composiciones complejas y texturizadas. En lugar de ritmos y melodías tradicionales, los artistas de glitch utilizan muestras de artefactos de audio como clics, estallidos, estática y otros “errores” en el audio digital, a menudo generados al manipular equipos que funcionan mal o tienen “fallos”. El género se centra en el diseño de sonido a nivel micro, con una intrincada capa de pequeños sonidos que crean una estética fragmentada y rota. Glitch está muy influenciado por la tecnología y la manipulación del sonido, convirtiendo los defectos digitales en características musicales, y a menudo se encuentra en las obras de artistas experimentales interesados ​​en traspasar los límites del ritmo, la textura y el procesamiento de audio. El resultado es una experiencia auditiva distintiva y abstracta que enfatiza la textura y la imprevisibilidad sonora sobre la estructura convencional.",
                         "example": "Untitled - Oval",
@@ -306,70 +370,6 @@
                             {
                                 "name": "Taylor Deupree",
                                 "url": "4X3dUbGsTpVH6EbxtWnj6T"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Generative & Process Music",
-                        "description": "La música generativa y de proceso es un género centrado en la música creada a través de sistemas, procesos o algoritmos automatizados, a menudo con mínima o ninguna intervención humana directa. Esta música se basa en procesos o códigos autosostenibles que permiten que las composiciones evolucionen de manera impredecible con el tiempo, produciendo paisajes sonoros complejos y no repetitivos. Estas composiciones pueden utilizar secuencias programadas, fórmulas matemáticas o datos en tiempo real, lo que da como resultado una música que parece desarrollarse de forma autónoma, ofreciendo a los oyentes una experiencia dinámica e inmersiva.",
-                        "example": "Autechre - Gantz Graf",
-                        "spotify_track_id": "5OyrWto6OxYrxHGm93W3fE",
-                        "key_artists": [
-                            {
-                                "name": "Autechre",
-                                "url": "6WH1V41LwGDGmlPUhSZLHO"
-                            },
-                            {
-                                "name": "Robert Henke",
-                                "url": "5cSssfrNDzZdX1c5qVe30y"
-                            },
-                            {
-                                "name": "Brian Eno",
-                                "url": "7MSUfLeTdDEoZiJPDSBXgi"
-                            }
-                        ],
-                        "substyles": [
-                            {
-                                "name": "Generative Music",
-                                "description": "La música generativa involucra composiciones creadas por sistemas y algoritmos autónomos que generan paisajes sonoros de forma autónoma. Este estilo produce música en continua evolución, a menudo ambiental y meditativa, que nunca se repite exactamente de la misma manera dos veces, creando una experiencia sonora orgánica y en desarrollo.",
-                                "example": "Holly Herndon - Godmother",
-                                "spotify_track_id": "525KnXoHVcXF30vj1C43yi",
-                                "key_artists": [
-                                    {
-                                        "name": "Brian Eno",
-                                        "url": "7MSUfLeTdDEoZiJPDSBXgi"
-                                    },
-                                    {
-                                        "name": "Holly Herndon",
-                                        "url": "2c9yn5DJQd5es7YMY92ikZ"
-                                    },
-                                    {
-                                        "name": "William Basinski",
-                                        "url": "6u5axd0rpDsWSmzhFfb2VB"
-                                    }
-                                ],
-                                "wikipedia_url": "https://en.wikipedia.org/wiki/Generative_music"
-                            },
-                            {
-                                "name": "Algorithmic Composition",
-                                "description": "La Composición Algorítmica utiliza algoritmos específicos y principios matemáticos para componer música, donde la estructura, la melodía y el ritmo siguen reglas o fórmulas predeterminadas. Este subgénero se centra más en la precisión de la lógica matemática, creando música estructurada, intrincada y, a menudo, altamente experimental.",
-                                "example": "Iannis Xenakis - Pithoprakta",
-                                "spotify_track_id": "5xAz6m6XOw8Bq45C807cyL",
-                                "key_artists": [
-                                    {
-                                        "name": "Iannis Xenakis",
-                                        "url": "399s62PfwKlLnrLvBjWFYB"
-                                    },
-                                    {
-                                        "name": "Max Mathews",
-                                        "url": "2ewzwWzUbQwOBnfWRfEbQr"
-                                    },
-                                    {
-                                        "name": "Ryoji Ikeda",
-                                        "url": "5y835stYdAVOoNOq5EBMxz"
-                                    }
-                                ],
-                                "wikipedia_url": "https://en.wikipedia.org/wiki/Algorithmic_composition"
                             }
                         ]
                     }
@@ -760,48 +760,6 @@
                 ]
             },
             {
-                "name": "Tape Music",
-                "description": "Tape Music es una forma pionera de composición experimental en la que la cinta magnética se utiliza no sólo como medio de grabación, sino como instrumento en sí. Surgió a mediados del siglo XX e implica la manipulación física del sonido grabado mediante técnicas como el empalme (cortar y reorganizar la cinta con hojas de afeitar), la variación de velocidad (alteración del tono y el tempo), la inversión y la creación de bucles mecánicos de cinta. Este género cambió el enfoque de la notación musical y la interpretación en vivo a la escultura táctil del sonido en un ambiente de estudio. Permitió a los compositores crear ritmos imposibles, texturas densas y efectos de \"cambio de fase\" (como se ve en el trabajo de Steve Reich), sentando efectivamente las bases técnicas y conceptuales para el muestreo moderno y la estación de trabajo de audio digital (DAW).",
-                "example": "Karlheinz Stockhausen - Gesang der Jünglinge",
-                "spotify_track_id": "5pqgzs5NQ8f1CX5NO45R0V",
-                "key_artists": [
-                    {
-                        "name": "Karlheinz Stockhausen",
-                        "url": "5PkKmEWhfJ9jHVHXbZl0Ks"
-                    },
-                    {
-                        "name": "Steve Reich",
-                        "url": "1aVONoJ0EM97BB26etc1vo"
-                    },
-                    {
-                        "name": "William Basinski",
-                        "url": "6u5axd0rpDsWSmzhFfb2VB"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Tape_music"
-            },
-            {
-                "name": "Plunderphonics",
-                "description": "Plunderphonics es un género y una filosofía compositiva, nombrado así por el compositor John Oswald en 1985, que construye nuevas obras musicales enteramente a partir de grabaciones de audio existentes. A diferencia del hip-hop o la música electrónica que pueden usar samples para construir un ritmo, Plunderphonics trata la historia del audio grabado como una paleta cruda para el collage, a menudo utilizando explícitamente fuentes reconocibles de la cultura pop, transmisiones de noticias o comerciales. El género se caracteriza por una recontextualización radical, donde los sonidos familiares se cortan, se superponen, se afinan y se distorsionan para crear algo completamente nuevo, que a menudo sirve como una sátira o crítica de los medios de comunicación y las leyes de derechos de autor. Crea una experiencia auditiva asombrosa donde la atención se centra en la transformación de artefactos culturales \"robados\".",
-                "example": "John Oswald - Plexure",
-                "spotify_track_id": "7bY1ZKviM54MsGXfivxNnX",
-                "key_artists": [
-                    {
-                        "name": "John Oswald",
-                        "url": "7lX7XpPF2roqIKTOqLVG4x"
-                    },
-                    {
-                        "name": "Negativland",
-                        "url": "6m6fw8IM7yDdkdgjBTTisW"
-                    },
-                    {
-                        "name": "People Like Us",
-                        "url": "0FpfuyMD09EjZ77b0rksQp"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Plunderphonics"
-            },
-            {
                 "name": "Hauntology",
                 "description": "La hauntología es un movimiento musical y estético que surgió a mediados de la década de 2000, explorando temas de memoria cultural, nostalgia por futuros perdidos y la decadencia de los medios analógicos. Musicalmente, se basa en gran medida en el crujido del vinilo, el silbido de las cintas y muestras de películas de información pública, música de biblioteca y bandas sonoras educativas de los años 1960 y 1970. Crea una atmósfera fantasmal e incómoda que resulta familiar pero incorrecta, como si recordara un pasado que en realidad nunca sucedió.",
                 "example": "The Caretaker - It's Just a Burning Memory",
@@ -842,6 +800,48 @@
                         ]
                     }
                 ]
+            },
+            {
+                "name": "Tape Music",
+                "description": "Tape Music es una forma pionera de composición experimental en la que la cinta magnética se utiliza no sólo como medio de grabación, sino como instrumento en sí. Surgió a mediados del siglo XX e implica la manipulación física del sonido grabado mediante técnicas como el empalme (cortar y reorganizar la cinta con hojas de afeitar), la variación de velocidad (alteración del tono y el tempo), la inversión y la creación de bucles mecánicos de cinta. Este género cambió el enfoque de la notación musical y la interpretación en vivo a la escultura táctil del sonido en un ambiente de estudio. Permitió a los compositores crear ritmos imposibles, texturas densas y efectos de \"cambio de fase\" (como se ve en el trabajo de Steve Reich), sentando efectivamente las bases técnicas y conceptuales para el muestreo moderno y la estación de trabajo de audio digital (DAW).",
+                "example": "Karlheinz Stockhausen - Gesang der Jünglinge",
+                "spotify_track_id": "5pqgzs5NQ8f1CX5NO45R0V",
+                "key_artists": [
+                    {
+                        "name": "Karlheinz Stockhausen",
+                        "url": "5PkKmEWhfJ9jHVHXbZl0Ks"
+                    },
+                    {
+                        "name": "Steve Reich",
+                        "url": "1aVONoJ0EM97BB26etc1vo"
+                    },
+                    {
+                        "name": "William Basinski",
+                        "url": "6u5axd0rpDsWSmzhFfb2VB"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Tape_music"
+            },
+            {
+                "name": "Plunderphonics",
+                "description": "Plunderphonics es un género y una filosofía compositiva, nombrado así por el compositor John Oswald en 1985, que construye nuevas obras musicales enteramente a partir de grabaciones de audio existentes. A diferencia del hip-hop o la música electrónica que pueden usar samples para construir un ritmo, Plunderphonics trata la historia del audio grabado como una paleta cruda para el collage, a menudo utilizando explícitamente fuentes reconocibles de la cultura pop, transmisiones de noticias o comerciales. El género se caracteriza por una recontextualización radical, donde los sonidos familiares se cortan, se superponen, se afinan y se distorsionan para crear algo completamente nuevo, que a menudo sirve como una sátira o crítica de los medios de comunicación y las leyes de derechos de autor. Crea una experiencia auditiva asombrosa donde la atención se centra en la transformación de artefactos culturales \"robados\".",
+                "example": "John Oswald - Plexure",
+                "spotify_track_id": "7bY1ZKviM54MsGXfivxNnX",
+                "key_artists": [
+                    {
+                        "name": "John Oswald",
+                        "url": "7lX7XpPF2roqIKTOqLVG4x"
+                    },
+                    {
+                        "name": "Negativland",
+                        "url": "6m6fw8IM7yDdkdgjBTTisW"
+                    },
+                    {
+                        "name": "People Like Us",
+                        "url": "0FpfuyMD09EjZ77b0rksQp"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Plunderphonics"
             },
             {
                 "style": "Field Recording",
@@ -1011,27 +1011,6 @@
                         ]
                     }
                 ]
-            },
-            {
-                "name": "Schaffel Techno",
-                "description": "Schaffel Techno (derivado de la palabra alemana \"shuffle\") es un subgénero distintivo asociado con la escena electrónica de Colonia y el sello Kompakt alrededor del cambio de milenio. A diferencia del ritmo rígido y recto de 4/4 del techno tradicional, Schaffel se define por una sensación pesada de 'swing' o triplete (un ritmo rebotante 'dum-da-dum-da'). Esto crea un ritmo galopante que recuerda a los ritmos del Glam Rock de los años 70 (como T. Rex) o Polka, pero procesado a través de la nítida lente digital del Minimal Techno. Introduce una estética divertida, peculiar e influenciada por el rock en la pista de baile, rompiendo intencionalmente la monotonía del ritmo de marcha estándar.",
-                "example": "Superpitcher - To Turn You On",
-                "spotify_track_id": "212DKnQstTuDnXeST832dP",
-                "key_artists": [
-                    {
-                        "name": "Superpitcher",
-                        "url": "55BdmUTmTmoUNOFQxm54k5"
-                    },
-                    {
-                        "name": "Michael Mayer",
-                        "url": "5R9d1YP5jtBw2IrQItGzQI"
-                    },
-                    {
-                        "name": "Justus Köhncke",
-                        "url": "7M9FwnKOKR4zl9iYCfy3bv"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Schaffel"
             },
             {
                 "name": "Acid Techno",
@@ -1204,26 +1183,6 @@
                 ]
             },
             {
-                "name": "Melodic Techno",
-                "description": "El techno melódico cierra la brecha entre la repetición hipnótica del techno y las crisis emocionales del trance. Se caracteriza por melodías arpegiadas en tono menor, producción cavernosa y construcciones dramáticas y cinematográficas. A diferencia del trance, generalmente mantiene un tempo más lento (120-128 BPM) y se enfoca en un ritmo de bajo más oscuro y ondulante en lugar de picos de alta energía. Muy popularizado por sellos como Afterlife, crea una experiencia emocional solemne del tamaño de un estadio.",
-                "example": "ARTBAT - Horizon",
-                "spotify_track_id": "7Mqdzo9NcZLUwTAoyV2AeE",
-                "key_artists": [
-                    {
-                        "name": "Tale Of Us",
-                        "url": "1UL813H5aj3e8ekE5RqWqc"
-                    },
-                    {
-                        "name": "ARTBAT",
-                        "url": "3BkRu2TGd2I1uBxZKddfg1"
-                    },
-                    {
-                        "name": "Mind Against",
-                        "url": "48LWLoeY0dhwaiX1FRsn72"
-                    }
-                ]
-            },
-            {
                 "name": "Hard Techno",
                 "description": "El hard techno es un subgénero de la música techno que enfatiza ritmos agresivos, tempos rápidos y líneas de bajo pesadas, a menudo con un ritmo de 4/4. Se caracteriza por su intensidad y energía, incorpora elementos de música industrial y hardcore y, a menudo, incluye patadas distorsionadas y sonidos sintetizados. El hard techno está diseñado para pistas de baile de alta energía, lo que lo convierte en un elemento básico en las escenas raves y de clubes underground.",
                 "example": "D.A.V.E. The Drummer - Hydraulix",
@@ -1243,47 +1202,6 @@
                     }
                 ],
                 "substyles": [
-                    {
-                        "name": "Industrial Techno",
-                        "description": "Industrial Techno combina los sonidos mecánicos y ásperos de la música industrial con los ritmos repetitivos del techno. Se caracteriza por patadas abrasivas y distorsionadas, percusión metálica y elementos atmosféricos oscuros que crean una sensación de tensión y poder. El techno industrial a menudo incorpora texturas ruidosas y experimentales, ritmos rotos y paisajes sonoros distópicos, creando una atmósfera intensa e inquietante. El género enfatiza una estética cruda y underground, y si bien comparte el enfoque del techno en el ritmo y el movimiento, el techno industrial agrega una cualidad industrial abrasiva que lo distingue, haciéndolo a menudo adecuado para ambientes de pistas de baile más oscuros e intensos.",
-                        "example": "Karl O Connor & Peter Sutton - Join Us In Paradise",
-                        "spotify_track_id": "7qrl3pKShTMOVq3pQqVLnQ",
-                        "key_artists": [
-                            {
-                                "name": "Surgeon",
-                                "url": "1PSylklb2w06BAAHEtepqM"
-                            },
-                            {
-                                "name": "Regis",
-                                "url": "4erwZm1JybuSPTUg5Bu7nT"
-                            },
-                            {
-                                "name": "British Murder Boys",
-                                "url": "2GHvHovCwFqoSUmIR8l16q"
-                            }
-                        ],
-                        "wikipedia_url": "https://en.wikipedia.org/wiki/Industrial_techno"
-                    },
-                    {
-                        "name": "Schranz",
-                        "description": "Schranz es un subgénero del techno duro con influencia industrial que surgió a finales de los años 1990. Se caracteriza por su tempo rápido, líneas de bajo agresivas y contundentes y un sonido crudo y sin pulir. Schranz a menudo presenta bombos repetitivos y distorsionados y texturas metálicas abrasivas, creando un ritmo intenso y conductor que está diseñado para dominar la pista de baile. El género se centra en el poder y la energía, con especial atención en elementos mínimos pero poderosos como la percusión distorsionada y el diseño de sonido de estilo industrial. Tiende a ser más abrasivo y menos melódico que otras formas de techno, con énfasis en ritmos pesados ​​e implacables y paisajes sonoros ásperos.",
-                        "example": "Chris Liebing & Andre Walter - Random Process",
-                        "spotify_track_id": "2bgZSsep97so4m8k2d5OEj",
-                        "key_artists": [
-                            {
-                                "name": "Chris Liebing",
-                                "url": "21444lX8gpmOX36icLmbFI"
-                            },
-                            {
-                                "name": "DJ Amok",
-                                "url": "6EshwNgQNDbzyQlUXawA52"
-                            },
-                            {
-                                "name": "Arkus P.",
-                                "url": "2QX0SpKMsDrLa2qM15KcDf"
-                            }
-                        ]
-                    },
                     {
                         "name": "Hardcore",
                         "description": "El techno hardcore es un género de música electrónica extremadamente rápido y agresivo que evolucionó a partir del techno a principios de la década de 1990. Se caracteriza por sus tempos altos (que a menudo superan los 160 BPM), bombos muy distorsionados y sonido caótico. El género a menudo incorpora influencias industriales y punk, lo que da como resultado una estética cruda y rebelde. El techno incondicional es popular en las escenas rave underground y es conocido por su intensa energía.",
@@ -1538,6 +1456,47 @@
                         ]
                     },
                     {
+                        "name": "Industrial Techno",
+                        "description": "Industrial Techno combina los sonidos mecánicos y ásperos de la música industrial con los ritmos repetitivos del techno. Se caracteriza por patadas abrasivas y distorsionadas, percusión metálica y elementos atmosféricos oscuros que crean una sensación de tensión y poder. El techno industrial a menudo incorpora texturas ruidosas y experimentales, ritmos rotos y paisajes sonoros distópicos, creando una atmósfera intensa e inquietante. El género enfatiza una estética cruda y underground, y si bien comparte el enfoque del techno en el ritmo y el movimiento, el techno industrial agrega una cualidad industrial abrasiva que lo distingue, haciéndolo a menudo adecuado para ambientes de pistas de baile más oscuros e intensos.",
+                        "example": "Karl O Connor & Peter Sutton - Join Us In Paradise",
+                        "spotify_track_id": "7qrl3pKShTMOVq3pQqVLnQ",
+                        "key_artists": [
+                            {
+                                "name": "Surgeon",
+                                "url": "1PSylklb2w06BAAHEtepqM"
+                            },
+                            {
+                                "name": "Regis",
+                                "url": "4erwZm1JybuSPTUg5Bu7nT"
+                            },
+                            {
+                                "name": "British Murder Boys",
+                                "url": "2GHvHovCwFqoSUmIR8l16q"
+                            }
+                        ],
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Industrial_techno"
+                    },
+                    {
+                        "name": "Schranz",
+                        "description": "Schranz es un subgénero del techno duro con influencia industrial que surgió a finales de los años 1990. Se caracteriza por su tempo rápido, líneas de bajo agresivas y contundentes y un sonido crudo y sin pulir. Schranz a menudo presenta bombos repetitivos y distorsionados y texturas metálicas abrasivas, creando un ritmo intenso y conductor que está diseñado para dominar la pista de baile. El género se centra en el poder y la energía, con especial atención en elementos mínimos pero poderosos como la percusión distorsionada y el diseño de sonido de estilo industrial. Tiende a ser más abrasivo y menos melódico que otras formas de techno, con énfasis en ritmos pesados ​​e implacables y paisajes sonoros ásperos.",
+                        "example": "Chris Liebing & Andre Walter - Random Process",
+                        "spotify_track_id": "2bgZSsep97so4m8k2d5OEj",
+                        "key_artists": [
+                            {
+                                "name": "Chris Liebing",
+                                "url": "21444lX8gpmOX36icLmbFI"
+                            },
+                            {
+                                "name": "DJ Amok",
+                                "url": "6EshwNgQNDbzyQlUXawA52"
+                            },
+                            {
+                                "name": "Arkus P.",
+                                "url": "2QX0SpKMsDrLa2qM15KcDf"
+                            }
+                        ]
+                    },
+                    {
                         "style": "Hardbass",
                         "description": "El Hardbass es un subgénero de música electrónica de baile originario de Rusia, especialmente vinculado a San Petersburgo, que surgió a principios de los años 2000 a partir de influencias del Hard House, Hardstyle, UK Garage y la música electrónica de club. Se caracteriza por sus bajos extremadamente contundentes y distorsionados, ritmos rápidos y repetitivos, bombos potentes, percusiones sincopadas y sintetizadores de carácter agresivo. Sus producciones suelen incorporar líneas de bajo muy prominentes, vocales procesadas, samples y melodías sencillas que refuerzan su energía directa y festiva. Asociado a la cultura rave postsoviética y a determinadas expresiones juveniles de Europa del Este, el Hardbass desarrolló una estética propia que combina humor, actitud desenfadada y una fuerte identidad urbana. Entre sus referentes destacan DJ Blyatman, XS Project, DJ Snat, GSPD y Hard Bass School.",
                         "example": "DJ Blyatman - Slav King",
@@ -1600,6 +1559,47 @@
                                 "url": "0GOx72r5AAEKRGQFn3xqXK"
                             }
                         ]
+                    }
+                ]
+            },
+            {
+                "name": "Schaffel Techno",
+                "description": "Schaffel Techno (derivado de la palabra alemana \"shuffle\") es un subgénero distintivo asociado con la escena electrónica de Colonia y el sello Kompakt alrededor del cambio de milenio. A diferencia del ritmo rígido y recto de 4/4 del techno tradicional, Schaffel se define por una sensación pesada de 'swing' o triplete (un ritmo rebotante 'dum-da-dum-da'). Esto crea un ritmo galopante que recuerda a los ritmos del Glam Rock de los años 70 (como T. Rex) o Polka, pero procesado a través de la nítida lente digital del Minimal Techno. Introduce una estética divertida, peculiar e influenciada por el rock en la pista de baile, rompiendo intencionalmente la monotonía del ritmo de marcha estándar.",
+                "example": "Superpitcher - To Turn You On",
+                "spotify_track_id": "212DKnQstTuDnXeST832dP",
+                "key_artists": [
+                    {
+                        "name": "Superpitcher",
+                        "url": "55BdmUTmTmoUNOFQxm54k5"
+                    },
+                    {
+                        "name": "Michael Mayer",
+                        "url": "5R9d1YP5jtBw2IrQItGzQI"
+                    },
+                    {
+                        "name": "Justus Köhncke",
+                        "url": "7M9FwnKOKR4zl9iYCfy3bv"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Schaffel"
+            },
+            {
+                "name": "Melodic Techno",
+                "description": "El techno melódico cierra la brecha entre la repetición hipnótica del techno y las crisis emocionales del trance. Se caracteriza por melodías arpegiadas en tono menor, producción cavernosa y construcciones dramáticas y cinematográficas. A diferencia del trance, generalmente mantiene un tempo más lento (120-128 BPM) y se enfoca en un ritmo de bajo más oscuro y ondulante en lugar de picos de alta energía. Muy popularizado por sellos como Afterlife, crea una experiencia emocional solemne del tamaño de un estadio.",
+                "example": "ARTBAT - Horizon",
+                "spotify_track_id": "7Mqdzo9NcZLUwTAoyV2AeE",
+                "key_artists": [
+                    {
+                        "name": "Tale Of Us",
+                        "url": "1UL813H5aj3e8ekE5RqWqc"
+                    },
+                    {
+                        "name": "ARTBAT",
+                        "url": "3BkRu2TGd2I1uBxZKddfg1"
+                    },
+                    {
+                        "name": "Mind Against",
+                        "url": "48LWLoeY0dhwaiX1FRsn72"
                     }
                 ]
             },
@@ -1669,47 +1669,6 @@
         ],
         "wikipedia_url": "https://en.wikipedia.org/wiki/Electro_(music)",
         "substyles": [
-            {
-                "name": "Electroclash",
-                "description": "El electroclash fue un puente breve y ruidoso entre el electro, el punk y el synth-pop que cobró protagonismo hacia 2000–2003. Su sonido era deliberadamente barato y teatral: cajas de ritmos, sintetizadores analógicos fríos, voces habladas o gritadas, bajo distorsionado y una deuda enorme con la new wave de los ochenta. El nombre suele asociarse a un festival y una escena de Nueva York en torno a DJs y artistas como Larry Tee, Fischerspooner, Peaches, Chicks on Speed y Miss Kittin & The Hacker. El electroclash tenía tanto de performance de escuela de arte, moda e ironía como de música, y se desvaneció casi tan rápido como apareció. Su legado real es el permiso que dio a una generación de productores de pop y de club para sonar sintéticos, juguetones y retro a propósito.",
-                "example": "Fischerspooner - Emerge",
-                "spotify_track_id": "3vyKSb9sAdXl0kQ1KnS9fY",
-                "key_artists": [
-                    {
-                        "name": "Fischerspooner",
-                        "url": "5R7K1GezC0jy24v1R2n4x3"
-                    },
-                    {
-                        "name": "Miss Kittin",
-                        "url": "3QhNv79NoIvarU6N57GBzL"
-                    },
-                    {
-                        "name": "Peaches",
-                        "url": "1gkSl4XpHIHI4I1WQbfXOE"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Electroclash"
-            },
-            {
-                "name": "Space Electro",
-                "description": "Un subgénero futurista de Electro que enfatiza los paisajes sonoros atmosféricos y espaciales, a menudo inspirados en la ciencia ficción y temas cósmicos. Combina el sonido electro clásico con sintetizadores espaciales y texturas ambientales, creando una experiencia sonora única y futurista.",
-                "example": "Drexciya - Wavejumper",
-                "spotify_track_id": "3zDSNlxD62sMA7ymMy5SPM",
-                "key_artists": [
-                    {
-                        "name": "Drexciya",
-                        "url": "3KcV1kKG7Y0Gq7xPAGVjkZ"
-                    },
-                    {
-                        "name": "Dopplereffekt",
-                        "url": "2w3mvReNNIQ7S44MAr89zu"
-                    },
-                    {
-                        "name": "I-f",
-                        "url": "4JEj4gtpwF2dnnBZuNwpwT"
-                    }
-                ]
-            },
             {
                 "name": "Electrofunk",
                 "description": "Una mezcla de música electro y funk, caracterizada por el uso de cajas de ritmos, sintetizadores y líneas de bajo funky, que a menudo presenta una sensación bailable y de alta energía. Electrofunk se inspira tanto en el funk clásico como en la música electrónica, creando un sonido futurista y lleno de ritmo.",
@@ -1792,6 +1751,47 @@
                                 "url": "6GGVr7WgIWhsnJNdGyPklP"
                             }
                         ]
+                    }
+                ]
+            },
+            {
+                "name": "Electroclash",
+                "description": "El electroclash fue un puente breve y ruidoso entre el electro, el punk y el synth-pop que cobró protagonismo hacia 2000–2003. Su sonido era deliberadamente barato y teatral: cajas de ritmos, sintetizadores analógicos fríos, voces habladas o gritadas, bajo distorsionado y una deuda enorme con la new wave de los ochenta. El nombre suele asociarse a un festival y una escena de Nueva York en torno a DJs y artistas como Larry Tee, Fischerspooner, Peaches, Chicks on Speed y Miss Kittin & The Hacker. El electroclash tenía tanto de performance de escuela de arte, moda e ironía como de música, y se desvaneció casi tan rápido como apareció. Su legado real es el permiso que dio a una generación de productores de pop y de club para sonar sintéticos, juguetones y retro a propósito.",
+                "example": "Fischerspooner - Emerge",
+                "spotify_track_id": "3vyKSb9sAdXl0kQ1KnS9fY",
+                "key_artists": [
+                    {
+                        "name": "Fischerspooner",
+                        "url": "5R7K1GezC0jy24v1R2n4x3"
+                    },
+                    {
+                        "name": "Miss Kittin",
+                        "url": "3QhNv79NoIvarU6N57GBzL"
+                    },
+                    {
+                        "name": "Peaches",
+                        "url": "1gkSl4XpHIHI4I1WQbfXOE"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Electroclash"
+            },
+            {
+                "name": "Space Electro",
+                "description": "Un subgénero futurista de Electro que enfatiza los paisajes sonoros atmosféricos y espaciales, a menudo inspirados en la ciencia ficción y temas cósmicos. Combina el sonido electro clásico con sintetizadores espaciales y texturas ambientales, creando una experiencia sonora única y futurista.",
+                "example": "Drexciya - Wavejumper",
+                "spotify_track_id": "3zDSNlxD62sMA7ymMy5SPM",
+                "key_artists": [
+                    {
+                        "name": "Drexciya",
+                        "url": "3KcV1kKG7Y0Gq7xPAGVjkZ"
+                    },
+                    {
+                        "name": "Dopplereffekt",
+                        "url": "2w3mvReNNIQ7S44MAr89zu"
+                    },
+                    {
+                        "name": "I-f",
+                        "url": "4JEj4gtpwF2dnnBZuNwpwT"
                     }
                 ]
             },
@@ -2632,6 +2632,94 @@
                 ]
             },
             {
+                "name": "Kwaito",
+                "description": "Kwaito es un género que surgió en Soweto, Sudáfrica, durante la era posterior al apartheid de la década de 1990. Se originó al reducir la velocidad de las pistas de música House estadounidense a un tempo mucho más lento (normalmente 100-110 BPM) e infundirles sonidos africanos locales, actitudes hip-hop y discurso rítmico (ni del todo rapeando, ni del todo cantando). Conocido por sus pegadizos ganchos melódicos, líneas de bajo profundas y percusión de 'pot-banging', Kwaito es el antepasado cultural de los géneros electrónicos sudafricanos modernos como el Afro House y el Amapiano.",
+                "example": "Mandoza - Nkalakatha",
+                "spotify_track_id": "2PGxiV2TSgVHd02eBd0Kz1",
+                "key_artists": [
+                    {
+                        "name": "Mandoza",
+                        "url": "4eNzQCNP9F9UKbglvPkDdH"
+                    },
+                    {
+                        "name": "TKZee",
+                        "url": "0dOZQGyxb6MGkTnRAxKmmi"
+                    },
+                    {
+                        "name": "Arthur Mafokate",
+                        "url": "5nQqlTsVIYnuyhzDcCEOvI"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Kwaito",
+                "substyles": [
+                    {
+                        "name": "Amapiano",
+                        "description": "Amapiano es un subgénero de la música house que surgió en Sudáfrica, fusionando deep house, jazz y música lounge. Su característica más distintiva es el uso del 'Log Drum', un sonido de línea de bajo crudo y percusivo inspirado en los tambores de madera tradicionales, que impulsa el ritmo junto con pads aireados, melodías de piano sincopadas y ritmos intensos de shaker. Equilibra una atmósfera relajada y conmovedora con secciones de bajos intensas y palpitantes.",
+                        "example": "MFR Souls – Love You Tonight",
+                        "spotify_track_id": "2NbUnaGrjwRuRjZ5EPyOR5",
+                        "key_artists": [
+                            {
+                                "name": "Kabza De Small",
+                                "url": "1bNjWBFWsAAzZSR59lRdpR"
+                            },
+                            {
+                                "name": "DJ Maphorisa",
+                                "url": "0mMqD2uqwvCjFvlzo6ayGi"
+                            },
+                            {
+                                "name": "Major League Djz",
+                                "url": "0N3AcLTAS3vcx93PxN2Agb"
+                            }
+                        ],
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Amapiano",
+                        "substyles": [
+                            {
+                                "style": "Sgija / 3-step",
+                                "description": "El 3-Step / Sgija es una corriente de música electrónica originaria de Sudáfrica que combina las raíces del Afro House con influencias del Amapiano y los ritmos tradicionales africanos. Se caracteriza por sus patrones rítmicos sincopados de tres golpes, percusiones orgánicas, bajos profundos y atmósferas hipnóticas. Un sonido envolvente, tribal y minimalista que fusiona tradición africana y electrónica contemporánea, pensado tanto para la pista de baile como para una escucha inmersiva.",
+                                "example": "Thakzin - The Magnificent Dance",
+                                "spotify_track_id": "79YHhdAJp2IXcDxLllHX5K",
+                                "key_artists": [
+                                    {
+                                        "name": "Felo Le Tee",
+                                        "url": "6k8odn7NzzTT4K3NBNtsfV"
+                                    },
+                                    {
+                                        "name": "DBN Gogo",
+                                        "url": "3Oa0mJQWQrUOqJ8fcLuu7l"
+                                    },
+                                    {
+                                        "name": "Sfarzo Rtee",
+                                        "url": "2kzWkuJM5Na5hINP7akcJj"
+                                    }
+                                ],
+                                "substyles": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Afro House",
+                        "description": "Afro House es un subgénero de la música House arraigado en Sudáfrica (y Angola) que combina percusión, ritmos y voces tradicionales africanos con una producción moderna de Deep House. Caracterizado por un sonido cálido y conmovedor, presenta tambores polirrítmicos (congas, shakers, djembes) y a menudo incluye cantos o voces en idiomas africanos. A diferencia de la genérica 'Tribal House', Afro House se centra en gran medida en la melodía, la emoción y la identidad cultural. Se ha convertido en un fenómeno global, defendido por artistas como Black Coffee, que tiende un puente entre las raíces espirituales y la escena de clubes internacionales.",
+                        "example": "Black Coffee - Drive",
+                        "spotify_track_id": "5cOJ2APoxJfaGjEC7CYc0K",
+                        "key_artists": [
+                            {
+                                "name": "Black Coffee",
+                                "url": "6wMr4zKPrrR0UVz08WtUWc"
+                            },
+                            {
+                                "name": "Shimza",
+                                "url": "0WHbjg8hVel1R9kq5794HX"
+                            },
+                            {
+                                "name": "Sun-El Musician",
+                                "url": "0W8WpLB5WoXLgiA193LXk6"
+                            }
+                        ],
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Afro_house"
+                    }
+                ]
+            },
+            {
                 "name": "Progressive House",
                 "description": "Progressive House es un estilo que surgió en el Reino Unido a principios de la década de 1990 como reacción a la velocidad del breakbeat y la simplicidad del house primitivo. Se caracteriza por pistas largas y en evolución que generan tensión de forma gradual (progresiva) en lugar de depender de ganchos instantáneos. El género se centra en la melodía y la emoción, incorporando a menudo texturas atmosféricas del trance y el ritmo del house. Definió la era del 'Super DJ' de finales de los 90 y los 2000, cerrando la brecha entre el deep house y el trance.",
                 "example": "Sasha - Xpander",
@@ -2693,94 +2781,6 @@
                     }
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Hip_house"
-            },
-            {
-                "name": "Kwaito",
-                "description": "Kwaito es un género que surgió en Soweto, Sudáfrica, durante la era posterior al apartheid de la década de 1990. Se originó al reducir la velocidad de las pistas de música House estadounidense a un tempo mucho más lento (normalmente 100-110 BPM) e infundirles sonidos africanos locales, actitudes hip-hop y discurso rítmico (ni del todo rapeando, ni del todo cantando). Conocido por sus pegadizos ganchos melódicos, líneas de bajo profundas y percusión de 'pot-banging', Kwaito es el antepasado cultural de los géneros electrónicos sudafricanos modernos como el Afro House y el Amapiano.",
-                "example": "Mandoza - Nkalakatha",
-                "spotify_track_id": "2PGxiV2TSgVHd02eBd0Kz1",
-                "key_artists": [
-                    {
-                        "name": "Mandoza",
-                        "url": "4eNzQCNP9F9UKbglvPkDdH"
-                    },
-                    {
-                        "name": "TKZee",
-                        "url": "0dOZQGyxb6MGkTnRAxKmmi"
-                    },
-                    {
-                        "name": "Arthur Mafokate",
-                        "url": "5nQqlTsVIYnuyhzDcCEOvI"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Kwaito",
-                "substyles": [
-                    {
-                        "name": "Afro House",
-                        "description": "Afro House es un subgénero de la música House arraigado en Sudáfrica (y Angola) que combina percusión, ritmos y voces tradicionales africanos con una producción moderna de Deep House. Caracterizado por un sonido cálido y conmovedor, presenta tambores polirrítmicos (congas, shakers, djembes) y a menudo incluye cantos o voces en idiomas africanos. A diferencia de la genérica 'Tribal House', Afro House se centra en gran medida en la melodía, la emoción y la identidad cultural. Se ha convertido en un fenómeno global, defendido por artistas como Black Coffee, que tiende un puente entre las raíces espirituales y la escena de clubes internacionales.",
-                        "example": "Black Coffee - Drive",
-                        "spotify_track_id": "5cOJ2APoxJfaGjEC7CYc0K",
-                        "key_artists": [
-                            {
-                                "name": "Black Coffee",
-                                "url": "6wMr4zKPrrR0UVz08WtUWc"
-                            },
-                            {
-                                "name": "Shimza",
-                                "url": "0WHbjg8hVel1R9kq5794HX"
-                            },
-                            {
-                                "name": "Sun-El Musician",
-                                "url": "0W8WpLB5WoXLgiA193LXk6"
-                            }
-                        ],
-                        "wikipedia_url": "https://en.wikipedia.org/wiki/Afro_house"
-                    },
-                    {
-                        "name": "Amapiano",
-                        "description": "Amapiano es un subgénero de la música house que surgió en Sudáfrica, fusionando deep house, jazz y música lounge. Su característica más distintiva es el uso del 'Log Drum', un sonido de línea de bajo crudo y percusivo inspirado en los tambores de madera tradicionales, que impulsa el ritmo junto con pads aireados, melodías de piano sincopadas y ritmos intensos de shaker. Equilibra una atmósfera relajada y conmovedora con secciones de bajos intensas y palpitantes.",
-                        "example": "MFR Souls – Love You Tonight",
-                        "spotify_track_id": "2NbUnaGrjwRuRjZ5EPyOR5",
-                        "key_artists": [
-                            {
-                                "name": "Kabza De Small",
-                                "url": "1bNjWBFWsAAzZSR59lRdpR"
-                            },
-                            {
-                                "name": "DJ Maphorisa",
-                                "url": "0mMqD2uqwvCjFvlzo6ayGi"
-                            },
-                            {
-                                "name": "Major League Djz",
-                                "url": "0N3AcLTAS3vcx93PxN2Agb"
-                            }
-                        ],
-                        "wikipedia_url": "https://en.wikipedia.org/wiki/Amapiano",
-                        "substyles": [
-                            {
-                                "style": "Sgija / 3-step",
-                                "description": "El 3-Step / Sgija es una corriente de música electrónica originaria de Sudáfrica que combina las raíces del Afro House con influencias del Amapiano y los ritmos tradicionales africanos. Se caracteriza por sus patrones rítmicos sincopados de tres golpes, percusiones orgánicas, bajos profundos y atmósferas hipnóticas. Un sonido envolvente, tribal y minimalista que fusiona tradición africana y electrónica contemporánea, pensado tanto para la pista de baile como para una escucha inmersiva.",
-                                "example": "Thakzin - The Magnificent Dance",
-                                "spotify_track_id": "79YHhdAJp2IXcDxLllHX5K",
-                                "key_artists": [
-                                    {
-                                        "name": "Felo Le Tee",
-                                        "url": "6k8odn7NzzTT4K3NBNtsfV"
-                                    },
-                                    {
-                                        "name": "DBN Gogo",
-                                        "url": "3Oa0mJQWQrUOqJ8fcLuu7l"
-                                    },
-                                    {
-                                        "name": "Sfarzo Rtee",
-                                        "url": "2kzWkuJM5Na5hINP7akcJj"
-                                    }
-                                ],
-                                "substyles": []
-                            }
-                        ]
-                    }
-                ]
             }
         ]
     },
@@ -3647,68 +3647,6 @@
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Drum_and_bass",
                 "substyles": [
                     {
-                        "name": "Neurofunk",
-                        "description": "Un subgénero del Drum and Bass que se inclina hacia un sonido más oscuro y agresivo. Neurofunk se define por sus intrincadas líneas de bajo y ritmos futuristas, casi mecánicos, que a menudo presentan un diseño de sonido experimental y un uso intensivo de la distorsión. El estilo es intenso y complejo, diseñado para traspasar los límites de la programación de batería y la manipulación del bajo.",
-                        "example": "Noisia - Diplodocus",
-                        "spotify_track_id": "10q2m2CeSr9UyYE8SMmgYc",
-                        "key_artists": [
-                            {
-                                "name": "Noisia",
-                                "url": "4YWj8sohRDjL9deiuRvEEY"
-                            },
-                            {
-                                "name": "Black Sun Empire",
-                                "url": "3PAXvY08KxX5HmCsmKw4x8"
-                            },
-                            {
-                                "name": "Mefjus",
-                                "url": "54qqaSH6byJIb8eFWxe3Pj"
-                            }
-                        ],
-                        "wikipedia_url": "https://en.wikipedia.org/wiki/Neurofunk"
-                    },
-                    {
-                        "name": "Darkstep",
-                        "description": "Darkstep es una variante más pesada y oscura de Drum and Bass que enfatiza atmósferas premonitorias y líneas de bajo siniestras. Es conocido por sus ritmos duros y contundentes y una sensación de tensión, que crea una experiencia auditiva inquietante. Darkstep a menudo incorpora paisajes sonoros más oscuros, graves profundos y melodías minimalistas, creando una sensación agresiva e inmersiva.",
-                        "example": "Dillinja - The Angels Fell",
-                        "spotify_track_id": "2KL9mHCn3aSZJzxpJM4HNb",
-                        "key_artists": [
-                            {
-                                "name": "Current Value",
-                                "url": "6B9SjvZNSQZkeJDH17oBSO"
-                            },
-                            {
-                                "name": "Limewax",
-                                "url": "1mCm9sqidA8YS31nVyvlXM"
-                            },
-                            {
-                                "name": "Donny",
-                                "url": "0HU0U9kdXEHZVxUNbuQe8S"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Techstep",
-                        "description": "Un subgénero del Drum and Bass que incorpora elementos del techno y la música industrial. Techstep presenta líneas de bajo mecánicas y profundas, ritmos contundentes y un enfoque más estructurado, casi minimalista. El género suele ser oscuro, frío y mecánico, con énfasis en paisajes sonoros tecnológicos y temas futuristas.",
-                        "example": "Ed Rush - Funktion",
-                        "spotify_track_id": "6IhrPBjEmGbro7g2iR63KC",
-                        "key_artists": [
-                            {
-                                "name": "Ed Rush",
-                                "url": "6gj4aZLxVGCdFPMThH6q6q"
-                            },
-                            {
-                                "name": "Optical",
-                                "url": "1vRz3sCz7iKtrmXK4HB1MI"
-                            },
-                            {
-                                "name": "Dom & Roland",
-                                "url": "6USv9qhCn6zfxlBQIYJ9qs"
-                            }
-                        ],
-                        "wikipedia_url": "https://en.wikipedia.org/wiki/Techstep"
-                    },
-                    {
                         "name": "Liquid Drum and Bass",
                         "description": "Caracterizado por su sonido más suave y melódico, Liquid Drum and Bass ofrece una vibra más relajada en comparación con la intensidad típica del género. Conocido por sus ritmos fluidos y líquidos, pads atmosféricos y líneas de bajo más suaves, este estilo crea una experiencia auditiva más ambiental y conmovedora al mismo tiempo que mantiene los ritmos centrales de batería y bajo.",
                         "example": "Calibre - Even If",
@@ -3854,6 +3792,68 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "name": "Neurofunk",
+                        "description": "Un subgénero del Drum and Bass que se inclina hacia un sonido más oscuro y agresivo. Neurofunk se define por sus intrincadas líneas de bajo y ritmos futuristas, casi mecánicos, que a menudo presentan un diseño de sonido experimental y un uso intensivo de la distorsión. El estilo es intenso y complejo, diseñado para traspasar los límites de la programación de batería y la manipulación del bajo.",
+                        "example": "Noisia - Diplodocus",
+                        "spotify_track_id": "10q2m2CeSr9UyYE8SMmgYc",
+                        "key_artists": [
+                            {
+                                "name": "Noisia",
+                                "url": "4YWj8sohRDjL9deiuRvEEY"
+                            },
+                            {
+                                "name": "Black Sun Empire",
+                                "url": "3PAXvY08KxX5HmCsmKw4x8"
+                            },
+                            {
+                                "name": "Mefjus",
+                                "url": "54qqaSH6byJIb8eFWxe3Pj"
+                            }
+                        ],
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Neurofunk"
+                    },
+                    {
+                        "name": "Darkstep",
+                        "description": "Darkstep es una variante más pesada y oscura de Drum and Bass que enfatiza atmósferas premonitorias y líneas de bajo siniestras. Es conocido por sus ritmos duros y contundentes y una sensación de tensión, que crea una experiencia auditiva inquietante. Darkstep a menudo incorpora paisajes sonoros más oscuros, graves profundos y melodías minimalistas, creando una sensación agresiva e inmersiva.",
+                        "example": "Dillinja - The Angels Fell",
+                        "spotify_track_id": "2KL9mHCn3aSZJzxpJM4HNb",
+                        "key_artists": [
+                            {
+                                "name": "Current Value",
+                                "url": "6B9SjvZNSQZkeJDH17oBSO"
+                            },
+                            {
+                                "name": "Limewax",
+                                "url": "1mCm9sqidA8YS31nVyvlXM"
+                            },
+                            {
+                                "name": "Donny",
+                                "url": "0HU0U9kdXEHZVxUNbuQe8S"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Techstep",
+                        "description": "Un subgénero del Drum and Bass que incorpora elementos del techno y la música industrial. Techstep presenta líneas de bajo mecánicas y profundas, ritmos contundentes y un enfoque más estructurado, casi minimalista. El género suele ser oscuro, frío y mecánico, con énfasis en paisajes sonoros tecnológicos y temas futuristas.",
+                        "example": "Ed Rush - Funktion",
+                        "spotify_track_id": "6IhrPBjEmGbro7g2iR63KC",
+                        "key_artists": [
+                            {
+                                "name": "Ed Rush",
+                                "url": "6gj4aZLxVGCdFPMThH6q6q"
+                            },
+                            {
+                                "name": "Optical",
+                                "url": "1vRz3sCz7iKtrmXK4HB1MI"
+                            },
+                            {
+                                "name": "Dom & Roland",
+                                "url": "6USv9qhCn6zfxlBQIYJ9qs"
+                            }
+                        ],
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Techstep"
                     },
                     {
                         "style": "Sambass",
@@ -4451,68 +4451,6 @@
                 ]
             },
             {
-                "name": "Midtempo bass",
-                "description": "Midtempo Bass es un género que combina elementos de dubstep, electro house y techno, generalmente en un rango de tempo de 100-125 BPM. Conocido por sus líneas de bajo profundas y contundentes y su diseño de sonido atmosférico, este género crea una vibra oscura y de mal humor que permanece enérgica sin los tempos más rápidos de otros estilos electrónicos. El Midtempo Bass a menudo presenta patrones de sintetizador complejos, melodías espaciales y drop pesados, equilibrando la pesadez de la música de bajo y el ritmo de los ritmos de tempo más lentos. Es perfecto para aquellos que buscan algo que impacte fuerte sin abrumar al oyente.",
-                "example": "REZZ - Edge",
-                "spotify_track_id": "478zKvO5SlAMJ1dNSn9Dcu",
-                "key_artists": [
-                    {
-                        "name": "Rezz",
-                        "url": "4aKdmOXdUKX07HVd3sGgzw"
-                    },
-                    {
-                        "name": "1788-L",
-                        "url": "7oB4pCSzvvRtZka6DxXUfN"
-                    },
-                    {
-                        "name": "K?d",
-                        "url": "714O3xvBNiclo82vxBn8Bf"
-                    }
-                ]
-            },
-            {
-                "name": "Trap (EDM)",
-                "description": "Trap (EDM) es un estilo de música electrónica inspirado en el trap hip-hop, que presenta líneas de bajo contundentes, charles rápidos y sintetizadores en capas. Con un tempo típicamente de alrededor de 140 BPM, este género enfatiza los drop agresivos, los ritmos de alta energía y las melodías pegadizas. Trap (EDM) trae los elementos rítmicos del hip-hop al mundo de la música electrónica de baile, creando un sonido que es a la vez contundente y melódico. Es conocido por su atractivo festivalero, con un enfoque en lanzamientos masivos y preparaciones de himnos, lo que lo convierte en uno de los favoritos en entornos de alta energía como clubes y grandes festivales.",
-                "example": "RL Grime - Core",
-                "spotify_track_id": "097ivRfD5gBHjqhwEMifOT",
-                "key_artists": [
-                    {
-                        "name": "RL Grime",
-                        "url": "5eIbEEQnDM8yuDVB0bimSP"
-                    },
-                    {
-                        "name": "Baauer",
-                        "url": "25fqWEebq6PoiGQIHIrdtv"
-                    },
-                    {
-                        "name": "Yellow Claw",
-                        "url": "47z7ZrgFoBvVpCnElCE3Zh"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/EDM_trap_music"
-            },
-            {
-                "name": "Cloud Rap",
-                "description": "Cloud Rap es un género que fusiona el hip-hop con la música electrónica y ambiental, que surgió a finales de la década de 2000 a través de la cultura de los blogs de Internet. Se define por su producción nebulosa y onírica, que utiliza reverberación intensa, retardo y pads de sintetizador etéreos para crear una atmósfera \"nublada\". Musicalmente, se basa en ritmos trap de tempo lento y muestras no convencionales (a menudo de música indie o coral), mientras que vocalmente presenta una entrega relajada, a veces murmurada o melódica. Sirve como el ancestro estilístico directo de géneros como el Wave y el Emo Rap moderno, difuminando las líneas entre los paisajes sonoros electrónicos atmosféricos y el rap.",
-                "example": "Yung Lean - Ginseng Strip 2002",
-                "spotify_track_id": "7v3rmoy5jcn4h5UqwQyCM3",
-                "key_artists": [
-                    {
-                        "name": "Clams Casino",
-                        "url": "5vSQUyT33qxr1xAX2Tkf3A"
-                    },
-                    {
-                        "name": "Yung Lean",
-                        "url": "67lytN32YpUxiSeWlKfHJ3"
-                    },
-                    {
-                        "name": "Lil B",
-                        "url": "4bbjivSh1oG4NOc7uYHfw5"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Cloud_rap"
-            },
-            {
                 "name": "Phonk",
                 "description": "El phonk es un estilo de raíz de Memphis que reconstruyó el rap sureño de los noventa desde fuera: bucles vocales cortados y ralentizados tomados de cintas viejas, bajos 808 saturados, cencerros, siseo lo-fi y samples oscuros, jazzy o de terror. Creció a partir del rap de Memphis de los noventa y de las cintas de chopped and screwed de DJ Screw en Houston, y volvió en la década de 2010 de la mano de productores de internet y sellos cercanos a Three 6 Mafia, SpaceGhostPurrp y la ola del drift phonk. El phonk moderno se dividió en una rama relajada y atmosférica y otra rápida y agresiva, hecha para la cultura del motor, los vídeos de gimnasio y los clips de formato corto. Su sonido de bajo presupuesto, deliberadamente degradado, es el punto, no una limitación.",
                 "example": "Kordhell - Murder In My Mind",
@@ -4598,6 +4536,68 @@
                 ]
             },
             {
+                "name": "Midtempo bass",
+                "description": "Midtempo Bass es un género que combina elementos de dubstep, electro house y techno, generalmente en un rango de tempo de 100-125 BPM. Conocido por sus líneas de bajo profundas y contundentes y su diseño de sonido atmosférico, este género crea una vibra oscura y de mal humor que permanece enérgica sin los tempos más rápidos de otros estilos electrónicos. El Midtempo Bass a menudo presenta patrones de sintetizador complejos, melodías espaciales y drop pesados, equilibrando la pesadez de la música de bajo y el ritmo de los ritmos de tempo más lentos. Es perfecto para aquellos que buscan algo que impacte fuerte sin abrumar al oyente.",
+                "example": "REZZ - Edge",
+                "spotify_track_id": "478zKvO5SlAMJ1dNSn9Dcu",
+                "key_artists": [
+                    {
+                        "name": "Rezz",
+                        "url": "4aKdmOXdUKX07HVd3sGgzw"
+                    },
+                    {
+                        "name": "1788-L",
+                        "url": "7oB4pCSzvvRtZka6DxXUfN"
+                    },
+                    {
+                        "name": "K?d",
+                        "url": "714O3xvBNiclo82vxBn8Bf"
+                    }
+                ]
+            },
+            {
+                "name": "Trap (EDM)",
+                "description": "Trap (EDM) es un estilo de música electrónica inspirado en el trap hip-hop, que presenta líneas de bajo contundentes, charles rápidos y sintetizadores en capas. Con un tempo típicamente de alrededor de 140 BPM, este género enfatiza los drop agresivos, los ritmos de alta energía y las melodías pegadizas. Trap (EDM) trae los elementos rítmicos del hip-hop al mundo de la música electrónica de baile, creando un sonido que es a la vez contundente y melódico. Es conocido por su atractivo festivalero, con un enfoque en lanzamientos masivos y preparaciones de himnos, lo que lo convierte en uno de los favoritos en entornos de alta energía como clubes y grandes festivales.",
+                "example": "RL Grime - Core",
+                "spotify_track_id": "097ivRfD5gBHjqhwEMifOT",
+                "key_artists": [
+                    {
+                        "name": "RL Grime",
+                        "url": "5eIbEEQnDM8yuDVB0bimSP"
+                    },
+                    {
+                        "name": "Baauer",
+                        "url": "25fqWEebq6PoiGQIHIrdtv"
+                    },
+                    {
+                        "name": "Yellow Claw",
+                        "url": "47z7ZrgFoBvVpCnElCE3Zh"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/EDM_trap_music"
+            },
+            {
+                "name": "Cloud Rap",
+                "description": "Cloud Rap es un género que fusiona el hip-hop con la música electrónica y ambiental, que surgió a finales de la década de 2000 a través de la cultura de los blogs de Internet. Se define por su producción nebulosa y onírica, que utiliza reverberación intensa, retardo y pads de sintetizador etéreos para crear una atmósfera \"nublada\". Musicalmente, se basa en ritmos trap de tempo lento y muestras no convencionales (a menudo de música indie o coral), mientras que vocalmente presenta una entrega relajada, a veces murmurada o melódica. Sirve como el ancestro estilístico directo de géneros como el Wave y el Emo Rap moderno, difuminando las líneas entre los paisajes sonoros electrónicos atmosféricos y el rap.",
+                "example": "Yung Lean - Ginseng Strip 2002",
+                "spotify_track_id": "7v3rmoy5jcn4h5UqwQyCM3",
+                "key_artists": [
+                    {
+                        "name": "Clams Casino",
+                        "url": "5vSQUyT33qxr1xAX2Tkf3A"
+                    },
+                    {
+                        "name": "Yung Lean",
+                        "url": "67lytN32YpUxiSeWlKfHJ3"
+                    },
+                    {
+                        "name": "Lil B",
+                        "url": "4bbjivSh1oG4NOc7uYHfw5"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Cloud_rap"
+            },
+            {
                 "name": "UK bass",
                 "description": "UK bass es un término general para una variedad de estilos de música electrónica con mucho bajo que surgieron en el Reino Unido a finales de la década de 2000, con influencias de géneros como dubstep, garage, grime y drum and bass. Conocido por sus líneas de bajo profundas y potentes y sus tempos diversos, el bajo del Reino Unido a menudo incorpora ritmos sincopados, subgraves pesados ​​y elementos del house y el techno. Se trata menos de un tempo o estructura específica y más del énfasis en el bajo y el groove, mezclando elementos de varias escenas underground del Reino Unido. El bajo británico se ha convertido en un elemento básico de la música de club y atrae a los oyentes por su versatilidad y su sonido innovador que difumina los géneros.",
                 "example": "Burial - Archangel",
@@ -4661,27 +4661,6 @@
         ],
         "wikipedia_url": "https://en.wikipedia.org/wiki/Breakbeat",
         "substyles": [
-            {
-                "name": "Acid breaks",
-                "description": "Acid breaks es un subgénero de la música electrónica de baile que fusiona los sonidos silenciados inspirados en el ácido del sintetizador Roland TB-303 con ritmos breakbeat. Surgido en la década de 1990, el acid break combina los ritmos funky y sincopados del breakbeat con las hipnóticas líneas de bajo en bucle y los efectos alucinantes característicos del acid house. Los temas suelen tener una energía cruda y cruda, con patrones de batería complejos, sintetizadores distorsionados y elementos psicodélicos que crean un ritmo intenso y bailable. El acid break es popular en las escenas underground, conocido por su sensación de alta energía y la fusión de los sonidos de otro mundo del acid con la complejidad rítmica del breakbeat.",
-                "example": "Plump DJs - The Push",
-                "spotify_track_id": "6GO7a7NDTTT8noTZXYn602",
-                "key_artists": [
-                    {
-                        "name": "Plump DJs",
-                        "url": "1daC6WKGAm52YZbL5G7zYg"
-                    },
-                    {
-                        "name": "Stanton Warriors",
-                        "url": "7GeAzBsalYANXTi1ReOm1R"
-                    },
-                    {
-                        "name": "Uberzone",
-                        "url": "6HG2HjU2Q6ePNE39V71s7G"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Breakbeat#Acid_breaks"
-            },
             {
                 "name": "Baltimore club",
                 "description": "Baltimore club es un género de música electrónica de baile de alta energía que se originó en Baltimore, Maryland, a finales de los años 1980. Conocido por su distintivo patrón de ritmo 'boom-boom-clap', el club de Baltimore combina elementos de hip-hop, house y breakbeat, típicamente a un tempo de alrededor de 130 BPM. El género a menudo presenta muestras vocales cortadas, ganchos repetitivos y pegadizos y una producción con mucho bajo, creando un ritmo crudo y contagioso diseñado para las pistas de baile. Las pistas del club de Baltimore suelen ser simples y cortas, se centran en el ritmo y el movimiento, y el género se ha vuelto influyente en las escenas de baile regionales y más allá por su estilo divertido y trepidante y su estética valiente y DIY.",
@@ -4874,27 +4853,6 @@
                 ]
             },
             {
-                "name": "Broken beat",
-                "description": "Broken beat es un género de música electrónica que surgió a finales de la década de 1990, principalmente en el Reino Unido, combinando elementos de jazz, funk y música electrónica de baile. Se caracteriza por sus ritmos complejos y sincopados y patrones de batería \"rotos\", donde los ritmos a menudo están fragmentados o fuera de ritmo, lo que le da a la música una sensación relajada pero intrincada. Broken Beat presenta líneas de bajo profundas, melodías suaves y una fusión de instrumentos en vivo (como bajo, teclados y trompetas) con producción electrónica. El género tiene una vibra conmovedora y maravillosa y, a menudo, incluye elementos de improvisación de jazz, creando un sonido suave pero experimental. Artistas como Bugz in the Attic y Mark de Clive-Lowe ayudaron a dar forma al género, que ha influido en géneros como el jazz del futuro y el nu-jazz.",
-                "example": "4hero - Hold It Down",
-                "spotify_track_id": "3FTiu4HXB4OFeOKBKR1kRP",
-                "key_artists": [
-                    {
-                        "name": "4hero",
-                        "url": "1BlBZ9jQGOjmj6Zykgg43L"
-                    },
-                    {
-                        "name": "Bugz in the Attic",
-                        "url": "3UbnYRfDPL3L74oFrJJxxv"
-                    },
-                    {
-                        "name": "IG Culture",
-                        "url": "1aStXP3F92SgdczG1gx1Mp"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Broken_beat"
-            },
-            {
                 "name": "Nu skool breaks",
                 "description": "Nu skool breaks es un subgénero del breakbeat que surgió a finales de los 90 y principios de los 2000, caracterizado por un sonido más moderno y pulido en comparación con el breakbeat tradicional. Combina elementos de electro, big beat y house progresivo con los ritmos breakbeat característicos, con líneas de bajo funky, sintetizadores distorsionados y patrones de batería intrincados. Nu skool breaks a menudo incorpora elementos más melódicos y un diseño de sonido futurista, con un enfoque en crear un ritmo dinámico y enérgico adecuado para la pista de baile. El género es conocido por sus temas llenos de energía y bajos, y artistas como Stanton Warriors y Plump DJs fueron fundamentales en su desarrollo, cerrando la brecha entre el breakbeat y la música electrónica de baile más convencional.",
                 "example": "Stanton Warriors - Da Antidote",
@@ -4959,6 +4917,48 @@
                 ]
             },
             {
+                "name": "Acid breaks",
+                "description": "Acid breaks es un subgénero de la música electrónica de baile que fusiona los sonidos silenciados inspirados en el ácido del sintetizador Roland TB-303 con ritmos breakbeat. Surgido en la década de 1990, el acid break combina los ritmos funky y sincopados del breakbeat con las hipnóticas líneas de bajo en bucle y los efectos alucinantes característicos del acid house. Los temas suelen tener una energía cruda y cruda, con patrones de batería complejos, sintetizadores distorsionados y elementos psicodélicos que crean un ritmo intenso y bailable. El acid break es popular en las escenas underground, conocido por su sensación de alta energía y la fusión de los sonidos de otro mundo del acid con la complejidad rítmica del breakbeat.",
+                "example": "Plump DJs - The Push",
+                "spotify_track_id": "6GO7a7NDTTT8noTZXYn602",
+                "key_artists": [
+                    {
+                        "name": "Plump DJs",
+                        "url": "1daC6WKGAm52YZbL5G7zYg"
+                    },
+                    {
+                        "name": "Stanton Warriors",
+                        "url": "7GeAzBsalYANXTi1ReOm1R"
+                    },
+                    {
+                        "name": "Uberzone",
+                        "url": "6HG2HjU2Q6ePNE39V71s7G"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Breakbeat#Acid_breaks"
+            },
+            {
+                "name": "Broken beat",
+                "description": "Broken beat es un género de música electrónica que surgió a finales de la década de 1990, principalmente en el Reino Unido, combinando elementos de jazz, funk y música electrónica de baile. Se caracteriza por sus ritmos complejos y sincopados y patrones de batería \"rotos\", donde los ritmos a menudo están fragmentados o fuera de ritmo, lo que le da a la música una sensación relajada pero intrincada. Broken Beat presenta líneas de bajo profundas, melodías suaves y una fusión de instrumentos en vivo (como bajo, teclados y trompetas) con producción electrónica. El género tiene una vibra conmovedora y maravillosa y, a menudo, incluye elementos de improvisación de jazz, creando un sonido suave pero experimental. Artistas como Bugz in the Attic y Mark de Clive-Lowe ayudaron a dar forma al género, que ha influido en géneros como el jazz del futuro y el nu-jazz.",
+                "example": "4hero - Hold It Down",
+                "spotify_track_id": "3FTiu4HXB4OFeOKBKR1kRP",
+                "key_artists": [
+                    {
+                        "name": "4hero",
+                        "url": "1BlBZ9jQGOjmj6Zykgg43L"
+                    },
+                    {
+                        "name": "Bugz in the Attic",
+                        "url": "3UbnYRfDPL3L74oFrJJxxv"
+                    },
+                    {
+                        "name": "IG Culture",
+                        "url": "1aStXP3F92SgdczG1gx1Mp"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Broken_beat"
+            },
+            {
                 "name": "Psychedelic breakbeat",
                 "description": "Psychedelic Breakbeat es un género de fusión que combina los intrincados ritmos del breakbeat con los elementos hipnóticos y alucinantes del trance psicodélico. Este subgénero se caracteriza por el uso de patrones de batería complejos y sincopados junto con paisajes sonoros alucinantes y efectos psicodélicos que crean una experiencia auditiva inmersiva y de otro mundo. Las pistas a menudo incorporan líneas de bajo distorsionadas, sintetizadores brillantes y elementos atmosféricos profundos que evocan la sensación de un viaje parecido al trance. La fusión de los ritmos enérgicos y llenos de groove del breakbeat con la influencia psicodélica del trance lo hace ideal tanto para la escucha introspectiva como para pistas de baile enérgicas. Artistas como Eat Static ayudaron a definir este subgénero, aportando un toque más experimental y surrealista al breakbeat al incorporar influencias de la escena rave y psicodélica.",
                 "example": "Eat Static - Bony Incus",
@@ -5001,47 +5001,6 @@
         ],
         "wikipedia_url": "https://en.wikipedia.org/wiki/Chill-out_music",
         "substyles": [
-            {
-                "name": "Balearic Beat",
-                "description": "Balearic beat es un estilo de música de baile que se originó en las Islas Baleares, particularmente en Ibiza, durante la década de 1980. Conocido por su mezcla relajada y ecléctica de géneros, el ritmo balear combina elementos de house, disco, ambient y rock con ritmos suaves y relajados. El género se caracteriza por sus vibraciones atmosféricas y bañadas por el sol, que a menudo incorporan influencias de música tropical o mundial. Los beat tracks baleares suelen presentar ritmos suaves, líneas de bajo suaves y melodías estimulantes, creando un sonido relajado pero bailable que evoca la sensación de una fiesta en la playa o una puesta de sol. Es una banda sonora perfecta para ambientes de clubes relajados, con artistas como Danny Rampling y José Padilla ayudando a dar forma al sonido.",
-                "example": "José Padilla - Adios Ayer",
-                "spotify_track_id": "3inZkpVlyHfLoxwuyu2GYW",
-                "key_artists": [
-                    {
-                        "name": "José Padilla",
-                        "url": "7rDHusYGKfhI7ZNIGeUibU"
-                    },
-                    {
-                        "name": "Chicane",
-                        "url": "5GxyeQagayzZOg4UwffQlD"
-                    },
-                    {
-                        "name": "Aeroplane",
-                        "url": "31CtLHmSL7Oa7TPU9YyBEu"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Balearic_beat"
-            },
-            {
-                "name": "Ambient Dub",
-                "description": "El Ambient Dub es un género que fusiona las cualidades atmosféricas e inmersivas de la música ambiental con los elementos rítmicos del dub reggae. Cuenta con líneas de bajo profundas y fluidas, efectos con mucha reverberación y paisajes sonoros espaciales y con eco, que crean una vibra meditativa similar al trance. Los ritmos suelen ser lentos y constantes, y se centran en crear una atmósfera relajante y relajante en lugar de ritmos intensos. El dub ambiental puede incluir percusión mínima de estilo dub y elementos melódicos sutiles, que a menudo se utilizan para evocar una sensación de relajación e inmersión profunda. El género es ideal para escuchar de fondo o crear un ambiente tranquilo e introspectivo. Artistas como The Orb y Deep Forest han explorado elementos de dub ambiental en su trabajo.",
-                "example": "The Orb - Little Fluffy Clouds",
-                "spotify_track_id": "7FVvHGA46aU7mkwx4iHMRE",
-                "key_artists": [
-                    {
-                        "name": "The Orb",
-                        "url": "5HAtRoEPUvGSA7ziTGB1cF"
-                    },
-                    {
-                        "name": "Pole",
-                        "url": "7D62OQfwvslnxJn9DkZm2F"
-                    },
-                    {
-                        "name": "Loscil",
-                        "url": "3GM5cpCBadq2PMHjFoEvhK"
-                    }
-                ]
-            },
             {
                 "name": "Downtempo",
                 "description": "Downtempo es un género de música electrónica caracterizado por tempos más lentos (normalmente entre 80 y 110 BPM) y un ambiente relajado y relajado. A menudo presenta paisajes sonoros atmosféricos y suaves con elementos como texturas ambientales, ritmos relajados, instrumentación melódica y líneas de bajo sutiles. Downtempo puede incorporar influencias de géneros como trip-hop, ambient, jazz y funk, creando una experiencia auditiva relajante e introspectiva. Es popular para música de fondo, relajación y momentos de reflexión, y suele utilizarse en cafeterías, salones o como complemento de sesiones chillout y relajación. Artistas como Massive Attack, Bonobo y Thievery Corporation son figuras clave en la escena downtempo.",
@@ -5214,27 +5173,6 @@
                 ]
             },
             {
-                "name": "Chillwave",
-                "description": "Chillwave es un género de música electrónica que surgió a finales de la década de 2000, caracterizado por su sonido nostálgico y soñador y su producción relajada de baja fidelidad. Combina elementos de synthpop, ambient e indie pop, y a menudo presenta sintetizadores cálidos y con mucha reverberación, líneas de bajo suaves y tempos lentos y relajados (normalmente entre 60 y 90 BPM). Chillwave a menudo incorpora estética vintage o retro, con voces distorsionadas, paisajes sonoros confusos y un enfoque en crear una atmósfera relajada e introspectiva. El género evoca sentimientos de nostalgia y escapismo, a menudo asociados con el verano, la juventud y las tardes de ocio. Artistas como Washed Out, Toro y Moi y Neon Indian son figuras clave del movimiento chillwave.",
-                "example": "Washed Out - Feel It All Around",
-                "spotify_track_id": "4V0x90QcMh4ZxwHzEWOdtK",
-                "key_artists": [
-                    {
-                        "name": "Washed Out",
-                        "url": "5juOkIIy18sFw9L30syt1Z"
-                    },
-                    {
-                        "name": "Toro y Moi",
-                        "url": "6O4EGCCb6DoIiR6B1QCQgp"
-                    },
-                    {
-                        "name": "Neon Indian",
-                        "url": "0KydPQPUUoTNhmiHKOg5Er"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Chillwave"
-            },
-            {
                 "name": "Vaporwave",
                 "description": "Vaporwave es un género de música y estética electrónica que surgió a principios de la década de 2010, caracterizado por el uso de sonidos y elementos visuales nostálgicos y retrofuturistas. Combina sintetizadores ambientales suaves con muestras de pop, R&B y jazz suave de los 80 y 90, a menudo ralentizados o con cambios de tono para crear una atmósfera surrealista y de ensueño. La música de Vaporwave a menudo presenta un uso intensivo de reverberación, efectos de falla y voces distorsionadas, creando una sensación de desapego o ironía. El género también es conocido por su estilo visual, que incluye imágenes renderizadas en 3D, personajes japoneses y estética digital de los 90, todo lo cual invoca una sensación de nostalgia por épocas pasadas, a menudo con un tono satírico o crítico. Los artistas clave incluyen Macross 82-99, Saint Pepsi y Vektroid.",
                 "example": "Oneohtrix Point Never - Age Of",
@@ -5343,6 +5281,68 @@
                         "substyles": []
                     }
                 ]
+            },
+            {
+                "name": "Balearic Beat",
+                "description": "Balearic beat es un estilo de música de baile que se originó en las Islas Baleares, particularmente en Ibiza, durante la década de 1980. Conocido por su mezcla relajada y ecléctica de géneros, el ritmo balear combina elementos de house, disco, ambient y rock con ritmos suaves y relajados. El género se caracteriza por sus vibraciones atmosféricas y bañadas por el sol, que a menudo incorporan influencias de música tropical o mundial. Los beat tracks baleares suelen presentar ritmos suaves, líneas de bajo suaves y melodías estimulantes, creando un sonido relajado pero bailable que evoca la sensación de una fiesta en la playa o una puesta de sol. Es una banda sonora perfecta para ambientes de clubes relajados, con artistas como Danny Rampling y José Padilla ayudando a dar forma al sonido.",
+                "example": "José Padilla - Adios Ayer",
+                "spotify_track_id": "3inZkpVlyHfLoxwuyu2GYW",
+                "key_artists": [
+                    {
+                        "name": "José Padilla",
+                        "url": "7rDHusYGKfhI7ZNIGeUibU"
+                    },
+                    {
+                        "name": "Chicane",
+                        "url": "5GxyeQagayzZOg4UwffQlD"
+                    },
+                    {
+                        "name": "Aeroplane",
+                        "url": "31CtLHmSL7Oa7TPU9YyBEu"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Balearic_beat"
+            },
+            {
+                "name": "Ambient Dub",
+                "description": "El Ambient Dub es un género que fusiona las cualidades atmosféricas e inmersivas de la música ambiental con los elementos rítmicos del dub reggae. Cuenta con líneas de bajo profundas y fluidas, efectos con mucha reverberación y paisajes sonoros espaciales y con eco, que crean una vibra meditativa similar al trance. Los ritmos suelen ser lentos y constantes, y se centran en crear una atmósfera relajante y relajante en lugar de ritmos intensos. El dub ambiental puede incluir percusión mínima de estilo dub y elementos melódicos sutiles, que a menudo se utilizan para evocar una sensación de relajación e inmersión profunda. El género es ideal para escuchar de fondo o crear un ambiente tranquilo e introspectivo. Artistas como The Orb y Deep Forest han explorado elementos de dub ambiental en su trabajo.",
+                "example": "The Orb - Little Fluffy Clouds",
+                "spotify_track_id": "7FVvHGA46aU7mkwx4iHMRE",
+                "key_artists": [
+                    {
+                        "name": "The Orb",
+                        "url": "5HAtRoEPUvGSA7ziTGB1cF"
+                    },
+                    {
+                        "name": "Pole",
+                        "url": "7D62OQfwvslnxJn9DkZm2F"
+                    },
+                    {
+                        "name": "Loscil",
+                        "url": "3GM5cpCBadq2PMHjFoEvhK"
+                    }
+                ]
+            },
+            {
+                "name": "Chillwave",
+                "description": "Chillwave es un género de música electrónica que surgió a finales de la década de 2000, caracterizado por su sonido nostálgico y soñador y su producción relajada de baja fidelidad. Combina elementos de synthpop, ambient e indie pop, y a menudo presenta sintetizadores cálidos y con mucha reverberación, líneas de bajo suaves y tempos lentos y relajados (normalmente entre 60 y 90 BPM). Chillwave a menudo incorpora estética vintage o retro, con voces distorsionadas, paisajes sonoros confusos y un enfoque en crear una atmósfera relajada e introspectiva. El género evoca sentimientos de nostalgia y escapismo, a menudo asociados con el verano, la juventud y las tardes de ocio. Artistas como Washed Out, Toro y Moi y Neon Indian son figuras clave del movimiento chillwave.",
+                "example": "Washed Out - Feel It All Around",
+                "spotify_track_id": "4V0x90QcMh4ZxwHzEWOdtK",
+                "key_artists": [
+                    {
+                        "name": "Washed Out",
+                        "url": "5juOkIIy18sFw9L30syt1Z"
+                    },
+                    {
+                        "name": "Toro y Moi",
+                        "url": "6O4EGCCb6DoIiR6B1QCQgp"
+                    },
+                    {
+                        "name": "Neon Indian",
+                        "url": "0KydPQPUUoTNhmiHKOg5Er"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Chillwave"
             },
             {
                 "name": "Horror Synth",
@@ -5909,6 +5909,28 @@
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Funkot",
                 "substyles": []
+            },
+            {
+                "style": "Dub",
+                "description": "El Dub es un género musical originario de Jamaica que surgió a finales de los años 60 y principios de los 70 como una evolución experimental del Reggae. Nació de la reinterpretación de grabaciones originales mediante versiones instrumentales y mezclas alternativas, en las que los productores y técnicos de sonido comenzaron a tratar la mesa de mezclas como un instrumento musical. Se caracteriza por sus líneas de bajo profundas y dominantes, baterías sincopadas, ritmos hipnóticos y una manipulación sonora basada en ecos, reverberaciones, delays y efectos espaciales. Es habitual eliminar y reintroducir fragmentos de voces, instrumentos y percusiones, creando composiciones dinámicas, atmosféricas y psicodélicas. Figuras pioneras como King Tubby, Lee \"Scratch\" Perry y Augustus Pablo fueron fundamentales en su desarrollo. El Dub no solo transformó la producción del Reggae, sino que sentó las bases de numerosas corrientes posteriores, influyendo profundamente en la música electrónica, el Ambient, el Trip-Hop, el Downtempo, el Jungle y la cultura de los sound systems.",
+                "example": "King Tubby - Dub From The Roots",
+                "spotify_track_id": "5e59hbW92JjVoqf2fnBSWy",
+                "key_artists": [
+                    {
+                        "name": "King Tubby",
+                        "url": "1AMMMSq3rJdZtFGnBXEkz7"
+                    },
+                    {
+                        "name": "Lee \"Scratch\" Perry",
+                        "url": "1TsG4AumsMt1Tcq2nHpov9"
+                    },
+                    {
+                        "name": "Augustus Pablo",
+                        "url": "5WwEQwX3ruZofwDDqtOXwI"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
+                "substyles": []
             }
         ]
     },
@@ -5933,47 +5955,6 @@
         ],
         "wikipedia_url": "https://en.wikipedia.org/wiki/Disco",
         "substyles": [
-            {
-                "name": "Afro/cosmic music",
-                "description": "La música afrocósmica es un género que combina ritmos africanos y sonidos tradicionales con elementos cósmicos, psicodélicos y electrónicos, creando una fusión única de influencias culturales. Este género, que surgió a finales de los años 1970 y 1980, a menudo incorpora jazz, funk, disco y música experimental, con énfasis en el ritmo, el groove y una atmósfera trascendente y de otro mundo. La música afrocósmica es conocida por su uso de polirritmos, líneas de bajo profundas y texturas sintéticas, creando una fusión de sonidos tribales terrenales con vibraciones espaciales futuristas. Este género fue particularmente influyente en Italia a finales de los 70 y principios de los 80, donde los DJ y productores comenzaron a incorporar ritmos de inspiración africana en su música electrónica experimental. Desde entonces se ha convertido en una influencia significativa en la música mundial contemporánea y los géneros electrónicos.",
-                "example": "Tony Esposito - Kalimba de Luna",
-                "spotify_track_id": "4qvkB7tOgSqgSqbpKWGOrO",
-                "key_artists": [
-                    {
-                        "name": "Tony Esposito",
-                        "url": "2E236rsxSkaqZfJpv57gYF"
-                    },
-                    {
-                        "name": "Daniele Baldelli",
-                        "url": "3NZuWa2TqpeGPWGISzX8E7"
-                    },
-                    {
-                        "name": "Beppe Loda",
-                        "url": "1jb0K1XOfN4Q8HzpfPCTin"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Afro-cosmic_music"
-            },
-            {
-                "name": "Electro-disco",
-                "description": "El electro-disco es una fusión de música disco y elementos electrónicos que surgió a finales de los años 1970 y principios de los 1980. Combina los ritmos alegres y bailables de la discoteca con los sonidos futuristas de sintetizadores, cajas de ritmos y técnicas de producción electrónica. Las pistas de electro-disco a menudo presentan líneas de bajo funky, sintetizadores melódicos y voces robóticas o procesadas, creando una sensación más sintética y espacial en comparación con la música disco tradicional. El género ayudó a cerrar la brecha entre la época dorada de la música disco y el auge de la música electrónica de baile, influyendo en géneros posteriores como el house y el synthpop. Artistas como Giorgio Moroder y Kraftwerk fueron pioneros del sonido electro-disco.",
-                "example": "Giorgio Moroder feat. Donna Summer - I Feel Love",
-                "spotify_track_id": "1vCBk33l9HaWp5FOnhSGxk",
-                "key_artists": [
-                    {
-                        "name": "Giorgio Moroder",
-                        "url": "6jU2Tt13MmXYk0ZBv1KmfO"
-                    },
-                    {
-                        "name": "Cerrone",
-                        "url": "5SE2sfwTpxL2vXRdG6H5PM"
-                    },
-                    {
-                        "name": "Space",
-                        "url": "1ZLKV2uVGMytMpDw24stJj"
-                    }
-                ]
-            },
             {
                 "name": "Euro disco",
                 "description": "Euro-disco es un estilo de música disco que se originó en Europa a finales de los años 1970 y 1980. Conocida por sus melodías pegadizas, ritmos alegres y el uso intensivo de sintetizadores y cajas de ritmos, la eurodisco a menudo se caracteriza por su sonido pulido y comercial y sus estribillos pegadizos y himnos. A diferencia del disco americano, que tendía a tener un sonido más soul o funk, el eurodisco adoptó un enfoque más electrónico y sintético, lo que lo hizo muy popular en los clubes europeos. El género ganó popularidad mundial con éxitos como “Baila” de Ritchie Family y “Disco Band” de Scotch. Artistas como Donna Summer (en sus trabajos posteriores), Silver Pozzoli y Sabrina ayudaron a definir el sonido euro-disco.",
@@ -6058,6 +6039,47 @@
                                 "url": "4aFf48VQYRT631OJGgVwUv"
                             }
                         ]
+                    }
+                ]
+            },
+            {
+                "name": "Afro/cosmic music",
+                "description": "La música afrocósmica es un género que combina ritmos africanos y sonidos tradicionales con elementos cósmicos, psicodélicos y electrónicos, creando una fusión única de influencias culturales. Este género, que surgió a finales de los años 1970 y 1980, a menudo incorpora jazz, funk, disco y música experimental, con énfasis en el ritmo, el groove y una atmósfera trascendente y de otro mundo. La música afrocósmica es conocida por su uso de polirritmos, líneas de bajo profundas y texturas sintéticas, creando una fusión de sonidos tribales terrenales con vibraciones espaciales futuristas. Este género fue particularmente influyente en Italia a finales de los 70 y principios de los 80, donde los DJ y productores comenzaron a incorporar ritmos de inspiración africana en su música electrónica experimental. Desde entonces se ha convertido en una influencia significativa en la música mundial contemporánea y los géneros electrónicos.",
+                "example": "Tony Esposito - Kalimba de Luna",
+                "spotify_track_id": "4qvkB7tOgSqgSqbpKWGOrO",
+                "key_artists": [
+                    {
+                        "name": "Tony Esposito",
+                        "url": "2E236rsxSkaqZfJpv57gYF"
+                    },
+                    {
+                        "name": "Daniele Baldelli",
+                        "url": "3NZuWa2TqpeGPWGISzX8E7"
+                    },
+                    {
+                        "name": "Beppe Loda",
+                        "url": "1jb0K1XOfN4Q8HzpfPCTin"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Afro-cosmic_music"
+            },
+            {
+                "name": "Electro-disco",
+                "description": "El electro-disco es una fusión de música disco y elementos electrónicos que surgió a finales de los años 1970 y principios de los 1980. Combina los ritmos alegres y bailables de la discoteca con los sonidos futuristas de sintetizadores, cajas de ritmos y técnicas de producción electrónica. Las pistas de electro-disco a menudo presentan líneas de bajo funky, sintetizadores melódicos y voces robóticas o procesadas, creando una sensación más sintética y espacial en comparación con la música disco tradicional. El género ayudó a cerrar la brecha entre la época dorada de la música disco y el auge de la música electrónica de baile, influyendo en géneros posteriores como el house y el synthpop. Artistas como Giorgio Moroder y Kraftwerk fueron pioneros del sonido electro-disco.",
+                "example": "Giorgio Moroder feat. Donna Summer - I Feel Love",
+                "spotify_track_id": "1vCBk33l9HaWp5FOnhSGxk",
+                "key_artists": [
+                    {
+                        "name": "Giorgio Moroder",
+                        "url": "6jU2Tt13MmXYk0ZBv1KmfO"
+                    },
+                    {
+                        "name": "Cerrone",
+                        "url": "5SE2sfwTpxL2vXRdG6H5PM"
+                    },
+                    {
+                        "name": "Space",
+                        "url": "1ZLKV2uVGMytMpDw24stJj"
                     }
                 ]
             },
@@ -6856,27 +6878,5 @@
                 ]
             }
         ]
-    },
-    {
-        "style": "Dub",
-        "description": "El Dub es un género musical originario de Jamaica que surgió a finales de los años 60 y principios de los 70 como una evolución experimental del Reggae. Nació de la reinterpretación de grabaciones originales mediante versiones instrumentales y mezclas alternativas, en las que los productores y técnicos de sonido comenzaron a tratar la mesa de mezclas como un instrumento musical. Se caracteriza por sus líneas de bajo profundas y dominantes, baterías sincopadas, ritmos hipnóticos y una manipulación sonora basada en ecos, reverberaciones, delays y efectos espaciales. Es habitual eliminar y reintroducir fragmentos de voces, instrumentos y percusiones, creando composiciones dinámicas, atmosféricas y psicodélicas. Figuras pioneras como King Tubby, Lee \"Scratch\" Perry y Augustus Pablo fueron fundamentales en su desarrollo. El Dub no solo transformó la producción del Reggae, sino que sentó las bases de numerosas corrientes posteriores, influyendo profundamente en la música electrónica, el Ambient, el Trip-Hop, el Downtempo, el Jungle y la cultura de los sound systems.",
-        "example": "King Tubby - Dub From The Roots",
-        "spotify_track_id": "5e59hbW92JjVoqf2fnBSWy",
-        "key_artists": [
-            {
-                "name": "King Tubby",
-                "url": "1AMMMSq3rJdZtFGnBXEkz7"
-            },
-            {
-                "name": "Lee \"Scratch\" Perry",
-                "url": "1TsG4AumsMt1Tcq2nHpov9"
-            },
-            {
-                "name": "Augustus Pablo",
-                "url": "5WwEQwX3ruZofwDDqtOXwI"
-            }
-        ],
-        "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
-        "substyles": []
     }
 ]

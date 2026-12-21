@@ -59,6 +59,8 @@ export default defineConfig({
     '/genres/global-club/funk-carioca/funk-ostentao/': 'https://mendiak.github.io/pulse.roots/genres/global-club/funk-carioca/funk-ostentacao/',
     '/genres/global-club/reggaeton/reggaeton-old-school-clsico/': 'https://mendiak.github.io/pulse.roots/genres/global-club/reggaeton/reggaeton-old-school-clasico/',
     '/genres/global-club/reggaeton/reggaeton-romntico/': 'https://mendiak.github.io/pulse.roots/genres/global-club/reggaeton/reggaeton-romantico/',
+    '/genres/dub/': 'https://mendiak.github.io/pulse.roots/genres/global-club/dub/',
+    '/es/genres/dub/': 'https://mendiak.github.io/pulse.roots/es/genres/global-club/dub/',
   },
 
   i18n: {

@@ -5,17 +5,19 @@
     {
       "id": "dub",
       "style": "Dub",
-      "parentPath": [],
+      "parentPath": [
+        "Global Club"
+      ],
       "status": "published",
       "priority": 1,
       "placement": {
-        "verdict": "family",
+        "verdict": "style",
         "alternatives": [
           [
             "Bass Music"
           ]
         ],
-        "rationale": "Ya hay cinco ramas que lo referencian (dub techno, dub house, dubstep, psydub, ambient dub) pero falta la raíz. Es un linaje con hijos propios, no un subestilo de Bass Music.",
+        "rationale": "Dub es la raíz jamaicana de los sound systems, hermana de Dancehall dentro de Global Club. Se reubicó como estilo (antes familia con un solo nodo) para no dejarla como familia vacía; sus ramas electrónicas ya viven en otras familias.",
         "sources": [
           "https://en.wikipedia.org/wiki/Dub_music"
         ],
@@ -40,11 +42,11 @@
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
-      "notes": "Candidato prioritario. Verificar el encaje de Dancehall como nodo aparte.",
+      "notes": "Reubicado de familia raíz a Global Club > Dub. Verificar enlaces antiguos /genres/dub/ mediante redirect.",
       "addedAt": "2026-11-11",
       "updatedAt": "2026-12-21",
       "publishedAt": "2026-12-21T05:51:40.779Z",
-      "publishedUrl": "/genres/dub/"
+      "publishedUrl": "/genres/global-club/dub/"
     },
     {
       "id": "dancehall",

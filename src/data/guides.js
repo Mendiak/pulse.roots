@@ -139,7 +139,7 @@ export const guides = [
         },
         {
           q: 'How many electronic music genres are there?',
-          a: 'There is no official number, because the boundaries are argued over and new scenes appear every year. PulseRoots documents more than 300 styles and substyles across 15 families, from early tape music to hyperpop, phonk and amapiano.',
+          a: 'There is no official number, because the boundaries are argued over and new scenes appear every year. PulseRoots documents more than 300 styles and substyles across 14 families, from early tape music to hyperpop, phonk and amapiano.',
         },
         {
           q: 'Why are there so many subgenres of electronic music?',
@@ -243,7 +243,7 @@ export const guides = [
         },
         {
           q: '¿Cuántos tipos de música electrónica hay?',
-          a: 'No hay una cifra oficial, porque los límites se discuten y cada año aparecen escenas nuevas. PulseRoots documenta más de 300 estilos y subestilos repartidos en 15 familias, desde la música de cinta temprana hasta el hyperpop, el phonk o el amapiano.',
+          a: 'No hay una cifra oficial, porque los límites se discuten y cada año aparecen escenas nuevas. PulseRoots documenta más de 300 estilos y subestilos repartidos en 14 familias, desde la música de cinta temprana hasta el hyperpop, el phonk o el amapiano.',
         },
         {
           q: '¿Por qué hay tantos subgéneros de música electrónica?',
