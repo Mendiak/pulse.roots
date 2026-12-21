@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "candidates": [
     {
       "id": "dub",
       "style": "Dub",
       "parentPath": [],
-      "status": "draft",
+      "status": "published",
       "priority": 1,
       "placement": {
         "verdict": "family",
@@ -19,30 +19,32 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Dub_music"
         ],
-        "reviewed": false
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "Dub is a music genre originating in Jamaica that emerged in the late 1960s and early 1970s as an experimental evolution of Reggae. It developed through the reinterpretation of original recordings into instrumental versions and alternative mixes, where producers and sound engineers began treating the mixing desk as a musical instrument. It is characterized by deep, dominant basslines, syncopated drum patterns, hypnotic rhythms and extensive sound manipulation through echo, reverb, delay and spatial effects. Vocals, instruments and percussion are frequently stripped away, rearranged and reintroduced, creating dynamic, atmospheric and psychedelic compositions. Pioneering figures such as King Tubby, Lee \"Scratch\" Perry and Augustus Pablo played a fundamental role in shaping the genre. Dub not only transformed Reggae production but also laid the foundations for numerous subsequent musical movements, profoundly influencing Electronic Music, Ambient, Trip-Hop, Downtempo, Jungle and global sound system culture.",
+      "description_es": "El Dub es un género musical originario de Jamaica que surgió a finales de los años 60 y principios de los 70 como una evolución experimental del Reggae. Nació de la reinterpretación de grabaciones originales mediante versiones instrumentales y mezclas alternativas, en las que los productores y técnicos de sonido comenzaron a tratar la mesa de mezclas como un instrumento musical. Se caracteriza por sus líneas de bajo profundas y dominantes, baterías sincopadas, ritmos hipnóticos y una manipulación sonora basada en ecos, reverberaciones, delays y efectos espaciales. Es habitual eliminar y reintroducir fragmentos de voces, instrumentos y percusiones, creando composiciones dinámicas, atmosféricas y psicodélicas. Figuras pioneras como King Tubby, Lee \"Scratch\" Perry y Augustus Pablo fueron fundamentales en su desarrollo. El Dub no solo transformó la producción del Reggae, sino que sentó las bases de numerosas corrientes posteriores, influyendo profundamente en la música electrónica, el Ambient, el Trip-Hop, el Downtempo, el Jungle y la cultura de los sound systems.",
+      "example": "King Tubby - Dub From The Roots",
+      "spotify_track_id": "5e59hbW92JjVoqf2fnBSWy",
       "key_artists": [
         {
           "name": "King Tubby",
-          "url": ""
+          "url": "1AMMMSq3rJdZtFGnBXEkz7"
         },
         {
           "name": "Lee \"Scratch\" Perry",
-          "url": ""
+          "url": "1TsG4AumsMt1Tcq2nHpov9"
         },
         {
           "name": "Augustus Pablo",
-          "url": ""
+          "url": "5WwEQwX3ruZofwDDqtOXwI"
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
       "notes": "Candidato prioritario. Verificar el encaje de Dancehall como nodo aparte.",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T05:51:40.779Z",
+      "publishedUrl": "/genres/dub/"
     },
     {
       "id": "dancehall",
@@ -50,7 +52,7 @@
       "parentPath": [
         "Global Club"
       ],
-      "status": "draft",
+      "status": "published",
       "priority": 1,
       "placement": {
         "verdict": "style",
@@ -64,30 +66,32 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Dancehall"
         ],
-        "reviewed": false
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "Dancehall is a music genre originating in Jamaica that emerged in the late 1970s as an evolution of Reggae. It is characterized by syncopated rhythms, deep basslines, electronic percussion and punchy rhythmic patterns. Its identity revolves around the riddim, providing the foundation for artists to develop vocal styles that blend singing, rapping and toasting, often delivered in Jamaican Patois. Deeply connected to sound system culture, dance and urban expression, Dancehall ranges from warm, traditional sounds to energetic, digital and contemporary productions.",
+      "description_es": "El Dancehall es un género musical originario de Jamaica que surgió a finales de los años 70 como evolución del Reggae. Se caracteriza por sus ritmos sincopados, líneas de bajo profundas, percusiones electrónicas y patrones rítmicos contundentes. Su identidad gira en torno al riddim, sobre el que los artistas desarrollan estilos vocales que combinan canto, rap y toasting, frecuentemente en patois jamaicano. Con una fuerte conexión con la cultura de los sound systems, el baile y la expresión urbana, el Dancehall abarca desde sonidos clásicos y cálidos hasta producciones digitales, enérgicas y contemporáneas.",
+      "example": "Sister Nancy - Bam Bam",
+      "spotify_track_id": "39gwfRmeMb3LQ76M9T3Cgd",
       "key_artists": [
         {
           "name": "Shabba Ranks",
-          "url": ""
+          "url": "3j7Sw80qzL2FJlryUhI3wG"
         },
         {
           "name": "Buju Banton",
-          "url": ""
+          "url": "4wLAjfeqAsV66AocWNcowA"
         },
         {
-          "name": "Sean Paul",
-          "url": ""
+          "name": "Yellowman",
+          "url": "6yTNMMqumesCWhMJ47HB2a"
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Dancehall",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T05:51:40.779Z",
+      "publishedUrl": "/genres/global-club/dancehall/"
     },
     {
       "id": "rave",
@@ -336,21 +340,21 @@
       "key_artists": [
         {
           "name": "Cascada",
-          "url": ""
+          "url": "0N0d3kjwdY2h7UVuTdJGfp"
         },
         {
           "name": "Basshunter",
-          "url": ""
+          "url": "37DdwREpvvQHmGLFEZ4h0Q"
         },
         {
           "name": "Manian",
-          "url": ""
+          "url": "2zgkC2iqDlq3FcI2B7ChnD"
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Hands_up_music",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "tech-trance",
@@ -1108,7 +1112,7 @@
       "parentPath": [
         "Global Club"
       ],
-      "status": "draft",
+      "status": "published",
       "priority": 3,
       "placement": {
         "verdict": "style",
@@ -1117,30 +1121,32 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Shangaan_electro"
         ],
-        "reviewed": false
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "Shangaan Electro is an electronic music style originating from South Africa's Limpopo region, reinterpreting traditional Tsonga musical heritage through contemporary electronic production. It is characterized by extremely fast rhythms, often exceeding 180 BPM, synthetic melodies inspired by marimbas and flutes, frantic percussion and high-pitched vocals with digital effects. Blending elements of Tsonga Disco, Kwaito and African folk music, it creates a festive, hypnotic and high-energy sound deeply connected to dance and South African cultural identity.",
+      "description_es": "El Shangaan Electro es un estilo de música electrónica originario de Sudáfrica, concretamente de la región de Limpopo, que reinterpreta las tradiciones musicales Tsonga mediante producción electrónica contemporánea. Se caracteriza por sus ritmos extremadamente acelerados, que pueden superar los 180 BPM, melodías sintéticas inspiradas en marimbas y flautas, percusiones frenéticas y voces agudas con efectos digitales. Su sonido combina elementos del Tsonga Disco, Kwaito y música folclórica africana, creando una experiencia festiva, hipnótica y altamente energética, estrechamente vinculada al baile y a la identidad cultural sudafricana.",
+      "example": "Nozinja - Tsekeleke",
+      "spotify_track_id": "0Wbv3jtNiPRclXe6gOMMBY",
       "key_artists": [
         {
           "name": "Nozinja",
-          "url": ""
+          "url": "6SpNoj5Do23mlFTVv4ig4V"
         },
         {
           "name": "Tshetsha Boys",
-          "url": ""
+          "url": "2HwwrQoqKgSGyEbKmEQagZ"
         },
         {
           "name": "DJ Spoko",
-          "url": ""
+          "url": "0YWWiXJnHZJrwI7v8libM2"
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Shangaan_electro",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T05:44:30.585Z",
+      "publishedUrl": "/genres/global-club/shangaan-electro/"
     },
     {
       "id": "electro-industrial",
@@ -1455,7 +1461,7 @@
       "parentPath": [
         "Disco"
       ],
-      "status": "draft",
+      "status": "published",
       "priority": 3,
       "placement": {
         "verdict": "style",
@@ -1464,30 +1470,32 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Post-disco"
         ],
-        "reviewed": false
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "Post-Disco is a dance music style that emerged in the late 1970s and early 1980s as an evolution of Disco, particularly following the transformation of New York's club scene. It is characterized by a more experimental and electronic production approach, featuring prominent funk basslines, programmed drums, drum machines, synthesizers, syncopated percussion and vocals influenced by Soul and R&B. In contrast to the elaborate orchestral arrangements of classic Disco, Post-Disco embraces more minimalistic arrangements, repetitive grooves and deeper rhythmic structures while maintaining a strong dancefloor orientation. Closely connected to Boogie, Electro-Funk and the early sounds of House music, it played a crucial role in bridging the gap between the Disco era and modern electronic dance music. Key artists include D-Train, Evelyn King, Change, The System and Kashif.",
+      "description_es": "El Post-Disco es un estilo de música de baile que surgió a finales de los años 70 y principios de los 80 como evolución de la música Disco, especialmente tras la transformación de la escena club neoyorquina. Se caracteriza por una producción más experimental y electrónica, con bajos funk prominentes, baterías programadas, cajas de ritmos, sintetizadores, percusiones sincopadas y voces influenciadas por el Soul y el R&B. Frente a las grandes orquestaciones del Disco clásico, el Post-Disco apuesta por arreglos más minimalistas, grooves repetitivos y estructuras rítmicas más profundas, manteniendo siempre una fuerte orientación hacia la pista de baile. Está estrechamente relacionado con el Boogie, el Electro-Funk y los primeros sonidos de la música House, y fue fundamental en la transición entre la era Disco y la electrónica de baile moderna. Entre sus principales referentes destacan D-Train, Evelyn King, Change, The System y Kashif.",
+      "example": "D-Train - You're the One for Me",
+      "spotify_track_id": "66i1lieIMso7ef4P7KdWcE",
       "key_artists": [
         {
           "name": "The S.O.S. Band",
-          "url": ""
+          "url": "6pXCjxMOBcWtvULYkFPVW6"
         },
         {
           "name": "D Train",
-          "url": ""
+          "url": "4gQEXxzqwNmQwjU0Wc0Ioe"
         },
         {
           "name": "Sharon Redd",
-          "url": ""
+          "url": "2kUUaHnVe0rRarZqRZgHEY"
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Post-disco",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T05:54:19.466Z",
+      "publishedUrl": "/genres/disco/post-disco/"
     },
     {
       "id": "chillhop",

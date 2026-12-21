@@ -2019,7 +2019,7 @@
                     },
                     {
                         "name": "Tribal Tech House",
-                        "description": "Tech house con percusión y ritmos tribales, creando un ambiente primitivo y enérgico.",
+                        "description": "El Tribal Tech House es un subgénero percusivo del tech house que surgió a finales de los años noventa en las escenas de club de Nueva York y la península ibérica, combinando el groove contundente del tech house con densas percusiones afrolatinas y tribales. Suele asociarse al término más amplio tribal house, aunque la variante tech house se define por ritmos más tensos y mecánicos, líneas de bajo rodantes y loops hipnóticos pensados para la pista en horas punta.\n\nImpulsado por DJ y productores como Danny Tenaglia, Peter Rauhofer y Victor Calderone en Nueva York, y más tarde defendido en España por Chus & Ceballos y su sello Stereo Productions, el sonido se mueve habitualmente entre los 125 y los 130 BPM. Sus arreglos se basan en capas de congas, bongos, shakers y toms, samples vocales hablados o cantados y mezclas largas centradas en el groove más que en ganchos melódicos, lo que lo convierte en un pilar de las sesiones underground de house y techno.",
                         "example": "Chus & Ceballos - The Strong Rhythm",
                         "spotify_track_id": "4OSeai0pTZpadvkk5g3yQi",
                         "key_artists": [
@@ -5689,6 +5689,50 @@
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Mahraganat",
                 "substyles": []
+            },
+            {
+                "style": "Shangaan Electro",
+                "description": "El Shangaan Electro es un estilo de música electrónica originario de Sudáfrica, concretamente de la región de Limpopo, que reinterpreta las tradiciones musicales Tsonga mediante producción electrónica contemporánea. Se caracteriza por sus ritmos extremadamente acelerados, que pueden superar los 180 BPM, melodías sintéticas inspiradas en marimbas y flautas, percusiones frenéticas y voces agudas con efectos digitales. Su sonido combina elementos del Tsonga Disco, Kwaito y música folclórica africana, creando una experiencia festiva, hipnótica y altamente energética, estrechamente vinculada al baile y a la identidad cultural sudafricana.",
+                "example": "Nozinja - Tsekeleke",
+                "spotify_track_id": "0Wbv3jtNiPRclXe6gOMMBY",
+                "key_artists": [
+                    {
+                        "name": "Nozinja",
+                        "url": "6SpNoj5Do23mlFTVv4ig4V"
+                    },
+                    {
+                        "name": "Tshetsha Boys",
+                        "url": "2HwwrQoqKgSGyEbKmEQagZ"
+                    },
+                    {
+                        "name": "DJ Spoko",
+                        "url": "0YWWiXJnHZJrwI7v8libM2"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Shangaan_electro",
+                "substyles": []
+            },
+            {
+                "style": "Dancehall",
+                "description": "El Dancehall es un género musical originario de Jamaica que surgió a finales de los años 70 como evolución del Reggae. Se caracteriza por sus ritmos sincopados, líneas de bajo profundas, percusiones electrónicas y patrones rítmicos contundentes. Su identidad gira en torno al riddim, sobre el que los artistas desarrollan estilos vocales que combinan canto, rap y toasting, frecuentemente en patois jamaicano. Con una fuerte conexión con la cultura de los sound systems, el baile y la expresión urbana, el Dancehall abarca desde sonidos clásicos y cálidos hasta producciones digitales, enérgicas y contemporáneas.",
+                "example": "Sister Nancy - Bam Bam",
+                "spotify_track_id": "39gwfRmeMb3LQ76M9T3Cgd",
+                "key_artists": [
+                    {
+                        "name": "Shabba Ranks",
+                        "url": "3j7Sw80qzL2FJlryUhI3wG"
+                    },
+                    {
+                        "name": "Buju Banton",
+                        "url": "4wLAjfeqAsV66AocWNcowA"
+                    },
+                    {
+                        "name": "Yellowman",
+                        "url": "6yTNMMqumesCWhMJ47HB2a"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Dancehall",
+                "substyles": []
             }
         ]
     },
@@ -5882,6 +5926,28 @@
                     }
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Italo_disco#Space_disco"
+            },
+            {
+                "style": "Post-disco",
+                "description": "El Post-Disco es un estilo de música de baile que surgió a finales de los años 70 y principios de los 80 como evolución de la música Disco, especialmente tras la transformación de la escena club neoyorquina. Se caracteriza por una producción más experimental y electrónica, con bajos funk prominentes, baterías programadas, cajas de ritmos, sintetizadores, percusiones sincopadas y voces influenciadas por el Soul y el R&B. Frente a las grandes orquestaciones del Disco clásico, el Post-Disco apuesta por arreglos más minimalistas, grooves repetitivos y estructuras rítmicas más profundas, manteniendo siempre una fuerte orientación hacia la pista de baile. Está estrechamente relacionado con el Boogie, el Electro-Funk y los primeros sonidos de la música House, y fue fundamental en la transición entre la era Disco y la electrónica de baile moderna. Entre sus principales referentes destacan D-Train, Evelyn King, Change, The System y Kashif.",
+                "example": "D-Train - You're the One for Me",
+                "spotify_track_id": "66i1lieIMso7ef4P7KdWcE",
+                "key_artists": [
+                    {
+                        "name": "The S.O.S. Band",
+                        "url": "6pXCjxMOBcWtvULYkFPVW6"
+                    },
+                    {
+                        "name": "D Train",
+                        "url": "4gQEXxzqwNmQwjU0Wc0Ioe"
+                    },
+                    {
+                        "name": "Sharon Redd",
+                        "url": "2kUUaHnVe0rRarZqRZgHEY"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Post-disco",
+                "substyles": []
             }
         ]
     },
@@ -6614,5 +6680,27 @@
                 ]
             }
         ]
+    },
+    {
+        "style": "Dub",
+        "description": "El Dub es un género musical originario de Jamaica que surgió a finales de los años 60 y principios de los 70 como una evolución experimental del Reggae. Nació de la reinterpretación de grabaciones originales mediante versiones instrumentales y mezclas alternativas, en las que los productores y técnicos de sonido comenzaron a tratar la mesa de mezclas como un instrumento musical. Se caracteriza por sus líneas de bajo profundas y dominantes, baterías sincopadas, ritmos hipnóticos y una manipulación sonora basada en ecos, reverberaciones, delays y efectos espaciales. Es habitual eliminar y reintroducir fragmentos de voces, instrumentos y percusiones, creando composiciones dinámicas, atmosféricas y psicodélicas. Figuras pioneras como King Tubby, Lee \"Scratch\" Perry y Augustus Pablo fueron fundamentales en su desarrollo. El Dub no solo transformó la producción del Reggae, sino que sentó las bases de numerosas corrientes posteriores, influyendo profundamente en la música electrónica, el Ambient, el Trip-Hop, el Downtempo, el Jungle y la cultura de los sound systems.",
+        "example": "King Tubby - Dub From The Roots",
+        "spotify_track_id": "5e59hbW92JjVoqf2fnBSWy",
+        "key_artists": [
+            {
+                "name": "King Tubby",
+                "url": "1AMMMSq3rJdZtFGnBXEkz7"
+            },
+            {
+                "name": "Lee \"Scratch\" Perry",
+                "url": "1TsG4AumsMt1Tcq2nHpov9"
+            },
+            {
+                "name": "Augustus Pablo",
+                "url": "5WwEQwX3ruZofwDDqtOXwI"
+            }
+        ],
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
+        "substyles": []
     }
 ]

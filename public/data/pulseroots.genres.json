@@ -2019,7 +2019,7 @@
                     },
                     {
                         "name": "Tribal Tech House",
-                        "description": "Tech house with tribal percussion and rhythms, creating a primal and energetic vibe.",
+                        "description": "Tribal Tech House is a percussive subgenre of tech house that emerged in the late 1990s from the New York and Iberian club scenes, blending the driving grooves of tech house with dense Afro-Latin and tribal percussion. It is often associated with the broader term tribal house, though the tech house variant is defined by tighter, more mechanical rhythms, rolling basslines and hypnotic loops built for peak-time dancefloors.\n\nPioneered by DJs and producers such as Danny Tenaglia, Peter Rauhofer and Victor Calderone in New York, and later championed in Spain by Chus & Ceballos and their Stereo Productions label, the sound typically sits around 125–130 BPM. Its arrangements rely on layered congas, bongos, shakers and tom patterns, spoken or chanted vocal samples, and long, groove-focused mixes rather than melodic hooks, making it a staple of underground house and techno sets.",
                         "example": "Chus & Ceballos - The Strong Rhythm",
                         "spotify_track_id": "4OSeai0pTZpadvkk5g3yQi",
                         "key_artists": [
@@ -5689,6 +5689,50 @@
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Mahraganat",
                 "substyles": []
+            },
+            {
+                "style": "Shangaan Electro",
+                "description": "Shangaan Electro is an electronic music style originating from South Africa's Limpopo region, reinterpreting traditional Tsonga musical heritage through contemporary electronic production. It is characterized by extremely fast rhythms, often exceeding 180 BPM, synthetic melodies inspired by marimbas and flutes, frantic percussion and high-pitched vocals with digital effects. Blending elements of Tsonga Disco, Kwaito and African folk music, it creates a festive, hypnotic and high-energy sound deeply connected to dance and South African cultural identity.",
+                "example": "Nozinja - Tsekeleke",
+                "spotify_track_id": "0Wbv3jtNiPRclXe6gOMMBY",
+                "key_artists": [
+                    {
+                        "name": "Nozinja",
+                        "url": "6SpNoj5Do23mlFTVv4ig4V"
+                    },
+                    {
+                        "name": "Tshetsha Boys",
+                        "url": "2HwwrQoqKgSGyEbKmEQagZ"
+                    },
+                    {
+                        "name": "DJ Spoko",
+                        "url": "0YWWiXJnHZJrwI7v8libM2"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Shangaan_electro",
+                "substyles": []
+            },
+            {
+                "style": "Dancehall",
+                "description": "Dancehall is a music genre originating in Jamaica that emerged in the late 1970s as an evolution of Reggae. It is characterized by syncopated rhythms, deep basslines, electronic percussion and punchy rhythmic patterns. Its identity revolves around the riddim, providing the foundation for artists to develop vocal styles that blend singing, rapping and toasting, often delivered in Jamaican Patois. Deeply connected to sound system culture, dance and urban expression, Dancehall ranges from warm, traditional sounds to energetic, digital and contemporary productions.",
+                "example": "Sister Nancy - Bam Bam",
+                "spotify_track_id": "39gwfRmeMb3LQ76M9T3Cgd",
+                "key_artists": [
+                    {
+                        "name": "Shabba Ranks",
+                        "url": "3j7Sw80qzL2FJlryUhI3wG"
+                    },
+                    {
+                        "name": "Buju Banton",
+                        "url": "4wLAjfeqAsV66AocWNcowA"
+                    },
+                    {
+                        "name": "Yellowman",
+                        "url": "6yTNMMqumesCWhMJ47HB2a"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Dancehall",
+                "substyles": []
             }
         ]
     },
@@ -5882,6 +5926,28 @@
                     }
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Italo_disco#Space_disco"
+            },
+            {
+                "style": "Post-disco",
+                "description": "Post-Disco is a dance music style that emerged in the late 1970s and early 1980s as an evolution of Disco, particularly following the transformation of New York's club scene. It is characterized by a more experimental and electronic production approach, featuring prominent funk basslines, programmed drums, drum machines, synthesizers, syncopated percussion and vocals influenced by Soul and R&B. In contrast to the elaborate orchestral arrangements of classic Disco, Post-Disco embraces more minimalistic arrangements, repetitive grooves and deeper rhythmic structures while maintaining a strong dancefloor orientation. Closely connected to Boogie, Electro-Funk and the early sounds of House music, it played a crucial role in bridging the gap between the Disco era and modern electronic dance music. Key artists include D-Train, Evelyn King, Change, The System and Kashif.",
+                "example": "D-Train - You're the One for Me",
+                "spotify_track_id": "66i1lieIMso7ef4P7KdWcE",
+                "key_artists": [
+                    {
+                        "name": "The S.O.S. Band",
+                        "url": "6pXCjxMOBcWtvULYkFPVW6"
+                    },
+                    {
+                        "name": "D Train",
+                        "url": "4gQEXxzqwNmQwjU0Wc0Ioe"
+                    },
+                    {
+                        "name": "Sharon Redd",
+                        "url": "2kUUaHnVe0rRarZqRZgHEY"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Post-disco",
+                "substyles": []
             }
         ]
     },
@@ -6614,5 +6680,27 @@
                 ]
             }
         ]
+    },
+    {
+        "style": "Dub",
+        "description": "Dub is a music genre originating in Jamaica that emerged in the late 1960s and early 1970s as an experimental evolution of Reggae. It developed through the reinterpretation of original recordings into instrumental versions and alternative mixes, where producers and sound engineers began treating the mixing desk as a musical instrument. It is characterized by deep, dominant basslines, syncopated drum patterns, hypnotic rhythms and extensive sound manipulation through echo, reverb, delay and spatial effects. Vocals, instruments and percussion are frequently stripped away, rearranged and reintroduced, creating dynamic, atmospheric and psychedelic compositions. Pioneering figures such as King Tubby, Lee \"Scratch\" Perry and Augustus Pablo played a fundamental role in shaping the genre. Dub not only transformed Reggae production but also laid the foundations for numerous subsequent musical movements, profoundly influencing Electronic Music, Ambient, Trip-Hop, Downtempo, Jungle and global sound system culture.",
+        "example": "King Tubby - Dub From The Roots",
+        "spotify_track_id": "5e59hbW92JjVoqf2fnBSWy",
+        "key_artists": [
+            {
+                "name": "King Tubby",
+                "url": "1AMMMSq3rJdZtFGnBXEkz7"
+            },
+            {
+                "name": "Lee \"Scratch\" Perry",
+                "url": "1TsG4AumsMt1Tcq2nHpov9"
+            },
+            {
+                "name": "Augustus Pablo",
+                "url": "5WwEQwX3ruZofwDDqtOXwI"
+            }
+        ],
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
+        "substyles": []
     }
 ]
