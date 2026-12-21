@@ -7,7 +7,7 @@
 // 2. Optional: if the product is delivered with "Redirect to a URL after
 //    purchase", point that redirect to POSTER_THANKS_PAGE[lang] and put the
 //    actual file link in POSTER_DOWNLOAD_URL (hosted outside this public repo).
-export const POSTER_STORE_URL = '';
+export const POSTER_STORE_URL = 'https://buymeacoffee.com/Mendiak/e/613505';
 
 // Direct download link shown on the post-purchase page when the store uses the
 // "Redirect to a URL after purchase" option. Leave empty to show the default
