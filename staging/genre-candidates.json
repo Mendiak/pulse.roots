@@ -228,7 +228,7 @@
         "Hard Techno",
         "Hardcore"
       ],
-      "status": "draft",
+      "status": "published",
       "priority": 2,
       "placement": {
         "verdict": "substyle",
@@ -237,30 +237,32 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Jumpstyle"
         ],
-        "reviewed": false
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "Jumpstyle is an electronic dance music genre originating in Belgium and the Netherlands that emerged in the late 1990s and reached its peak popularity throughout the 2000s. It evolved from Hard House, Hard Trance and early Hardstyle, developing a powerful and repetitive sound specifically designed to accompany its distinctive dance style. It is characterized by punchy, hard-hitting kicks, distorted basslines, driving four-on-the-floor rhythms, aggressive synthesizers and straightforward electronic melodies. Typically ranging between 140 and 150 BPM, its clearly defined rhythmic patterns provide the foundation for the energetic jumps and fast leg movements associated with its dance culture. Combining raw energy, powerful beats and melodic simplicity, Jumpstyle maintains a strong connection to European rave culture. Key artists include Jeckyll & Hyde, Patrick Jumpen, DJ Coone, Da Boy Tommy and DJ Furax.",
+      "description_es": "El Jumpstyle es un género de música electrónica de baile originario de Bélgica y Países Bajos que surgió a finales de los años 90 y alcanzó su mayor popularidad durante la década de los 2000. Evolucionó a partir del Hard House, el Hard Trance y el Hardstyle temprano, desarrollando un sonido contundente y repetitivo especialmente diseñado para acompañar su característico estilo de baile. Se distingue por sus bombos potentes y secos, bajos distorsionados, ritmos marcados de cuatro por cuatro, sintetizadores agresivos y melodías electrónicas directas. Generalmente se mueve entre los 140 y 150 BPM, con estructuras rítmicas muy definidas que facilitan los saltos y movimientos rápidos de piernas propios de su cultura de baile. Su sonido combina energía, contundencia y simplicidad melódica, manteniendo una fuerte conexión con la cultura rave europea. Entre sus principales referentes destacan Jeckyll & Hyde, Patrick Jumpen, DJ Coone, Da Boy Tommy y DJ Furax.",
+      "example": "Jeckyll & Hyde - Freefall",
+      "spotify_track_id": "4cii3mtHGXv8t0dE2idvAu",
       "key_artists": [
         {
           "name": "DJ Furax",
-          "url": ""
+          "url": "5Fr2hRHMxRV2Lu0Gnov3an"
         },
         {
           "name": "Vorwerk",
-          "url": ""
+          "url": "0JiAaia66Exx0UcsxD4TiC"
         },
         {
           "name": "Chicago Zone",
-          "url": ""
+          "url": "5Odm7MWCcOXFcXIERxtKnH"
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Jumpstyle",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T06:02:16.972Z",
+      "publishedUrl": "/genres/techno/hard-techno/hardcore/jumpstyle/"
     },
     {
       "id": "hardbass",
@@ -269,7 +271,7 @@
         "Techno",
         "Hard Techno"
       ],
-      "status": "draft",
+      "status": "published",
       "priority": 2,
       "placement": {
         "verdict": "style",
@@ -284,30 +286,32 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Hardbass"
         ],
-        "reviewed": false
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "Hardbass is a subgenre of electronic dance music originating in Russia, particularly associated with Saint Petersburg, which emerged in the early 2000s through influences from Hard House, Hardstyle, UK Garage and club-oriented electronic music. It is characterized by extremely powerful and distorted basslines, fast and repetitive rhythms, heavy kicks, syncopated percussion and aggressive synthesizers. Its productions often feature prominent bass patterns, processed vocals, samples and simple melodic hooks that reinforce its raw, energetic and party-driven sound. Closely associated with post-Soviet rave culture and certain youth movements across Eastern Europe, Hardbass developed its own distinctive aesthetic, combining humor, rebellious attitude and a strong urban identity. Key artists include DJ Blyatman, XS Project, DJ Snat, GSPD and Hard Bass School.",
+      "description_es": "El Hardbass es un subgénero de música electrónica de baile originario de Rusia, especialmente vinculado a San Petersburgo, que surgió a principios de los años 2000 a partir de influencias del Hard House, Hardstyle, UK Garage y la música electrónica de club. Se caracteriza por sus bajos extremadamente contundentes y distorsionados, ritmos rápidos y repetitivos, bombos potentes, percusiones sincopadas y sintetizadores de carácter agresivo. Sus producciones suelen incorporar líneas de bajo muy prominentes, vocales procesadas, samples y melodías sencillas que refuerzan su energía directa y festiva. Asociado a la cultura rave postsoviética y a determinadas expresiones juveniles de Europa del Este, el Hardbass desarrolló una estética propia que combina humor, actitud desenfadada y una fuerte identidad urbana. Entre sus referentes destacan DJ Blyatman, XS Project, DJ Snat, GSPD y Hard Bass School.",
+      "example": "DJ Blyatman - Slav King",
+      "spotify_track_id": "1fDBtjWSopzl5iJvWfNyB1",
       "key_artists": [
         {
           "name": "DJ Blyatman",
-          "url": ""
+          "url": "6yFfHsTW76VoXts5QDvQgv"
         },
         {
           "name": "Hard Bass School",
-          "url": ""
+          "url": "5H8ZNi2r1xkfNC3HRkoOmZ"
         },
         {
           "name": "XS Project",
-          "url": ""
+          "url": "7FSj8kD4474FKP2gYjZPos"
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Hardbass",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T06:05:32.684Z",
+      "publishedUrl": "/genres/techno/hard-techno/hardbass/"
     },
     {
       "id": "hands-up",
@@ -317,7 +321,7 @@
         "Hard Techno",
         "Hardcore"
       ],
-      "status": "draft",
+      "status": "published",
       "priority": 3,
       "placement": {
         "verdict": "style",
@@ -331,12 +335,12 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Hands_up_music"
         ],
-        "reviewed": false
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "Hands Up is a subgenre of electronic dance music that emerged in Europe in the late 1990s and reached its peak popularity throughout the 2000s, particularly in Germany, the Netherlands and other parts of Central and Northern Europe. It evolved from Eurodance, Trance and Hard House, incorporating elements of Happy Hardcore and commercial Dance music. The genre is characterized by fast tempos, typically ranging from 135 to 150 BPM, powerful four-on-the-floor kicks, energetic basslines, bright synthesizers, catchy melodies and euphoric vocal hooks. Its productions often feature dramatic melodic build-ups, emotional breakdowns and explosive drops, creating an uplifting, accessible and highly danceable sound. Key artists include Cascada, Special D., Groove Coverage, Rocco and Manian.",
+      "description_es": "El Hands Up es un subgénero de la música electrónica de baile que surgió en Europa a finales de los años 90 y alcanzó su máxima popularidad durante los años 2000, especialmente en Alemania, Países Bajos y otros países del centro y norte de Europa. Evolucionó a partir del Eurodance, el Trance y el Hard House, incorporando elementos del Happy Hardcore y el Dance comercial. Se caracteriza por sus ritmos rápidos, generalmente entre 135 y 150 BPM, bombos contundentes de cuatro por cuatro, bajos energéticos, sintetizadores brillantes, melodías muy pegadizas y estribillos vocales de carácter eufórico. Sus producciones suelen incluir cambios melódicos intensos, breakdowns emocionales y drops explosivos, creando un sonido optimista, directo y altamente bailable. Entre sus principales referentes destacan Cascada, Special D., Groove Coverage, Rocco y Manian.",
+      "example": "Cascada - Everytime We Touch",
+      "spotify_track_id": "74PyndGWYtfs86n60lAsYW",
       "key_artists": [
         {
           "name": "Cascada",
@@ -354,7 +358,9 @@
       "wikipedia_url": "https://en.wikipedia.org/wiki/Hands_up_music",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T05:59:47.187Z",
+      "publishedUrl": "/genres/techno/hard-techno/hardcore/hands-up/"
     },
     {
       "id": "tech-trance",
@@ -761,7 +767,7 @@
       "parentPath": [
         "House"
       ],
-      "status": "draft",
+      "status": "discarded",
       "priority": 3,
       "placement": {
         "verdict": "style",
@@ -797,9 +803,10 @@
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Tribal_house",
-      "notes": "",
+      "notes": "Descartado: duplicado de House > Tech House > Tribal Tech House, que ya cubre el término y el sonido. Se conserva la ficha para no volver a proponerlo.",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-21",
+      "discardedAt": "2026-12-21"
     },
     {
       "id": "rkt-perreo",
@@ -1335,7 +1342,7 @@
         "Bass Music",
         "Drum and Bass"
       ],
-      "status": "draft",
+      "status": "published",
       "priority": 3,
       "placement": {
         "verdict": "substyle",
@@ -1344,30 +1351,32 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Sambass"
         ],
-        "reviewed": false
+        "reviewed": true
       },
-      "description": "",
-      "description_es": "",
-      "example": "",
-      "spotify_track_id": "",
+      "description": "Sambass is an electronic music style originating in Brazil that emerged in the late 1990s and gained international recognition throughout the 2000s. It represents a fusion of British Drum & Bass with Brazilian musical traditions, particularly Samba, Bossa Nova and Brazilian Popular Music (MPB). It is characterized by fast, syncopated breakbeats, deep basslines, organic percussion and rhythms inspired by Afro-Brazilian musical heritage. Its productions frequently incorporate acoustic instruments, guitars, pianos, Portuguese vocals and elements of Jazz and Latin music, creating a warm, melodic and rhythmically vibrant sound. Unlike the darker and more aggressive styles of Drum & Bass, Sambass often embraces a brighter, more sophisticated and organic atmosphere while retaining the speed and energy of electronic dance music. Key artists include DJ Marky, DJ Patife, XRS, Drumagick and DJ Marky & XRS.",
+      "description_es": "El Sambass es un estilo de música electrónica originario de Brasil que surgió a finales de los años 90 y alcanzó proyección internacional durante los años 2000. Representa una fusión entre el Drum & Bass británico y las tradiciones musicales brasileñas, especialmente la Samba, la Bossa Nova y la Música Popular Brasileña (MPB). Se caracteriza por sus breakbeats rápidos y sincopados, bajos profundos, percusiones orgánicas y ritmos inspirados en la tradición afrobrasileña. Sus producciones incorporan con frecuencia instrumentos acústicos, guitarras, pianos, vocales en portugués y elementos de jazz y música latina, creando un sonido cálido, melódico y lleno de movimiento. A diferencia de las vertientes más oscuras y agresivas del Drum & Bass, el Sambass suele apostar por una atmósfera más luminosa, sofisticada y orgánica, sin renunciar a la velocidad y energía de la música de baile. Entre sus principales referentes destacan DJ Marky, DJ Patife, XRS, Drumagick y DJ Marky & XRS.",
+      "example": "Fernanda Porto, DJ Patife - Sambassim",
+      "spotify_track_id": "0RF618zWAgDcwJub1W6ttm",
       "key_artists": [
         {
           "name": "DJ Marky",
-          "url": ""
+          "url": "1rd51IrbtX9DqoU0Zxu4TV"
         },
         {
           "name": "Patife",
-          "url": ""
+          "url": "1IUEwhqDbKPL95uG68ccyt"
         },
         {
           "name": "Fernanda Porto",
-          "url": ""
+          "url": "01GliotOQOW6gTjIIUEhNR"
         }
       ],
       "wikipedia_url": "https://en.wikipedia.org/wiki/Sambass",
       "notes": "",
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T06:08:42.172Z",
+      "publishedUrl": "/genres/bass-music/drum-and-bass/sambass/"
     },
     {
       "id": "crossbreed",
@@ -1535,6 +1544,770 @@
       "notes": "Verificar solapamiento con Lo-fi Hip Hop antes de abrir nodo.",
       "addedAt": "2026-11-11",
       "updatedAt": "2026-11-11"
+    },
+    {
+      "id": "j-core",
+      "style": "J-Core",
+      "parentPath": [
+        "Techno",
+        "Hard Techno",
+        "Hardcore"
+      ],
+      "status": "draft",
+      "priority": 1,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [],
+        "rationale": "Escena japonesa de hardcore con identidad sonora y cultural propia (anime, videojuegos, doujin music). Cuelga de Hardcore como subestilo, igual que Frenchcore o Makina.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/J-core"
+        ],
+        "reviewed": false
+      },
+      "description": "J-Core (Japanese hardcore) is the high-speed hardcore techno scene that emerged in Japan in the 1990s from gabber, speedcore and doujin music cultures. It is characterized by very fast tempos, dense breakbeats or four-on-the-floor kicks, aggressive leads and heavy use of anime, video game and pop-culture samples, often with playful or melodic hooks over brutal rhythms.\n\nPioneered by DJ Sharpnel and labels such as Sharpnel Sound, the style has close ties to rhythm games, Comiket and the Japanese doujin scene, with artists like m1dy, Kobaryo and Lulickma pushing its speedcore, happy hardcore and experimental edges.",
+      "description_es": "El J-Core (hardcore japonés) es la escena de hardcore techno de alta velocidad que surgió en Japón en los años noventa a partir del gabber, el speedcore y la música doujin. Se caracteriza por tempos muy rápidos, breakbeats densos o bombos a cuatro por cuatro, melodías agresivas y un uso intensivo de samples de anime, videojuegos y cultura pop, a menudo con ganchos melódicos o juguetones sobre ritmos brutales.\n\nImpulsado por DJ Sharpnel y sellos como Sharpnel Sound, el estilo está muy ligado a los juegos de ritmo, el Comiket y la escena doujin japonesa, con artistas como m1dy, Kobaryo y Lulickma llevando al límite su vertiente speedcore, happy hardcore y experimental.",
+      "example": "DJ Sharpnel - Blue Army",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "DJ Sharpnel",
+          "url": ""
+        },
+        {
+          "name": "m1dy",
+          "url": ""
+        },
+        {
+          "name": "Kobaryo",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/J-core",
+      "notes": "También conocido como Japcore. Faltan IDs de Spotify del track y de los artistas.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "new-orleans-bounce",
+      "style": "New Orleans Bounce",
+      "parentPath": [
+        "Global Club"
+      ],
+      "status": "draft",
+      "priority": 1,
+      "placement": {
+        "verdict": "style",
+        "alternatives": [
+          [
+            "Bass Music"
+          ]
+        ],
+        "rationale": "Escena regional de Nueva Orleans con beat propio (triggerman) y linaje claro desde el bounce de los noventa. Encaja en Global Club como género de club regional, no como familia.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bounce_music"
+        ],
+        "reviewed": false
+      },
+      "description": "New Orleans Bounce is a regional club and hip-hop genre that originated in New Orleans in the late 1980s and became a defining sound of the city's dance scene. Its signature is the triggerman beat: a sparse, high-tempo pattern of rapid kick drums, snare rolls and call-and-response chants designed for energetic dancing and twerking.\n\nPopularized by artists such as DJ Jubilee, Katey Red, Big Freedia and Mannie Fresh, bounce blends electronic production with the city's brass, hip-hop and Mardi Gras traditions, and has influenced contemporary bass music and club rap.",
+      "description_es": "El New Orleans Bounce es un género regional de club y hip-hop originario de Nueva Orleans que surgió a finales de los años ochenta y se convirtió en un sonido definitorio de la escena de baile de la ciudad. Su seña de identidad es el beat triggerman: un patrón mínimo y rápido de bombos acelerados, redobles de caja y coros de llamada y respuesta pensados para bailar con energía y hacer twerking.\n\nPopularizado por artistas como DJ Jubilee, Katey Red, Big Freedia y Mannie Fresh, el bounce mezcla producción electrónica con las tradiciones de brass, hip-hop y Mardi Gras de la ciudad, y ha influido en el bass music y el club rap contemporáneos.",
+      "example": "Big Freedia - Y'all Get Back Now",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "Big Freedia",
+          "url": ""
+        },
+        {
+          "name": "Katey Red",
+          "url": ""
+        },
+        {
+          "name": "DJ Jubilee",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bounce_music",
+      "notes": "Alternativa anotada: Bass Music. Valorar mencionar también a Mannie Fresh. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "future-house",
+      "style": "Future House",
+      "parentPath": [
+        "House"
+      ],
+      "status": "draft",
+      "priority": 1,
+      "placement": {
+        "verdict": "style",
+        "alternatives": [],
+        "rationale": "Género de los 2010 con escena, sellos y sonido propios (bajo metálico, drop energético). No está cubierto por Deep House ni por Electro House.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Future_house"
+        ],
+        "reviewed": false
+      },
+      "description": "Future House is a house music genre that emerged in the 2010s, described as a fusion of deep house, UK garage and other EDM elements. It is characterized by energetic arrangements, big drops, pitch-shifted or metallic-sounding basslines and vocal chops, usually at tempos around 124 to 128 BPM.\n\nPioneered by French producer Tchami and quickly popularized by Oliver Heldens, Don Diablo and Mesto, the sound became a major commercial force in dance music through labels such as Confession and Heldeep Records.",
+      "description_es": "El Future House es un género de house que surgió en la década de 2010 como fusión del deep house, el UK garage y otros elementos de la música electrónica de baile. Se caracteriza por arreglos enérgicos, drops contundentes, líneas de bajo con tono metálico o pitch-shift y chops vocales, normalmente entre 124 y 128 BPM.\n\nImpulsado por el productor francés Tchami y popularizado rápidamente por Oliver Heldens, Don Diablo y Mesto, el sonido se convirtió en una fuerza comercial mayoritaria del dance gracias a sellos como Confession y Heldeep Records.",
+      "example": "Tchami - Promesses",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "Tchami",
+          "url": ""
+        },
+        {
+          "name": "Oliver Heldens",
+          "url": ""
+        },
+        {
+          "name": "Don Diablo",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Future_house",
+      "notes": "Faltan IDs de Spotify. Bass House se propone como ficha aparte.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "bass-house",
+      "style": "Bass House",
+      "parentPath": [
+        "House"
+      ],
+      "status": "draft",
+      "priority": 1,
+      "placement": {
+        "verdict": "style",
+        "alternatives": [
+          [
+            "Bass Music"
+          ]
+        ],
+        "rationale": "Híbrido de house y bass surgido en los 2010, con escena y sellos propios; no se cubre con Complextro ni con Future House.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Styles_of_house_music#Bass_house"
+        ],
+        "reviewed": false
+      },
+      "description": "Bass House is a style of house music that appeared in the 2010s, combining the four-on-the-floor pulse of house with the heavy bass design, growls and mid-tempo energy of dubstep and bass music. Tracks typically sit around 126 to 132 BPM and rely on thick, distorted basslines, sharp percussion and high-impact drops.\n\nAssociated with artists such as Jauz, JOYRYDE, Habstrakt and Ghastly, and with labels like Confession and Never Say Die, the sound became a staple of club and festival sets in the second half of the 2010s.",
+      "description_es": "El Bass House es un estilo de house que apareció en la década de 2010, combinando el pulso a cuatro por cuatro del house con el diseño de bajos pesados, growls y la energía del dubstep y el bass music. Las pistas suelen moverse entre 126 y 132 BPM y se apoyan en líneas de bajo gruesas y distorsionadas, percusión filosa y drops de gran impacto.\n\nVinculado a artistas como Jauz, JOYRYDE, Habstrakt y Ghastly, y a sellos como Confession y Never Say Die, el sonido se convirtió en un habitual de sesiones de club y festivales durante la segunda mitad de los 2010.",
+      "example": "Jauz & Ephwurd - Rock the Party",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "Jauz",
+          "url": ""
+        },
+        {
+          "name": "JOYRYDE",
+          "url": ""
+        },
+        {
+          "name": "Habstrakt",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Styles_of_house_music#Bass_house",
+      "notes": "Alternativa anotada: Bass Music. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "bleep-techno",
+      "style": "Bleep Techno",
+      "parentPath": [
+        "Techno"
+      ],
+      "status": "published",
+      "priority": 1,
+      "placement": {
+        "verdict": "style",
+        "alternatives": [
+          [
+            "Techno",
+            "Detroit Techno"
+          ]
+        ],
+        "rationale": "Subgénero histórico del techno británico (1989-91) con sonido de bleeps y escena propia en Yorkshire y Sheffield. No lo cubren Detroit Techno ni Acid Techno.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bleep_techno"
+        ],
+        "reviewed": true
+      },
+      "description": "Bleep Techno (or simply bleep) is a regional subgenre of techno that developed in the late 1980s in Northern England, particularly Yorkshire. Named after its minimalistic synthesizer melodies and bass-heavy bleeps, it combined American techno and house with British sound-system culture, dub bass and early breakbeat experimentation.\n\nPioneered by acts such as LFO, Sweet Exorcist, Nightmares on Wax and A Guy Called Gerald, and closely tied to the early years of Warp Records, bleep techno produced some of the first British techno hits and helped define the UK's distinct electronic identity.",
+      "description_es": "El Bleep Techno (o simplemente bleep) es un subgénero regional del techno que se desarrolló a finales de los años ochenta en el norte de Inglaterra, especialmente en Yorkshire. Bautizado por sus melodías minimalistas de sintetizador y sus bleeps cargados de graves, combinaba el techno y el house estadounidenses con la cultura de sound systems británica, el bajo dub y la experimentación temprana con breaks.\n\nImpulsado por proyectos como LFO, Sweet Exorcist, Nightmares on Wax y A Guy Called Gerald, y muy ligado a los primeros años de Warp Records, el bleep techno produjo algunos de los primeros éxitos del techno británico y ayudó a definir la identidad electrónica propia del Reino Unido.",
+      "example": "LFO - LFO",
+      "spotify_track_id": "0x8qbJThHO3JL7KZwEy8dI",
+      "key_artists": [
+        {
+          "name": "LFO",
+          "url": "2M0T4a1pkOC5nifN9W6e9e"
+        },
+        {
+          "name": "Sweet Exorcist",
+          "url": "1n5Q0UoYwXeQza7ucLqFne"
+        },
+        {
+          "name": "A Guy Called Gerald",
+          "url": "1TV0WTE9ukywcLGMh4j4iU"
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bleep_techno",
+      "notes": "Faltan IDs de Spotify. Revisar si se anota también A Guy Called Gerald como referente.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T06:22:53.708Z",
+      "publishedUrl": "/genres/techno/bleep-techno/"
+    },
+    {
+      "id": "italo-house",
+      "style": "Italo House",
+      "parentPath": [
+        "House"
+      ],
+      "status": "draft",
+      "priority": 1,
+      "placement": {
+        "verdict": "style",
+        "alternatives": [
+          [
+            "House",
+            "Chicago House",
+            "Piano House"
+          ]
+        ],
+        "rationale": "Escena italiana de finales de los ochenta y principios de los noventa con piano house, voces y mercado propios. Es distinta de Italo disco (Disco) y de Chicago House.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Italo_house"
+        ],
+        "reviewed": false
+      },
+      "description": "Italo House (often called Italian house in the UK) is a form of house music that originated in Italy in the late 1980s and became hugely popular across Europe and the United States in the early 1990s. It fuses house rhythms with Italo disco melodies, piano riffs, soulful or diva vocals and bright, radio-friendly production.\n\nDriven by labels and producers such as Media Records, Discomagic and artists like Black Box, Livin' Joy, 49ers and FPI Project, Italo house brought house music into the pop charts while keeping its club energy intact.",
+      "description_es": "El Italo House (a menudo llamado Italian house en el Reino Unido) es una forma de house originaria de Italia a finales de los años ochenta que se hizo enormemente popular en Europa y Estados Unidos a principios de los noventa. Fusiona ritmos de house con melodías de Italo disco, riffs de piano, voces soul o de diva y una producción luminosa y radiofónica.\n\nImpulsado por sellos y productores como Media Records y Discomagic, y por artistas como Black Box, Livin' Joy, 49ers y FPI Project, el Italo house llevó el house a las listas de pop sin perder su energía de club.",
+      "example": "Black Box - Ride on Time",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "Black Box",
+          "url": ""
+        },
+        {
+          "name": "Livin' Joy",
+          "url": ""
+        },
+        {
+          "name": "49ers",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Italo_house",
+      "notes": "Alternativa de ubicación: bajo Chicago House > Piano House. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "tribal-guarachero",
+      "style": "Tribal Guarachero",
+      "parentPath": [
+        "Global Club",
+        "Latin Club"
+      ],
+      "status": "draft",
+      "priority": 1,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [
+          [
+            "Global Club"
+          ]
+        ],
+        "rationale": "Escena mexicana de los 2000-2010 que mezcla EDM con cumbia y ritmos regionales. Es distinto de Guaracha (Colombia) y de Tribal Tech House.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tribal_guarachero"
+        ],
+        "reviewed": false
+      },
+      "description": "Tribal Guarachero, also known as tribal or 3ball, is a Mexican genre that fuses electronic dance music with cumbia and rhythms from regional Mexican music. It emerged in the mid-2000s in Monterrey and northern Mexico, built around a fast, triplet-driven percussion pattern and synthesized brass or accordion melodies.\n\nPopularized by 3Ball MTY, Erick Rincón and DJ Otto, the style became a youth club phenomenon in the 2010s and a clear precedent for later Latin club sounds such as Colombian guaracha.",
+      "description_es": "El Tribal Guarachero, también conocido como tribal o 3ball, es un género mexicano que fusiona música electrónica de baile con cumbia y ritmos de la música regional mexicana. Surgió a mediados de los 2000 en Monterrey y el norte de México, construido sobre un patrón de percusión rápido y ternario con melodías sintetizadas de metales o acordeón.\n\nPopularizado por 3Ball MTY, Erick Rincón y DJ Otto, el estilo se convirtió en un fenómeno de club juvenil en los 2010 y en un precedente claro de sonidos latinos posteriores como la guaracha colombiana.",
+      "example": "3Ball MTY - Inténtalo",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "3Ball MTY",
+          "url": ""
+        },
+        {
+          "name": "Erick Rincón",
+          "url": ""
+        },
+        {
+          "name": "DJ Otto",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tribal_guarachero",
+      "notes": "Alternativa anotada: Global Club. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "brega-funk",
+      "style": "Brega Funk",
+      "parentPath": [
+        "Global Club",
+        "Funk Carioca"
+      ],
+      "status": "draft",
+      "priority": 1,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [
+          [
+            "Global Club",
+            "Latin Club"
+          ]
+        ],
+        "rationale": "Escena de Recife con identidad propia (brega melódico + funk carioca) y éxitos nacionales desde 2018. Puede colgar de Funk Carioca o de Latin Club.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Funk_carioca",
+          "https://mixmag.net/feature/brega-funk-recife-brazil-feature"
+        ],
+        "reviewed": false
+      },
+      "description": "Brega Funk is a Brazilian dance genre that emerged in Recife in the late 2010s, blending the sentimental melodies and romantic delivery of brega with the machine-driven rhythms and bass of funk carioca. It typically features syncopated kicks, chopped vocal hooks and a slower, more melodic feel than Rio's funk, often accompanied by its own choreography.\n\nMC Loma e as Gêmeas Lacração took the sound national with the viral hit Envolvimento in 2018, followed by artists such as Dadá Boladão, Shevchenko e Elloco and Thiaguinho MT. Today it is one of the most distinctive regional scenes in Brazilian club music.",
+      "description_es": "El Brega Funk es un género bailable brasileño que surgió en Recife a finales de los 2010, mezclando las melodías sentimentales y la entrega romántica del brega con los ritmos de máquina y el bajo del funk carioca. Suele tener bombos sincopados, ganchos vocales cortados y un pulso más melódico y pausado que el funk de Río, a menudo acompañado de coreografía propia.\n\nMC Loma e as Gêmeas Lacração lo llevaron al plano nacional con el éxito viral Envolvimento en 2018, seguidos por artistas como Dadá Boladão, Shevchenko e Elloco y Thiaguinho MT. Hoy es una de las escenas regionales más reconocibles de la música de club brasileña.",
+      "example": "MC Loma e as Gêmeas Lacração - Envolvimento",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "MC Loma e as Gêmeas Lacração",
+          "url": ""
+        },
+        {
+          "name": "Dadá Boladão",
+          "url": ""
+        },
+        {
+          "name": "Shevchenko e Elloco",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "",
+      "notes": "Sin artículo propio en Wikipedia (redirige a Funk carioca). Decidir si va bajo Funk Carioca o Latin Club. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "changa-tuki",
+      "style": "Changa Tuki",
+      "parentPath": [
+        "Global Club",
+        "Latin Club"
+      ],
+      "status": "published",
+      "priority": 1,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [
+          [
+            "Global Club"
+          ]
+        ],
+        "rationale": "Umbrella de la escena de minitecas de Caracas (raptor house, hard fusion) con sonido afrovenezolano propio. Es un hueco claro dentro de Latin Club.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Raptor_house"
+        ],
+        "reviewed": true
+      },
+      "description": "Changa Tuki (also documented as raptor house) is an umbrella term for the underground electronic club sounds that emerged in Caracas, Venezuela, in the early 1990s around the city's miniteca mobile sound systems. It combines hard, tribal-leaning house and techno with Afro-Venezuelan percussion, syncopated rhythms and a raw, high-energy party aesthetic.\n\nPioneered by DJ Babatr and DJ Yirvin, with later international advocates such as Pocz and Pacheco and labels like Enchufada, changa tuki has become a key reference in global bass and Latin club revivals.",
+      "description_es": "El Changa Tuki (también documentado como raptor house) es un término paraguas para los sonidos electrónicos underground de club que surgieron en Caracas, Venezuela, a principios de los noventa alrededor de las minitecas. Combina house y techno duros y de raíz tribal con percusión afrovenezolana, ritmos sincopados y una estética de fiesta cruda y muy energética.\n\nImpulsado por DJ Babatr y DJ Yirvin, con difusores internacionales posteriores como Pocz y Pacheco y sellos como Enchufada, el changa tuki se ha convertido en una referencia clave del global bass y de la revisión del club latino.",
+      "example": "DJ Babatr - To-k ",
+      "spotify_track_id": "01nmmlfOsNn7yNlk0FQarF",
+      "key_artists": [
+        {
+          "name": "DJ Babatr",
+          "url": "2VAqLzkNHs0cre3T6i1PHD"
+        },
+        {
+          "name": "DJ Yirvin",
+          "url": "361VFoednF8sLXv2JANF6f"
+        },
+        {
+          "name": "Pocz",
+          "url": "1totzuhtOYoYiyQFR23JeO"
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Raptor_house",
+      "notes": "Wikipedia lo cubre como Raptor house; changa tuki agrupa raptor house, hard fusion y otras ramas. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T06:20:13.956Z",
+      "publishedUrl": "/genres/global-club/latin-club/changa-tuki/"
+    },
+    {
+      "id": "afroswing",
+      "style": "Afroswing",
+      "parentPath": [
+        "Global Club"
+      ],
+      "status": "draft",
+      "priority": 2,
+      "placement": {
+        "verdict": "style",
+        "alternatives": [
+          [
+            "Global Club",
+            "Dancehall"
+          ],
+          [
+            "Global Club",
+            "Afrobeats"
+          ]
+        ],
+        "rationale": "Escena londinense de mediados y finales de los 2010 que fusiona dancehall, afrobeats y rap UK. Hoy no tiene padre publicado, así que entra como estilo de Global Club.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Afroswing"
+        ],
+        "reviewed": false
+      },
+      "description": "Afroswing (also called afrobashment) is a genre developed by African and Afro-Caribbean communities in the UK during the mid-2010s. It blends dancehall, afrobeats and UK rap with warm, bouncy rhythms, melodic flows and lyrics that move between English, Patois and West African languages.\n\nThe sound was named and popularized by Kojo Funds and reached mainstream success with J Hus, Not3s, Yxng Bane, NSG and Belly Squad, becoming one of the defining British sounds of the late 2010s.",
+      "description_es": "El Afroswing (también llamado afrobashment) es un género desarrollado por comunidades africanas y afrocaribeñas en el Reino Unido a mediados de los 2010. Mezcla dancehall, afrobeats y rap británico con ritmos cálidos y saltarines, flujos melódicos y letras que alternan inglés, patois y lenguas de África Occidental.\n\nEl nombre lo popularizó Kojo Funds y el sonido alcanzó el éxito masivo con J Hus, Not3s, Yxng Bane, NSG y Belly Squad, hasta convertirse en uno de los sonidos británicos definitorios de finales de los 2010.",
+      "example": "J Hus - Did You See",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "J Hus",
+          "url": ""
+        },
+        {
+          "name": "Kojo Funds",
+          "url": ""
+        },
+        {
+          "name": "Not3s",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Afroswing",
+      "notes": "Cuando Afrobeats se publique, valorar si conviene moverlo como subestilo suyo. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "coupe-decale",
+      "style": "Coupé-Décalé",
+      "parentPath": [
+        "Global Club"
+      ],
+      "status": "published",
+      "priority": 2,
+      "placement": {
+        "verdict": "style",
+        "alternatives": [],
+        "rationale": "Gran escena de club marfileña de los 2000 con percusión y samples propios. Refuerza la cobertura africana junto a Kuduro, Singeli o Gqom.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Coup%C3%A9-d%C3%A9cal%C3%A9"
+        ],
+        "reviewed": true
+      },
+      "description": "Coupé-Décalé is a popular dance music genre originating in Côte d'Ivoire in the early 2000s, drawing heavily on zouglou and ndombolo as well as other African rhythms. It is a very percussive style built on driving electronic beats, African samples, deep basslines and shouted or sung catchphrases, made for exuberant group dancing.\n\nPioneered by DJs and producers such as DJ Arafat, DJ Mix Premier, Serge Beynaud and Debordo Leekunfa, coupé-décalé became a dominant sound across Francophone West and Central Africa and a major influence on contemporary Afrobeats and club music.",
+      "description_es": "El Coupé-Décalé es un género de música bailable originario de Costa de Marfil a principios de los 2000, que bebe del zouglou y el ndombolo además de otros ritmos africanos. Es un estilo muy percusivo, construido con beats electrónicos contundentes, samples africanos, bajos profundos y frases coreadas o cantadas, pensado para el baile grupal exultante.\n\nImpulsado por DJ y productores como DJ Arafat, DJ Mix Premier, Serge Beynaud y Debordo Leekunfa, el coupé-décalé se convirtió en un sonido dominante en África Occidental y Central francófona y en una gran influencia para el afrobeats y la música de club contemporáneos.",
+      "example": "DJ Arafat - Moto Moto",
+      "spotify_track_id": "2EHvGa5Xvdv5pEMsP6N6Yi",
+      "key_artists": [
+        {
+          "name": "DJ Arafat",
+          "url": "0ipkUaXENFuJxWcCFfXXQ8"
+        },
+        {
+          "name": "Serge Beynaud",
+          "url": "5ec33wcEQ79fGKDP3SK6D1"
+        },
+        {
+          "name": "Debordo Leekunfa",
+          "url": "5FifERNGZjGW4axWwm0Q8f"
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Coup%C3%A9-d%C3%A9cal%C3%A9",
+      "notes": "Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T06:24:45.536Z",
+      "publishedUrl": "/genres/global-club/coupe-decale/"
+    },
+    {
+      "id": "funkot",
+      "style": "Funkot",
+      "parentPath": [
+        "Global Club"
+      ],
+      "status": "published",
+      "priority": 2,
+      "placement": {
+        "verdict": "style",
+        "alternatives": [],
+        "rationale": "Género indonesio de house rápido (160-220 BPM) con melodías de dangdut koplo y una escena masiva en el sudeste asiático. Hueco regional claro.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Funkot",
+          "https://www.discogs.com/style/funkot"
+        ],
+        "reviewed": true
+      },
+      "description": "Funkot (short for Funky Kota) is an electronic dance music genre from Indonesia that emerged in the 1990s. It mixes house music with tempos typically between 160 and 220 BPM, layered with dangdut koplo rhythms, regional Indonesian melodies and high-pitched, euphoric synth leads, often paired with fast, repetitive dance moves.\n\nPioneered by acts such as Barakatak, Jockie Saputra and Ronny Load, funkot grew through local DJ culture, social media and regional scenes across Java, Sumatra and beyond, becoming one of Indonesia's most distinctive contributions to club music.",
+      "description_es": "El Funkot (abreviatura de Funky Kota) es un género de música electrónica de baile de Indonesia que surgió en los años noventa. Mezcla house con tempos que suelen ir de 160 a 220 BPM, superpuestos con ritmos de dangdut koplo, melodías regionales indonesias y sintetizadores agudos y eufóricos, a menudo acompañados de bailes rápidos y repetitivos.\n\nImpulsado por propuestas como Barakatak, Jockie Saputra y Ronny Load, el funkot creció a través de la cultura DJ local, las redes sociales y escenas regionales de Java, Sumatra y más allá, hasta convertirse en una de las aportaciones más singulares de Indonesia a la música de club.",
+      "example": "Barakatak - Musiknya Asyik",
+      "spotify_track_id": "235pf7MjqUJDRqq03CoZf9",
+      "key_artists": [
+        {
+          "name": "Barakatak",
+          "url": "1XbhAHOgb6fmUdnNJWP2fK"
+        },
+        {
+          "name": "Ronnie Deja Vu",
+          "url": "0aoGGJjRMiG3Diq2cTxZ7e"
+        },
+        {
+          "name": "DJ Almira Berto",
+          "url": "0yp2wTCMNfjbSPU16npqPI"
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Funkot",
+      "notes": "Faltan IDs de Spotify. Revisar variantes regionales (hardfunk, funky koplo).",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "publishedAt": "2026-12-21T06:29:30.769Z",
+      "publishedUrl": "/genres/global-club/funkot/"
+    },
+    {
+      "id": "budots",
+      "style": "Budots",
+      "parentPath": [
+        "Global Club"
+      ],
+      "status": "draft",
+      "priority": 2,
+      "placement": {
+        "verdict": "style",
+        "alternatives": [],
+        "rationale": "Escena de Davao (Filipinas) surgida a finales de los 2000, con DJ Love como referente y proyección internacional reciente vía Eastern Margins. No está cubierta.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budots",
+          "https://mixmag.asia/feature/the-year-that-budots-broke-the-filipino-spirit-set-to-140bpm-dj-love-budots-reloaded-album-eastern-margins"
+        ],
+        "reviewed": false
+      },
+      "description": "Budots is an electronic dance music genre that originated in Davao City in the southern Philippines in the late 2000s, sometimes described as street-style techno. It is built on fast, bouncy techno and house beats around 140 BPM, punctuated by chopped vocal samples, whistles, sirens and playful sound effects, with a distinctive dance style born from local street culture.\n\nPioneered by DJ Love and developed with DJs such as DJ Ericnem and DJ Danz, budots spread through YouTube, local parties and mobile sound systems before reaching international audiences through releases on Eastern Margins in the 2020s.",
+      "description_es": "El Budots es un género de música electrónica de baile originario de Davao, en el sur de Filipinas, a finales de los 2000, a veces descrito como techno callejero. Se construye sobre ritmos rápidos y saltarines de techno y house alrededor de 140 BPM, salpicados de samples vocales cortados, silbidos, sirenas y efectos sonoros juguetones, con un estilo de baile propio nacido de la cultura de calle local.\n\nImpulsado por DJ Love y desarrollado junto a DJ como DJ Ericnem y DJ Danz, el budots se difundió por YouTube, fiestas locales y sound systems móviles hasta llegar al público internacional con lanzamientos en Eastern Margins en los 2020.",
+      "example": "DJ Love - Budots Dance",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "DJ Love",
+          "url": ""
+        },
+        {
+          "name": "DJ Ericnem",
+          "url": ""
+        },
+        {
+          "name": "DJ Danz",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Budots",
+      "notes": "Faltan IDs de Spotify. El ejemplo concreto de DJ Love conviene confirmarlo.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "zimdancehall",
+      "style": "Zimdancehall",
+      "parentPath": [
+        "Global Club",
+        "Dancehall"
+      ],
+      "status": "draft",
+      "priority": 2,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [],
+        "rationale": "Variante zimbabuense del dancehall con idiomas locales y una escena de riddims propia. Encaja bajo el Dancehall recién publicado.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Zimdancehall"
+        ],
+        "reviewed": false
+      },
+      "description": "Zimdancehall (Zimbabwean dancehall) is a subgenre of reggae and dancehall that emerged in Zimbabwe in the late 1990s and 2000s, heavily influenced by Jamaican dancehall while incorporating Shona, Ndebele and English lyrics and local melodic sensibilities. It is characterized by digital riddims, fast patois-style delivery and a strong street-party culture.\n\nArtists such as Winky D, Soul Jah Love, Seh Calaz and Killer T built a huge domestic following through local riddim competitions and sound systems, turning zimdancehall into one of the most important youth music movements in southern Africa.",
+      "description_es": "El Zimdancehall (dancehall zimbabuense) es un subgénero del reggae y el dancehall que surgió en Zimbabue a finales de los noventa y en los 2000, muy influido por el dancehall jamaicano pero con letras en shona, ndebele e inglés y sensibilidades melódicas locales. Se caracteriza por riddims digitales, una entrega rápida al estilo patois y una fuerte cultura de fiestas callejeras.\n\nArtistas como Winky D, Soul Jah Love, Seh Calaz y Killer T construyeron un enorme seguimiento local a través de competiciones de riddims y sound systems, convirtiendo el zimdancehall en uno de los movimientos musicales juveniles más importantes del sur de África.",
+      "example": "Winky D - Musarova Bigman",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "Winky D",
+          "url": ""
+        },
+        {
+          "name": "Soul Jah Love",
+          "url": ""
+        },
+        {
+          "name": "Seh Calaz",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Zimdancehall",
+      "notes": "Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "donk-scouse-house",
+      "style": "Donk / Scouse House",
+      "parentPath": [
+        "House",
+        "Hard House"
+      ],
+      "status": "draft",
+      "priority": 2,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [
+          [
+            "House",
+            "Garage House",
+            "Bassline"
+          ]
+        ],
+        "rationale": "Sonido del noroeste de Inglaterra de los 2000 (Wigan Pier, Clubland) con el bajo 'donk'. Se distingue del Hard House clásico y de Bassline.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/UK_hard_house",
+          "https://timeout.com/uk/nightlife/the-unstoppable-rise-of-donk"
+        ],
+        "reviewed": false
+      },
+      "description": "Donk, also known as scouse house or UK bounce, is a bouncy style of hard house that emerged in North West England in the early 2000s around clubs such as Wigan Pier and Liverpool. Its signature is the 'donk': a short, hollow, pitched bass stab that answers the kick, paired with fast tempos, pitched-up vocals and cheerful, rave-friendly melodies.\n\nThe sound became a youth phenomenon through compilations, radio and Clubland culture, with Blackout Crew's Put a Donk on It bringing it to the charts and artists such as QFX and Alex K representing its club side.",
+      "description_es": "El Donk, también conocido como scouse house o UK bounce, es un estilo saltarín de hard house que surgió en el noroeste de Inglaterra a principios de los 2000 en clubes como Wigan Pier y Liverpool. Su seña de identidad es el 'donk': un golpe de bajo corto, hueco y afinado que responde al bombo, acompañado de tempos rápidos, voces aceleradas y melodías raver alegres.\n\nEl sonido se convirtió en fenómeno juvenil a través de recopilatorios, radio y la cultura Clubland, con Put a Donk on It de Blackout Crew llevándolo a las listas y artistas como QFX y Alex K representando su vertiente de club.",
+      "example": "Blackout Crew - Put a Donk on It",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "Blackout Crew",
+          "url": ""
+        },
+        {
+          "name": "QFX",
+          "url": ""
+        },
+        {
+          "name": "Alex K",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/UK_hard_house",
+      "notes": "Wikipedia lo describe dentro de UK hard house; se propone como subestilo. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "deep-tech",
+      "style": "Deep Tech",
+      "parentPath": [
+        "House",
+        "Tech House"
+      ],
+      "status": "draft",
+      "priority": 2,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [
+          [
+            "House",
+            "Deep House"
+          ]
+        ],
+        "rationale": "Escena londinense de tech house profundo y rodante (FUSE London, Enzo Siragusa, Archie Hamilton). Es distinta del Minimal Tech House más clínico.",
+        "sources": [
+          "https://mixmag.net/read/premiere-rich-nxt-throws-down-a-chunky-slab-of-deep-tech-house-",
+          "https://djmag.com/content/enzo-siragusa-his-clubnight-fuse"
+        ],
+        "reviewed": false
+      },
+      "description": "Deep Tech is a UK underground style of tech house associated with London parties and labels such as FUSE, characterised by rolling, dubby grooves, warm sub-bass, subtle percussion and long, hypnotic arrangements. It sits between deep house and minimal tech house, favouring texture and groove over big drops or melodic hooks.\n\nChampioned by Enzo Siragusa, Archie Hamilton, Rossko, Seb Zito and Rich NxT, the sound grew from Sunday-afternoon parties in East London into an international scene with a distinctive warm, low-slung club aesthetic.",
+      "description_es": "El Deep Tech es un estilo underground británico de tech house asociado a fiestas y sellos londinenses como FUSE, caracterizado por grooves rodantes y dub, subgraves cálidos, percusión sutil y arreglos largos e hipnóticos. Se sitúa entre el deep house y el minimal tech house, priorizando la textura y el groove frente a grandes drops o ganchos melódicos.\n\nDefendido por Enzo Siragusa, Archie Hamilton, Rossko, Seb Zito y Rich NxT, el sonido creció desde fiestas de domingo por la tarde en el este de Londres hasta convertirse en una escena internacional con una estética de club cálida y grave muy reconocible.",
+      "example": "Enzo Siragusa & Archie Hamilton - Dub Is Innovation",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "Enzo Siragusa",
+          "url": ""
+        },
+        {
+          "name": "Archie Hamilton",
+          "url": ""
+        },
+        {
+          "name": "Rossko",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "",
+      "notes": "Sin artículo propio en Wikipedia; fuentes de prensa especializada. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "tekno-hardtek",
+      "style": "Tekno / Hardtek",
+      "parentPath": [
+        "Techno",
+        "Hard Techno"
+      ],
+      "status": "draft",
+      "priority": 2,
+      "placement": {
+        "verdict": "substyle",
+        "alternatives": [
+          [
+            "Techno",
+            "Hard Techno",
+            "Hardcore"
+          ],
+          [
+            "Techno",
+            "Acid Techno"
+          ]
+        ],
+        "rationale": "Música de free parties europeas (150-185 BPM) con cultura y producción propias. Se distingue del hardcore de club y del acid techno de pista.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Free_tekno"
+        ],
+        "reviewed": false
+      },
+      "description": "Free Tekno, also known as tekno, freetekno or hardtek, is the fast electronic music predominantly played at free parties in Europe, with tempos typically between 150 and 185 BPM. The spelling 'tekno' is deliberately used to distinguish it from club techno: the sound is raw and repetitive, often built from distorted kicks, acid lines, hardcore samples and live hardware improvisation.\n\nBorn in the 1990s around traveller sound systems in France, the UK, the Netherlands and Belgium, tekno is inseparable from free-party culture and DIY rigs, with labels such as Epiteth and Bang! and artists like Radium and La Peste shaping its underground lineage.",
+      "description_es": "El Free Tekno, también conocido como tekno, freetekno o hardtek, es la música electrónica rápida que se escucha principalmente en free parties de Europa, con tempos que suelen situarse entre 150 y 185 BPM. La grafía 'tekno' se usa deliberadamente para distinguirlo del techno de club: el sonido es crudo y repetitivo, a menudo construido con bombos distorsionados, líneas ácidas, samples hardcore e improvisación con hardware en directo.\n\nNacido en los noventa en torno a los sound systems itinerantes de Francia, Reino Unido, Países Bajos y Bélgica, el tekno es inseparable de la cultura free party y los equipos DIY, con sellos como Epiteth y Bang! y artistas como Radium y La Peste marcando su linaje underground.",
+      "example": "",
+      "spotify_track_id": "",
+      "key_artists": [
+        {
+          "name": "Radium",
+          "url": ""
+        },
+        {
+          "name": "La Peste",
+          "url": ""
+        },
+        {
+          "name": "Al Core",
+          "url": ""
+        }
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Free_tekno",
+      "notes": "Verificar escena, artistas y ejemplo representativo antes de completar. Faltan IDs de Spotify.",
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
     }
   ]
 }

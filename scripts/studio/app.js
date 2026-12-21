@@ -177,7 +177,7 @@ function showEmpty() {
 /* ---------- Sidebar ---------- */
 
 function renderStats() {
-  const totals = { total: state.candidates.length, draft: 0, ready: 0, published: 0 };
+  const totals = { total: state.candidates.length, draft: 0, ready: 0, published: 0, discarded: 0 };
   for (const candidate of state.candidates) {
     totals[candidate.status] = (totals[candidate.status] || 0) + 1;
   }
@@ -185,17 +185,19 @@ function renderStats() {
     <div class="stat"><strong>${totals.total}</strong> en staging</div>
     <div class="stat ready"><strong>${totals.ready}</strong> listos</div>
     <div class="stat"><strong>${totals.published}</strong> publicados</div>
+    <div class="stat discarded"><strong>${totals.discarded}</strong> descartados</div>
   `;
 }
 
 function renderFilters() {
-  const counts = { all: state.candidates.length, draft: 0, ready: 0, published: 0 };
+  const counts = { all: state.candidates.length, draft: 0, ready: 0, published: 0, discarded: 0 };
   for (const candidate of state.candidates) counts[candidate.status] = (counts[candidate.status] || 0) + 1;
   const filters = [
     ['all', `Todos ${counts.all}`],
     ['draft', `Borradores ${counts.draft}`],
     ['ready', `Listos ${counts.ready}`],
     ['published', `Publicados ${counts.published}`],
+    ['discarded', `Descartados ${counts.discarded}`],
   ];
   $('#filters').innerHTML = filters
     .map(([value, label]) => `<button type="button" class="filter${statusFilter === value ? ' active' : ''}" data-filter="${value}">${label}</button>`)
@@ -245,17 +247,24 @@ function renderList() {
         .map(candidate => {
           const done = completion(candidate);
           const reviewed = candidate.placement && candidate.placement.reviewed;
-          const dotClass = candidate.status === 'published' ? 'published' : candidate.status === 'ready' ? 'ready' : `draft${reviewed ? ' reviewed' : ''}`;
+          const dotClass =
+            candidate.status === 'published'
+              ? 'published'
+              : candidate.status === 'ready'
+                ? 'ready'
+                : candidate.status === 'discarded'
+                  ? 'discarded'
+                  : `draft${reviewed ? ' reviewed' : ''}`;
           const path = (candidate.parentPath || []).join(' › ');
           const sub = path || VERDICT_LABELS[candidate.placement && candidate.placement.verdict] || 'Sin ubicar';
           return `
-            <button type="button" class="item${candidate.id === selectedId ? ' active' : ''}" data-id="${candidate.id}">
+            <button type="button" class="item${candidate.id === selectedId ? ' active' : ''}${candidate.status === 'discarded' ? ' discarded' : ''}" data-id="${candidate.id}">
               <span class="dot ${dotClass}"></span>
               <span class="item-main">
                 <span class="item-name">${escapeHtml(candidate.style || '(sin nombre)')}</span>
                 <span class="item-sub">${escapeHtml(sub)}</span>
               </span>
-              <span class="item-score">${done.total}/4</span>
+              <span class="item-score">${candidate.status === 'discarded' ? 'descartado' : `${done.total}/4`}</span>
             </button>
           `;
         })
@@ -513,6 +522,7 @@ function setupBindings() {
   $('#save').addEventListener('click', () => saveNow(true));
 
   $('#toggle-ready').addEventListener('click', toggleReady);
+  $('#discard').addEventListener('click', toggleDiscard);
   $('#delete').addEventListener('click', removeCandidate);
   $('#publish-one').addEventListener('click', () => publish([current() && current().id]));
   $('#publish').addEventListener('click', () => publish(null));
@@ -529,7 +539,7 @@ function setupBindings() {
 
 function renderStatus(candidate) {
   const badge = $('#status-badge');
-  const labels = { draft: 'Borrador', ready: 'Listo', published: 'Publicado' };
+  const labels = { draft: 'Borrador', ready: 'Listo', published: 'Publicado', discarded: 'Descartado' };
   badge.textContent = labels[candidate.status] || candidate.status;
   badge.className = `badge ${candidate.status}`;
 }
@@ -648,15 +658,27 @@ function renderMeta(candidate) {
 function updatePublishButtons(candidate) {
   const toggle = $('#toggle-ready');
   const publishOne = $('#publish-one');
+  const discard = $('#discard');
   if (candidate.status === 'ready') {
     toggle.textContent = 'Volver a borrador';
     toggle.disabled = false;
   } else if (candidate.status === 'published') {
     toggle.textContent = 'Ya publicado';
     toggle.disabled = true;
+  } else if (candidate.status === 'discarded') {
+    toggle.textContent = 'Descartado';
+    toggle.disabled = true;
   } else {
     toggle.textContent = 'Marcar listo';
     toggle.disabled = false;
+  }
+  if (discard) {
+    discard.textContent = candidate.status === 'discarded' ? 'Recuperar' : 'Descartar';
+    discard.disabled = candidate.status === 'published';
+    discard.title =
+      candidate.status === 'discarded'
+        ? 'Devolver esta ficha al estado de borrador'
+        : 'Marcar como descartado sin borrarlo del staging';
   }
   const verdict = candidate.placement && candidate.placement.verdict;
   publishOne.disabled = candidate.status !== 'ready' || !['substyle', 'style', 'family'].includes(verdict);
@@ -680,7 +702,7 @@ async function toggleReady() {
     return;
   }
 
-  if (candidate.status === 'published') return;
+  if (candidate.status === 'published' || candidate.status === 'discarded') return;
 
   if (!(await saveNow(true))) return;
   try {
@@ -706,6 +728,40 @@ async function toggleReady() {
   } catch (error) {
     toast(error.message, 'err');
   }
+}
+
+async function toggleDiscard() {
+  const candidate = current();
+  if (!candidate || candidate.status === 'published') return;
+
+  const label = candidate.style || candidate.id;
+  const restoring = candidate.status === 'discarded';
+  if (!restoring) {
+    const message = `¿Marcar "${label}" como descartado? Se queda en el staging con su ficha y notas, pero no se puede marcar como listo ni publicar.`;
+    if (!confirm(message)) return;
+  }
+
+  const previousStatus = candidate.status;
+  candidate.status = restoring ? 'draft' : 'discarded';
+  touch(candidate);
+  renderStatus(candidate);
+  updatePublishButtons(candidate);
+  renderIssues(candidate);
+  renderList();
+  renderStats();
+  renderFilters();
+  markDirty();
+
+  if (!(await saveNow(true))) {
+    candidate.status = previousStatus;
+    renderStatus(candidate);
+    updatePublishButtons(candidate);
+    renderList();
+    renderStats();
+    renderFilters();
+    return;
+  }
+  toast(restoring ? `"${label}" vuelve a borradores.` : `"${label}" marcado como descartado.`, 'ok');
 }
 
 async function removeCandidate() {

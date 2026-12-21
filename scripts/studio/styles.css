@@ -117,6 +117,10 @@ textarea {
   color: var(--ok);
 }
 
+.stat.discarded strong {
+  color: var(--muted);
+}
+
 .topbar-actions {
   display: flex;
   align-items: center;
@@ -332,6 +336,20 @@ textarea {
   background: var(--warn);
 }
 
+.dot.discarded {
+  background: transparent;
+  border: 1px solid var(--muted-2);
+}
+
+.item.discarded .item-name {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.item.discarded .item-score {
+  color: var(--muted);
+}
+
 .item-main {
   min-width: 0;
 }
@@ -442,6 +460,12 @@ textarea {
   color: #9db8ff;
   border-color: rgba(122, 162, 255, 0.4);
   background: rgba(122, 162, 255, 0.12);
+}
+
+.badge.discarded {
+  color: var(--muted);
+  border-color: var(--border-strong);
+  background: rgba(255, 255, 255, 0.04);
 }
 
 .issues {

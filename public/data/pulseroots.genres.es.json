@@ -1490,8 +1490,74 @@
                                         "url": "1NmMmiKVXlxwjebU45CKXr"
                                     }
                                 ]
+                            },
+                            {
+                                "style": "Hands Up",
+                                "description": "El Hands Up es un subgénero de la música electrónica de baile que surgió en Europa a finales de los años 90 y alcanzó su máxima popularidad durante los años 2000, especialmente en Alemania, Países Bajos y otros países del centro y norte de Europa. Evolucionó a partir del Eurodance, el Trance y el Hard House, incorporando elementos del Happy Hardcore y el Dance comercial. Se caracteriza por sus ritmos rápidos, generalmente entre 135 y 150 BPM, bombos contundentes de cuatro por cuatro, bajos energéticos, sintetizadores brillantes, melodías muy pegadizas y estribillos vocales de carácter eufórico. Sus producciones suelen incluir cambios melódicos intensos, breakdowns emocionales y drops explosivos, creando un sonido optimista, directo y altamente bailable. Entre sus principales referentes destacan Cascada, Special D., Groove Coverage, Rocco y Manian.",
+                                "example": "Cascada - Everytime We Touch",
+                                "spotify_track_id": "74PyndGWYtfs86n60lAsYW",
+                                "key_artists": [
+                                    {
+                                        "name": "Cascada",
+                                        "url": "0N0d3kjwdY2h7UVuTdJGfp"
+                                    },
+                                    {
+                                        "name": "Basshunter",
+                                        "url": "37DdwREpvvQHmGLFEZ4h0Q"
+                                    },
+                                    {
+                                        "name": "Manian",
+                                        "url": "2zgkC2iqDlq3FcI2B7ChnD"
+                                    }
+                                ],
+                                "wikipedia_url": "https://en.wikipedia.org/wiki/Hands_up_music",
+                                "substyles": []
+                            },
+                            {
+                                "style": "Jumpstyle",
+                                "description": "El Jumpstyle es un género de música electrónica de baile originario de Bélgica y Países Bajos que surgió a finales de los años 90 y alcanzó su mayor popularidad durante la década de los 2000. Evolucionó a partir del Hard House, el Hard Trance y el Hardstyle temprano, desarrollando un sonido contundente y repetitivo especialmente diseñado para acompañar su característico estilo de baile. Se distingue por sus bombos potentes y secos, bajos distorsionados, ritmos marcados de cuatro por cuatro, sintetizadores agresivos y melodías electrónicas directas. Generalmente se mueve entre los 140 y 150 BPM, con estructuras rítmicas muy definidas que facilitan los saltos y movimientos rápidos de piernas propios de su cultura de baile. Su sonido combina energía, contundencia y simplicidad melódica, manteniendo una fuerte conexión con la cultura rave europea. Entre sus principales referentes destacan Jeckyll & Hyde, Patrick Jumpen, DJ Coone, Da Boy Tommy y DJ Furax.",
+                                "example": "Jeckyll & Hyde - Freefall",
+                                "spotify_track_id": "4cii3mtHGXv8t0dE2idvAu",
+                                "key_artists": [
+                                    {
+                                        "name": "DJ Furax",
+                                        "url": "5Fr2hRHMxRV2Lu0Gnov3an"
+                                    },
+                                    {
+                                        "name": "Vorwerk",
+                                        "url": "0JiAaia66Exx0UcsxD4TiC"
+                                    },
+                                    {
+                                        "name": "Chicago Zone",
+                                        "url": "5Odm7MWCcOXFcXIERxtKnH"
+                                    }
+                                ],
+                                "wikipedia_url": "https://en.wikipedia.org/wiki/Jumpstyle",
+                                "substyles": []
                             }
                         ]
+                    },
+                    {
+                        "style": "Hardbass",
+                        "description": "El Hardbass es un subgénero de música electrónica de baile originario de Rusia, especialmente vinculado a San Petersburgo, que surgió a principios de los años 2000 a partir de influencias del Hard House, Hardstyle, UK Garage y la música electrónica de club. Se caracteriza por sus bajos extremadamente contundentes y distorsionados, ritmos rápidos y repetitivos, bombos potentes, percusiones sincopadas y sintetizadores de carácter agresivo. Sus producciones suelen incorporar líneas de bajo muy prominentes, vocales procesadas, samples y melodías sencillas que refuerzan su energía directa y festiva. Asociado a la cultura rave postsoviética y a determinadas expresiones juveniles de Europa del Este, el Hardbass desarrolló una estética propia que combina humor, actitud desenfadada y una fuerte identidad urbana. Entre sus referentes destacan DJ Blyatman, XS Project, DJ Snat, GSPD y Hard Bass School.",
+                        "example": "DJ Blyatman - Slav King",
+                        "spotify_track_id": "1fDBtjWSopzl5iJvWfNyB1",
+                        "key_artists": [
+                            {
+                                "name": "DJ Blyatman",
+                                "url": "6yFfHsTW76VoXts5QDvQgv"
+                            },
+                            {
+                                "name": "Hard Bass School",
+                                "url": "5H8ZNi2r1xkfNC3HRkoOmZ"
+                            },
+                            {
+                                "name": "XS Project",
+                                "url": "7FSj8kD4474FKP2gYjZPos"
+                            }
+                        ],
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Hardbass",
+                        "substyles": []
                     }
                 ]
             },
@@ -1557,6 +1623,28 @@
                     }
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Ambient_techno"
+            },
+            {
+                "style": "Bleep Techno",
+                "description": "El Bleep Techno (o simplemente bleep) es un subgénero regional del techno que se desarrolló a finales de los años ochenta en el norte de Inglaterra, especialmente en Yorkshire. Bautizado por sus melodías minimalistas de sintetizador y sus bleeps cargados de graves, combinaba el techno y el house estadounidenses con la cultura de sound systems británica, el bajo dub y la experimentación temprana con breaks.\n\nImpulsado por proyectos como LFO, Sweet Exorcist, Nightmares on Wax y A Guy Called Gerald, y muy ligado a los primeros años de Warp Records, el bleep techno produjo algunos de los primeros éxitos del techno británico y ayudó a definir la identidad electrónica propia del Reino Unido.",
+                "example": "LFO - LFO",
+                "spotify_track_id": "0x8qbJThHO3JL7KZwEy8dI",
+                "key_artists": [
+                    {
+                        "name": "LFO",
+                        "url": "2M0T4a1pkOC5nifN9W6e9e"
+                    },
+                    {
+                        "name": "Sweet Exorcist",
+                        "url": "1n5Q0UoYwXeQza7ucLqFne"
+                    },
+                    {
+                        "name": "A Guy Called Gerald",
+                        "url": "1TV0WTE9ukywcLGMh4j4iU"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Bleep_techno",
+                "substyles": []
             }
         ]
     },
@@ -3766,6 +3854,28 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "style": "Sambass",
+                        "description": "El Sambass es un estilo de música electrónica originario de Brasil que surgió a finales de los años 90 y alcanzó proyección internacional durante los años 2000. Representa una fusión entre el Drum & Bass británico y las tradiciones musicales brasileñas, especialmente la Samba, la Bossa Nova y la Música Popular Brasileña (MPB). Se caracteriza por sus breakbeats rápidos y sincopados, bajos profundos, percusiones orgánicas y ritmos inspirados en la tradición afrobrasileña. Sus producciones incorporan con frecuencia instrumentos acústicos, guitarras, pianos, vocales en portugués y elementos de jazz y música latina, creando un sonido cálido, melódico y lleno de movimiento. A diferencia de las vertientes más oscuras y agresivas del Drum & Bass, el Sambass suele apostar por una atmósfera más luminosa, sofisticada y orgánica, sin renunciar a la velocidad y energía de la música de baile. Entre sus principales referentes destacan DJ Marky, DJ Patife, XRS, Drumagick y DJ Marky & XRS.",
+                        "example": "Fernanda Porto, DJ Patife - Sambassim",
+                        "spotify_track_id": "0RF618zWAgDcwJub1W6ttm",
+                        "key_artists": [
+                            {
+                                "name": "DJ Marky",
+                                "url": "1rd51IrbtX9DqoU0Zxu4TV"
+                            },
+                            {
+                                "name": "Patife",
+                                "url": "1IUEwhqDbKPL95uG68ccyt"
+                            },
+                            {
+                                "name": "Fernanda Porto",
+                                "url": "01GliotOQOW6gTjIIUEhNR"
+                            }
+                        ],
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Sambass",
+                        "substyles": []
                     }
                 ]
             },
@@ -5353,6 +5463,28 @@
                         ],
                         "wikipedia_url": "https://en.wikipedia.org/wiki/Guaracha",
                         "substyles": []
+                    },
+                    {
+                        "style": "Changa Tuki",
+                        "description": "El Changa Tuki (también documentado como raptor house) es un término paraguas para los sonidos electrónicos underground de club que surgieron en Caracas, Venezuela, a principios de los noventa alrededor de las minitecas. Combina house y techno duros y de raíz tribal con percusión afrovenezolana, ritmos sincopados y una estética de fiesta cruda y muy energética.\n\nImpulsado por DJ Babatr y DJ Yirvin, con difusores internacionales posteriores como Pocz y Pacheco y sellos como Enchufada, el changa tuki se ha convertido en una referencia clave del global bass y de la revisión del club latino.",
+                        "example": "DJ Babatr - To-k",
+                        "spotify_track_id": "01nmmlfOsNn7yNlk0FQarF",
+                        "key_artists": [
+                            {
+                                "name": "DJ Babatr",
+                                "url": "2VAqLzkNHs0cre3T6i1PHD"
+                            },
+                            {
+                                "name": "DJ Yirvin",
+                                "url": "361VFoednF8sLXv2JANF6f"
+                            },
+                            {
+                                "name": "Pocz",
+                                "url": "1totzuhtOYoYiyQFR23JeO"
+                            }
+                        ],
+                        "wikipedia_url": "https://en.wikipedia.org/wiki/Raptor_house",
+                        "substyles": []
                     }
                 ]
             },
@@ -5732,6 +5864,50 @@
                     }
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Dancehall",
+                "substyles": []
+            },
+            {
+                "style": "Coupé-Décalé",
+                "description": "El Coupé-Décalé es un género de música bailable originario de Costa de Marfil a principios de los 2000, que bebe del zouglou y el ndombolo además de otros ritmos africanos. Es un estilo muy percusivo, construido con beats electrónicos contundentes, samples africanos, bajos profundos y frases coreadas o cantadas, pensado para el baile grupal exultante.\n\nImpulsado por DJ y productores como DJ Arafat, DJ Mix Premier, Serge Beynaud y Debordo Leekunfa, el coupé-décalé se convirtió en un sonido dominante en África Occidental y Central francófona y en una gran influencia para el afrobeats y la música de club contemporáneos.",
+                "example": "DJ Arafat - Moto Moto",
+                "spotify_track_id": "2EHvGa5Xvdv5pEMsP6N6Yi",
+                "key_artists": [
+                    {
+                        "name": "DJ Arafat",
+                        "url": "0ipkUaXENFuJxWcCFfXXQ8"
+                    },
+                    {
+                        "name": "Serge Beynaud",
+                        "url": "5ec33wcEQ79fGKDP3SK6D1"
+                    },
+                    {
+                        "name": "Debordo Leekunfa",
+                        "url": "5FifERNGZjGW4axWwm0Q8f"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Coup%C3%A9-d%C3%A9cal%C3%A9",
+                "substyles": []
+            },
+            {
+                "style": "Funkot",
+                "description": "El Funkot (abreviatura de Funky Kota) es un género de música electrónica de baile de Indonesia que surgió en los años noventa. Mezcla house con tempos que suelen ir de 160 a 220 BPM, superpuestos con ritmos de dangdut koplo, melodías regionales indonesias y sintetizadores agudos y eufóricos, a menudo acompañados de bailes rápidos y repetitivos.\n\nImpulsado por propuestas como Barakatak, Jockie Saputra y Ronny Load, el funkot creció a través de la cultura DJ local, las redes sociales y escenas regionales de Java, Sumatra y más allá, hasta convertirse en una de las aportaciones más singulares de Indonesia a la música de club.",
+                "example": "Barakatak - Musiknya Asyik",
+                "spotify_track_id": "235pf7MjqUJDRqq03CoZf9",
+                "key_artists": [
+                    {
+                        "name": "Barakatak",
+                        "url": "1XbhAHOgb6fmUdnNJWP2fK"
+                    },
+                    {
+                        "name": "Ronnie Deja Vu",
+                        "url": "0aoGGJjRMiG3Diq2cTxZ7e"
+                    },
+                    {
+                        "name": "DJ Almira Berto",
+                        "url": "0yp2wTCMNfjbSPU16npqPI"
+                    }
+                ],
+                "wikipedia_url": "https://en.wikipedia.org/wiki/Funkot",
                 "substyles": []
             }
         ]

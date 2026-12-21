@@ -12,6 +12,10 @@ rompe enlaces, redirecciones y señales SEO. La decisión se toma una vez.
 El estado por defecto de un candidato es **no publicado**. No hay prisa: el staging existe
 precisamente para pensar antes de tocar el árbol.
 
+Un género que se decide no incorporar no se borra sin más: se marca como **descartado**
+(`status: "discarded"`) en el panel, con el motivo en las notas. La ficha se conserva
+para no volver a proponerlo y puede recuperarse como borrador si cambia el criterio.
+
 ## Puerta 1: admisión
 
 Seis comprobaciones. Las dos primeras son obligatorias.
