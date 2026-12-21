@@ -3,12 +3,33 @@ import fs from 'fs';
 import path from 'path';
 import { slugify } from '../utils/slug.js';
 import CoffeeLink from './CoffeeLink.astro';
+import { POSTER_PAGE, POSTER_THUMB } from '../data/store.js';
 
 const dataDir = path.resolve(process.cwd(), 'public', 'data');
 const basePath = '/pulse.roots';
 const currentLang = Astro.currentLocale || 'en';
 const langPrefix = currentLang === 'en' ? '' : `${currentLang}/`;
 const now = new Date().getFullYear();
+
+// Footer poster promo: shown on every page except the poster pages themselves
+// (including the post-purchase pages under /posters/).
+const posterLang = currentLang === 'es' ? 'es' : 'en';
+const showPosterPromo = !/\/posters\//.test(Astro.url.pathname);
+const posterCopy = posterLang === 'es'
+  ? {
+      label: 'Póster digital del árbol de géneros',
+      badge: 'TIENDA · PÓSTER DIGITAL',
+      title: 'El árbol de géneros, en póster',
+      text: 'Descarga digital a 300 DPI en 50×70 y 61×91 cm, en español e inglés.',
+      cta: 'Ver el póster',
+    }
+  : {
+      label: 'Digital genre tree poster',
+      badge: 'SHOP · DIGITAL POSTER',
+      title: 'The genre tree, as a poster',
+      text: 'Digital download at 300 DPI in 50×70 and 61×91 cm, Spanish and English.',
+      cta: 'See the poster',
+    };
 
 const t = currentLang === 'es'
   ? {
@@ -115,6 +136,24 @@ try {
 ---
 
 <footer>
+  {showPosterPromo && (
+    <aside class="footer-poster" aria-label={posterCopy.label}>
+      <a class="footer-poster__thumb" href={POSTER_PAGE[posterLang]} tabindex="-1" aria-hidden="true">
+        <img src={POSTER_THUMB[posterLang]} alt="" width="480" height="672" loading="lazy" decoding="async" />
+      </a>
+      <div class="footer-poster__copy">
+        <span class="footer-poster__badge">{posterCopy.badge}</span>
+        <p class="footer-poster__title">{posterCopy.title}</p>
+        <p class="footer-poster__text">{posterCopy.text}</p>
+      </div>
+      <a class="footer-poster__cta" href={POSTER_PAGE[posterLang]}>
+        <i class="bi bi-bag" aria-hidden="true"></i>
+        <span>{posterCopy.cta}</span>
+        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+      </a>
+    </aside>
+  )}
+
   <div id="footer-main">
     <div id="footer-brand">
       <img src={`/pulse.roots/assets/footer-logo.png`} id="footer-logo" alt={t.logoAlt} width="128" height="128" loading="lazy">
@@ -160,3 +199,124 @@ try {
     <p>&copy; {now} PulseRoots. {t.copyright}</p>
   </div>
 </footer>
+
+<style>
+  .footer-poster {
+    max-width: 1400px;
+    margin: 0 auto 44px;
+    padding: 16px 22px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: var(--radius-xl);
+    border: 1px solid rgba(255, 0, 102, 0.35);
+    background:
+      radial-gradient(120% 200% at 0% 0%, rgba(255, 0, 102, 0.2), transparent 55%),
+      linear-gradient(90deg, rgba(255, 0, 102, 0.12), rgba(255, 0, 102, 0.02) 60%, transparent);
+  }
+
+  .footer-poster__thumb {
+    flex: 0 0 auto;
+    display: block;
+    line-height: 0;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+    transform: rotate(-2deg);
+    transition: transform 0.2s ease;
+  }
+
+  .footer-poster__thumb:hover {
+    transform: rotate(0deg) translateY(-1px);
+  }
+
+  .footer-poster__thumb img {
+    display: block;
+    width: 66px;
+    height: auto;
+  }
+
+  .footer-poster__copy {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .footer-poster__badge {
+    display: inline-block;
+    font-size: 0.64rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    color: var(--accent-pink);
+  }
+
+  .footer-poster__title {
+    margin: 2px 0 0;
+    font-size: 1.12rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+    color: var(--text-main);
+  }
+
+  .footer-poster__text {
+    margin: 3px 0 0;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: var(--text-muted);
+  }
+
+  .footer-poster__cta {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: var(--radius-pill);
+    background: var(--accent-pink);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 6px 16px rgba(255, 0, 102, 0.35);
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .footer-poster__cta:hover {
+    background: var(--accent-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(255, 0, 102, 0.45);
+  }
+
+  .footer-poster__cta:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--bg-dark), 0 0 0 5px var(--accent-pink);
+  }
+
+  :global(html.light-mode) .footer-poster__thumb {
+    border-color: rgba(0, 0, 0, 0.12);
+  }
+
+  @media (max-width: 768px) {
+    .footer-poster {
+      margin-bottom: 30px;
+      padding: 12px 14px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-poster__thumb img {
+      width: 50px;
+    }
+
+    .footer-poster__text {
+      font-size: 0.78rem;
+    }
+
+    .footer-poster__cta {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>

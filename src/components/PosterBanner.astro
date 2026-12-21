@@ -1,7 +1,7 @@
 ---
 // Homepage banner that leads to the poster store (or to the poster page while
 // the store URL is not configured in src/data/store.js).
-import { posterHref, posterIsExternal, POSTER_THUMB } from '../data/store.js';
+import { posterIsExternal, POSTER_PAGE, POSTER_THUMB } from '../data/store.js';
 
 interface Props {
   lang?: 'en' | 'es';
@@ -9,8 +9,10 @@ interface Props {
 
 const lang = Astro.props.lang === 'es' ? 'es' : 'en';
 const external = posterIsExternal();
-const href = posterHref(lang);
-const linkAttrs = external ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+// The banner always opens the local product page (poster, gallery and
+// details); the page's main button is the one that goes to the store.
+const href = POSTER_PAGE[lang];
+const linkAttrs = {};
 
 const COPY = {
   es: {
@@ -18,7 +20,7 @@ const COPY = {
     badge: external ? 'NUEVO · PÓSTER DIGITAL' : 'NUEVO · PÓSTER',
     title: 'Llévate el árbol de géneros a tu pared',
     text: 'Descarga digital a 300 DPI: 50 × 70 y 61 × 91 cm, en español e inglés, lista para imprimir.',
-    cta: external ? 'Comprar póster' : 'Ver el póster',
+    cta: 'Ver el póster',
     alt: 'Póster radial del árbol de géneros de música electrónica de PulseRoots',
   },
   en: {
@@ -26,7 +28,7 @@ const COPY = {
     badge: external ? 'NEW · DIGITAL POSTER' : 'NEW · POSTER',
     title: 'Put the genre tree on your wall',
     text: 'Digital download at 300 DPI: 50 × 70 and 61 × 91 cm, in Spanish and English, ready to print.',
-    cta: external ? 'Buy the poster' : 'See the poster',
+    cta: 'See the poster',
     alt: 'PulseRoots radial poster of the electronic music genre tree',
   },
 };
