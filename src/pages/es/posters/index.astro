@@ -10,7 +10,7 @@ const external = posterIsExternal();
 const href = posterHref('es');
 const linkAttrs = external ? { target: '_blank', rel: 'noopener noreferrer' } : {};
 const title = 'Póster del árbol de géneros — Descarga digital | PulseRoots';
-const description = 'Descarga el árbol de géneros de PulseRoots en póster digital a 300 DPI: 15 familias y 310 estilos en 50×70 y 61×91 cm, en español e inglés.';
+const description = 'Descarga el árbol de géneros de PulseRoots en póster digital a 300 DPI: todas las familias y estilos en 50×70 y 61×91 cm, en español e inglés.';
 
 const jsonLd = JSON.stringify({
   "@context": "https://schema.org",
@@ -28,7 +28,7 @@ const jsonLd = JSON.stringify({
       "@type": "Product",
       "@id": `${canonical}#product`,
       "name": "PulseRoots — Póster del árbol de géneros de música electrónica (descarga digital)",
-      "description": "Póster digital del árbol de géneros de música electrónica de PulseRoots: 15 familias y 310 estilos en un diseño radial. PNG a 300 DPI en 50×70 y 61×91 cm más SVG, en español e inglés.",
+      "description": "Póster digital del árbol de géneros de música electrónica de PulseRoots: todas las familias y estilos en un diseño radial. PNG a 300 DPI en 50×70 y 61×91 cm más SVG, en español e inglés.",
       "image": [
         `${SITE}/assets/posters/poster-tree-es.jpg`,
         `${SITE}/assets/posters/poster-zoom-ramas-es.jpg`,
@@ -65,7 +65,7 @@ const jsonLd = JSON.stringify({
       <figure class="poster-page__media">
         <img
           src={POSTER_IMAGE.es}
-          alt="Póster radial del árbol de géneros de música electrónica de PulseRoots: 15 familias y 310 estilos"
+          alt="Póster radial del árbol de géneros de música electrónica de PulseRoots"
           width="1000"
           height="1400"
           loading="eager"
@@ -77,7 +77,7 @@ const jsonLd = JSON.stringify({
         <span class="poster-page__kicker">PULSEROOTS · PÓSTER DIGITAL</span>
         <h1>El árbol de géneros, en póster digital</h1>
         <p class="poster-page__lead">
-          Todo el mapa de la música electrónica en una sola lámina: 15 familias, 310 estilos y
+          Todo el mapa de la música electrónica en una sola lámina: todas las familias, todos los estilos y
           todas sus ramas, dibujados como un árbol radial sobre fondo negro. Lo compras una vez,
           lo descargas al instante y lo imprimes en el tamaño que quieras.
         </p>

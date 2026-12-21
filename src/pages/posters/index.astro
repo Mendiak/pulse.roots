@@ -10,7 +10,7 @@ const external = posterIsExternal();
 const href = posterHref('en');
 const linkAttrs = external ? { target: '_blank', rel: 'noopener noreferrer' } : {};
 const title = 'Genre Tree Poster — Digital Download 300 DPI | PulseRoots';
-const description = 'Download the PulseRoots genre tree as a 300 DPI digital poster: 15 families and 310 electronic music styles in 50×70 and 61×91 cm, ES and EN.';
+const description = 'Download the PulseRoots genre tree as a 300 DPI digital poster: every family and style in 50×70 and 61×91 cm, ES and EN.';
 
 const jsonLd = JSON.stringify({
   "@context": "https://schema.org",
@@ -28,7 +28,7 @@ const jsonLd = JSON.stringify({
       "@type": "Product",
       "@id": `${canonical}#product`,
       "name": "PulseRoots — Electronic Music Genre Tree Poster (digital download)",
-      "description": "Digital poster of the PulseRoots electronic music genre tree: 15 families and 310 styles in a radial layout. 300 DPI PNG in 50×70 and 61×91 cm plus SVG, in Spanish and English.",
+      "description": "Digital poster of the PulseRoots electronic music genre tree: every family and style in a radial layout. 300 DPI PNG in 50×70 and 61×91 cm plus SVG, in Spanish and English.",
       "image": [
         `${SITE}/assets/posters/poster-tree-en.jpg`,
         `${SITE}/assets/posters/poster-zoom-ramas-en.jpg`,
@@ -65,7 +65,7 @@ const jsonLd = JSON.stringify({
       <figure class="poster-page__media">
         <img
           src={POSTER_IMAGE.en}
-          alt="PulseRoots radial poster of the electronic music genre tree: 15 families and 310 styles"
+          alt="PulseRoots radial poster of the electronic music genre tree"
           width="1000"
           height="1400"
           loading="eager"
@@ -77,7 +77,7 @@ const jsonLd = JSON.stringify({
         <span class="poster-page__kicker">PULSEROOTS · DIGITAL POSTER</span>
         <h1>The genre tree, as a digital poster</h1>
         <p class="poster-page__lead">
-          The whole map of electronic music on one print: 15 families, 310 styles and every
+          The whole map of electronic music on one print: every family, every style and every
           branch between them, drawn as a radial tree on a black background. Buy it once,
           download it instantly and print it at the size you want.
         </p>

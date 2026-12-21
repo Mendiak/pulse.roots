@@ -40,13 +40,13 @@ export const POSTER_GALLERY = {
     { src: '/pulse.roots/assets/posters/poster-zoom-detalle-en.jpg', caption: 'Families, branches and styles' },
     { src: '/pulse.roots/assets/posters/poster-zoom-ramas-en.jpg', caption: 'Intermediate branches with their names' },
     { src: '/pulse.roots/assets/posters/poster-zoom-estilos-en.jpg', caption: 'Style labels on the outer ring' },
-    { src: '/pulse.roots/assets/posters/poster-zoom-centro-en.jpg', caption: 'Centre: 15 families · 310 styles' },
+    { src: '/pulse.roots/assets/posters/poster-zoom-centro-en.jpg', caption: 'Centre: PulseRoots emblem' },
   ],
   es: [
     { src: '/pulse.roots/assets/posters/poster-zoom-detalle-es.jpg', caption: 'Familias, ramas y estilos' },
     { src: '/pulse.roots/assets/posters/poster-zoom-ramas-es.jpg', caption: 'Ramas intermedias con sus nombres' },
     { src: '/pulse.roots/assets/posters/poster-zoom-estilos-es.jpg', caption: 'Etiquetas de estilos en el anillo exterior' },
-    { src: '/pulse.roots/assets/posters/poster-zoom-centro-es.jpg', caption: 'Centro: 15 familias · 310 estilos' },
+    { src: '/pulse.roots/assets/posters/poster-zoom-centro-es.jpg', caption: 'Centro: emblema de PulseRoots' },
   ],
 };
 
