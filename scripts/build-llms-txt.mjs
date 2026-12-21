@@ -69,7 +69,7 @@ const lines = [
   '',
   '## Start here',
   '',
-  '- [Home: interactive genre map](https://mendiak.github.io/pulse.roots/) — the treemap of the 14 families, with search and an alphabetised index.',
+  '- [Home: interactive genre map](https://mendiak.github.io/pulse.roots/) - the treemap of the ' + enFamilies.length + ' families, with search and an alphabetised index.',
   `- [All electronic music genres](${SITE}/genres/) — ${totalEn} styles and substyles across ${enFamilies.length} families.`,
   ...guideLines,
   `- [A–Z index of every style](${SITE}/sitemap/) — alphabetical and hierarchical listing.`,

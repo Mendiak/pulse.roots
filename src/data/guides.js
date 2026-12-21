@@ -139,7 +139,7 @@ export const guides = [
         },
         {
           q: 'How many electronic music genres are there?',
-          a: 'There is no official number, because the boundaries are argued over and new scenes appear every year. PulseRoots documents more than 300 styles and substyles across 14 families, from early tape music to hyperpop, phonk and amapiano.',
+          a: 'There is no official number, because the boundaries are argued over and new scenes appear every year. PulseRoots documents more than 300 styles and substyles across 15 families, from early tape music to hyperpop, phonk and amapiano.',
         },
         {
           q: 'Why are there so many subgenres of electronic music?',
@@ -243,7 +243,7 @@ export const guides = [
         },
         {
           q: '¿Cuántos tipos de música electrónica hay?',
-          a: 'No hay una cifra oficial, porque los límites se discuten y cada año aparecen escenas nuevas. PulseRoots documenta más de 300 estilos y subestilos repartidos en 14 familias, desde la música de cinta temprana hasta el hyperpop, el phonk o el amapiano.',
+          a: 'No hay una cifra oficial, porque los límites se discuten y cada año aparecen escenas nuevas. PulseRoots documenta más de 300 estilos y subestilos repartidos en 15 familias, desde la música de cinta temprana hasta el hyperpop, el phonk o el amapiano.',
         },
         {
           q: '¿Por qué hay tantos subgéneros de música electrónica?',
@@ -254,14 +254,14 @@ export const guides = [
   },
   {
     slug: 'types-of-electronic-music',
-    updated: '2026-11-11',
+    updated: '2026-12-21',
     en: {
-      title: 'Electronic Music: Types, Genres and the 14 Families | PulseRoots',
+      title: 'Electronic Music: Types, Genres and the 15 Families | PulseRoots',
       description:
-        'Electronic music explained: what it is, how its types and genres relate, and the 14 families of the genre tree, from techno and house to ambient and bass music.',
-      h1: 'Electronic music: types, genres and the 14 families',
+        'Electronic music explained: what it is, how its types and genres relate, and the 15 families of the genre tree, from techno and house to ambient and bass music.',
+      h1: 'Electronic music: types, genres and the 15 families',
       lead:
-        'Electronic music is music built primarily from electronic instruments and technology: synthesizers, drum machines, samplers and software. There is no official count of its genres, and any list you find will disagree with the next one. What can be done is to group styles by what they actually share: an origin, a tempo range, a set of machines and a scene. These are the 14 families PulseRoots uses, and why each one holds together. If you would rather start from the list, the <a href="/pulse.roots/genres/">catalogue of electronic music genres</a> has every style in the tree.',
+        'Electronic music is music built primarily from electronic instruments and technology: synthesizers, drum machines, samplers and software. There is no official count of its genres, and any list you find will disagree with the next one. What can be done is to group styles by what they actually share: an origin, a tempo range, a set of machines and a scene. These are the 15 families PulseRoots uses, and why each one holds together. If you would rather start from the list, the <a href="/pulse.roots/genres/">catalogue of electronic music genres</a> has every style in the tree.',
       updatedLabel: 'Last updated',
       timelineHeading: 'What happened',
       familiesIntro:
@@ -286,15 +286,15 @@ export const guides = [
           ],
         },
         {
-          id: 'the-14-families',
-          heading: 'The 14 families, in four groups',
+          id: 'the-15-families',
+          heading: 'The 15 families, in four groups',
           standfirst:
-            'PulseRoots groups 300+ styles into 14 families. They are easier to remember in four blocks: dancefloor, bass, listening and fusion.',
+            'PulseRoots groups 300+ styles into 15 families. They are easier to remember in four blocks: dancefloor, bass, listening and fusion.',
           from: 0,
           to: 0,
           paragraphs: [
             '<strong>Dancefloor.</strong> <a href="/pulse.roots/genres/techno/">Techno</a> and <a href="/pulse.roots/genres/house/">house</a> are the two structural pillars, both born in the United States in the early 1980s. <a href="/pulse.roots/genres/trance/">Trance</a> grew out of European clubs in the early 1990s, <a href="/pulse.roots/genres/electro/">electro</a> comes from the Bronx meeting Kraftwerk, and <a href="/pulse.roots/genres/disco/">disco</a> is the 1970s root that gave electronic music a dancefloor in the first place.',
-            '<strong>Bass.</strong> <a href="/pulse.roots/genres/bass-music/">Bass music</a> is the UK continuum: jungle turning into <a href="/pulse.roots/genres/bass-music/drum-and-bass/">drum and bass</a>, <a href="/pulse.roots/genres/bass-music/dubstep/">dubstep</a> splitting into a dozen branches, plus <a href="/pulse.roots/genres/bass-music/phonk/">phonk</a> and <a href="/pulse.roots/genres/bass-music/future-bass/">future bass</a>. <a href="/pulse.roots/genres/breakbeat/">Breakbeat</a> covers the styles built on a broken drum pattern rather than a four-to-the-floor kick.',
+            '<strong>Bass.</strong> <a href="/pulse.roots/genres/bass-music/">Bass music</a> is the UK continuum: jungle turning into <a href="/pulse.roots/genres/bass-music/drum-and-bass/">drum and bass</a>, <a href="/pulse.roots/genres/bass-music/dubstep/">dubstep</a> splitting into a dozen branches, plus <a href="/pulse.roots/genres/bass-music/phonk/">phonk</a> and <a href="/pulse.roots/genres/bass-music/future-bass/">future bass</a>. <a href="/pulse.roots/genres/breakbeat/">Breakbeat</a> covers the styles built on a broken drum pattern rather than a four-to-the-floor kick. <a href="/pulse.roots/genres/dub/">Dub</a> is the Jamaican sound-system lineage where the mixing desk became an instrument.',
             '<strong>Listening.</strong> <a href="/pulse.roots/genres/ambient/">Ambient</a> treats music as a room rather than a song. <a href="/pulse.roots/genres/chill-out/">Chill-out</a> collects downtempo and trip-hop. <a href="/pulse.roots/genres/experimental/">Experimental</a> is the academic and avant-garde branch, from tape music to noise and <a href="/pulse.roots/genres/experimental/idm-intelligent-dance-music/">IDM</a>.',
             '<strong>Fusion.</strong> <a href="/pulse.roots/genres/pop-and-rock-fusion/">Pop and rock fusion</a> covers electronic pop, <a href="/pulse.roots/genres/pop-and-rock-fusion/hyperpop/">hyperpop</a> and industrial rock. <a href="/pulse.roots/genres/funk-and-soul-fusion/">Funk and soul fusion</a> connects house and hip hop to jazz and soul. <a href="/pulse.roots/genres/global-club/">Global club</a> gathers the regional scenes - <a href="/pulse.roots/genres/house/kwaito/amapiano/">amapiano</a>, reggaeton, baile funk, Afrobeats - that now circulate globally. <a href="/pulse.roots/genres/industrial-and-post-industrial/">Industrial and post-industrial</a> is the darkest branch, from Throbbing Gristle to witch house.',
           ],
@@ -342,11 +342,11 @@ export const guides = [
       faq: [
         {
           q: 'How many types of electronic music are there?',
-          a: 'There is no official number. PulseRoots documents 307 styles and substyles across 14 families, from early tape and experimental music to hyperpop, phonk and amapiano. Other catalogues count differently because the boundaries are argued over and new scenes appear every year.',
+          a: 'There is no official number. PulseRoots documents 310 styles and substyles across 15 families, from early tape and experimental music to hyperpop, phonk and amapiano. Other catalogues count differently because the boundaries are argued over and new scenes appear every year.',
         },
         {
           q: 'What are the main types of electronic music?',
-          a: 'The broad families are techno, house, trance, ambient, bass music, breakbeat, electro, disco, chill-out, experimental, industrial and post-industrial, pop and rock fusion, funk and soul fusion, and global club. Each one branches into styles and substyles with their own artists and example tracks.',
+          a: 'The broad families are techno, house, trance, ambient, bass music, breakbeat, electro, disco, chill-out, experimental, industrial and post-industrial, pop and rock fusion, funk and soul fusion, dub, and global club. Each one branches into styles and substyles with their own artists and example tracks.',
         },
         {
           q: 'Is EDM a type of electronic music?',
@@ -363,12 +363,12 @@ export const guides = [
       ],
     },
     es: {
-      title: 'Tipos de música electrónica: guía de las 14 familias | PulseRoots',
+      title: 'Tipos de música electrónica: guía de las 15 familias | PulseRoots',
       description:
-        'Qué tipos de música electrónica existen y cómo se relacionan: las 14 familias del árbol, del techno y el house al ambient, el bass o el global club.',
-      h1: 'Tipos de música electrónica: cómo se organizan las 14 familias',
+        'Qué tipos de música electrónica existen y cómo se relacionan: las 15 familias del árbol, del techno y el house al ambient, el bass o el global club.',
+      h1: 'Tipos de música electrónica: cómo se organizan las 15 familias',
       lead:
-        'La música electrónica es música creada principalmente con instrumentos y tecnología electrónicos: sintetizadores, cajas de ritmos, samplers y software. No hay una cifra oficial de sus géneros, y cualquier lista que encuentres contradirá a la siguiente. Lo que sí se puede hacer es agrupar los estilos por lo que comparten de verdad: un origen, un rango de tempo, unas máquinas y una escena. Estas son las 14 familias que usa PulseRoots y por qué cada una se sostiene. Si prefieres empezar por la lista, el <a href="/pulse.roots/es/genres/">catálogo de géneros de música electrónica</a> tiene todos los estilos del árbol.',
+        'La música electrónica es música creada principalmente con instrumentos y tecnología electrónicos: sintetizadores, cajas de ritmos, samplers y software. No hay una cifra oficial de sus géneros, y cualquier lista que encuentres contradirá a la siguiente. Lo que sí se puede hacer es agrupar los estilos por lo que comparten de verdad: un origen, un rango de tempo, unas máquinas y una escena. Estas son las 15 familias que usa PulseRoots y por qué cada una se sostiene. Si prefieres empezar por la lista, el <a href="/pulse.roots/es/genres/">catálogo de géneros de música electrónica</a> tiene todos los estilos del árbol.',
       updatedLabel: 'Última actualización',
       timelineHeading: 'Qué pasó',
       familiesIntro:
@@ -393,15 +393,15 @@ export const guides = [
           ],
         },
         {
-          id: 'las-14-familias',
-          heading: 'Las 14 familias, en cuatro bloques',
+          id: 'las-15-familias',
+          heading: 'Las 15 familias, en cuatro bloques',
           standfirst:
-            'PulseRoots agrupa más de 300 estilos en 14 familias. Se recuerdan mejor en cuatro bloques: pista de baile, bass, escucha y fusión.',
+            'PulseRoots agrupa más de 300 estilos en 15 familias. Se recuerdan mejor en cuatro bloques: pista de baile, bass, escucha y fusión.',
           from: 0,
           to: 0,
           paragraphs: [
             '<strong>Pista de baile.</strong> El <a href="/pulse.roots/es/genres/techno/">techno</a> y el <a href="/pulse.roots/es/genres/house/">house</a> son los dos pilares estructurales, ambos nacidos en Estados Unidos a principios de los ochenta. El <a href="/pulse.roots/es/genres/trance/">trance</a> salió de los clubs europeos a principios de los noventa, el <a href="/pulse.roots/es/genres/electro/">electro</a> viene del Bronx cruzado con Kraftwerk, y el <a href="/pulse.roots/es/genres/disco/">disco</a> es la raíz de los setenta que le dio a la música electrónica una pista de baile.',
-            '<strong>Bass.</strong> El <a href="/pulse.roots/es/genres/bass-music/">bass music</a> es el continuum británico: el jungle convertido en <a href="/pulse.roots/es/genres/bass-music/drum-and-bass/">drum and bass</a>, el <a href="/pulse.roots/es/genres/bass-music/dubstep/">dubstep</a> dividido en una docena de ramas, más el <a href="/pulse.roots/es/genres/bass-music/phonk/">phonk</a> y el <a href="/pulse.roots/es/genres/bass-music/future-bass/">future bass</a>. El <a href="/pulse.roots/es/genres/breakbeat/">breakbeat</a> reúne los estilos construidos sobre un patrón de batería roto en vez de un bombo a cuatro tiempos.',
+            '<strong>Bass.</strong> El <a href="/pulse.roots/es/genres/bass-music/">bass music</a> es el continuum británico: el jungle convertido en <a href="/pulse.roots/es/genres/bass-music/drum-and-bass/">drum and bass</a>, el <a href="/pulse.roots/es/genres/bass-music/dubstep/">dubstep</a> dividido en una docena de ramas, más el <a href="/pulse.roots/es/genres/bass-music/phonk/">phonk</a> y el <a href="/pulse.roots/es/genres/bass-music/future-bass/">future bass</a>. El <a href="/pulse.roots/es/genres/breakbeat/">breakbeat</a> reúne los estilos construidos sobre un patrón de batería roto en vez de un bombo a cuatro tiempos. El <a href="/pulse.roots/es/genres/dub/">dub</a> es el linaje jamaicano de los sound systems, donde la mesa de mezclas se convirtió en instrumento.',
             '<strong>Escucha.</strong> El <a href="/pulse.roots/es/genres/ambient/">ambient</a> trata la música como una habitación y no como una canción. El <a href="/pulse.roots/es/genres/chill-out/">chill-out</a> recoge el downtempo y el trip-hop. Lo <a href="/pulse.roots/es/genres/experimental/">experimental</a> es la rama académica y de vanguardia, de la música de cinta al ruido y al <a href="/pulse.roots/es/genres/experimental/idm-intelligent-dance-music/">IDM</a>.',
             '<strong>Fusión.</strong> <a href="/pulse.roots/es/genres/pop-and-rock-fusion/">Pop and rock fusion</a> cubre el pop electrónico, el <a href="/pulse.roots/es/genres/pop-and-rock-fusion/hyperpop/">hyperpop</a> y el rock industrial. <a href="/pulse.roots/es/genres/funk-and-soul-fusion/">Funk and soul fusion</a> conecta el house y el hip hop con el jazz y el soul. <a href="/pulse.roots/es/genres/global-club/">Global club</a> reúne las escenas regionales -el <a href="/pulse.roots/es/genres/house/kwaito/amapiano/">amapiano</a>, el reggaeton, el baile funk, el afrobeats- que hoy circulan globalmente. <a href="/pulse.roots/es/genres/industrial-and-post-industrial/">Industrial and post-industrial</a> es la rama más oscura, de Throbbing Gristle al witch house.',
           ],
@@ -449,11 +449,11 @@ export const guides = [
       faq: [
         {
           q: '¿Cuántos tipos de música electrónica hay?',
-          a: 'No hay una cifra oficial. PulseRoots documenta 307 estilos y subestilos en 14 familias, desde la música de cinta y lo experimental hasta el hyperpop, el phonk o el amapiano. Otros catálogos cuentan distinto porque los límites se discuten y cada año aparecen escenas nuevas.',
+          a: 'No hay una cifra oficial. PulseRoots documenta 310 estilos y subestilos en 15 familias, desde la música de cinta y lo experimental hasta el hyperpop, el phonk o el amapiano. Otros catálogos cuentan distinto porque los límites se discuten y cada año aparecen escenas nuevas.',
         },
         {
           q: '¿Cuáles son los principales tipos de música electrónica?',
-          a: 'Las familias amplias son techno, house, trance, ambient, bass music, breakbeat, electro, disco, chill-out, experimental, industrial y post-industrial, pop and rock fusion, funk and soul fusion y global club. Cada una se ramifica en estilos y subestilos con sus artistas y pistas de ejemplo.',
+          a: 'Las familias amplias son techno, house, trance, ambient, bass music, breakbeat, electro, disco, chill-out, experimental, industrial y post-industrial, pop and rock fusion, funk and soul fusion, dub y global club. Cada una se ramifica en estilos y subestilos con sus artistas y pistas de ejemplo.',
         },
         {
           q: '¿El EDM es un tipo de música electrónica?',

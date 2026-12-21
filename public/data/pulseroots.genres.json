@@ -4641,6 +4641,50 @@
         ]
     },
     {
+        "style": "Dub",
+        "description": "Dub is a music genre originating in Jamaica that emerged in the late 1960s and early 1970s as an experimental evolution of Reggae. It developed through the reinterpretation of original recordings into instrumental versions and alternative mixes, where producers and sound engineers began treating the mixing desk as a musical instrument. It is characterized by deep, dominant basslines, syncopated drum patterns, hypnotic rhythms and extensive sound manipulation through echo, reverb, delay and spatial effects. Vocals, instruments and percussion are frequently stripped away, rearranged and reintroduced, creating dynamic, atmospheric and psychedelic compositions. Pioneering figures such as King Tubby, Lee \"Scratch\" Perry and Augustus Pablo played a fundamental role in shaping the genre. Dub not only transformed Reggae production but also laid the foundations for numerous subsequent musical movements, profoundly influencing Electronic Music, Ambient, Trip-Hop, Downtempo, Jungle and global sound system culture.",
+        "example": "King Tubby - Dub From The Roots",
+        "spotify_track_id": "5e59hbW92JjVoqf2fnBSWy",
+        "key_artists": [
+            {
+                "name": "King Tubby",
+                "url": "1AMMMSq3rJdZtFGnBXEkz7"
+            },
+            {
+                "name": "Lee \"Scratch\" Perry",
+                "url": "1TsG4AumsMt1Tcq2nHpov9"
+            },
+            {
+                "name": "Augustus Pablo",
+                "url": "5WwEQwX3ruZofwDDqtOXwI"
+            }
+        ],
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
+        "substyles": [
+            {
+                "style": "Steppers / Digital Dub",
+                "description": "Steppers (also called steppers dub or digital dub) is the UK-grown branch of dub that emerged in the 1980s and 1990s from sound-system culture in cities such as London, Leicester and Leeds. It is characterized by a heavy four-on-the-floor kick, deep sub-bass, militant snare rolls, dub sirens and dense echo effects, often built with digital equipment and played at high volume on custom rigs.\n\nPioneered and spread by Jah Shaka, Channel One Sound System and Iration Steppas, and produced by acts such as Alpha & Omega, Vibronics and Zion Train, steppers became the rhythmic bridge between classic Jamaican dub and modern bass music.",
+                "example": "Iration Steppas - What's Wrong",
+                "spotify_track_id": "33PgzKBPkTBJxHDalNsR8V",
+                "key_artists": [
+                    {
+                        "name": "Jah Shaka",
+                        "url": "3UdoO8DiElu02b95ig57cC"
+                    },
+                    {
+                        "name": "Iration Steppas",
+                        "url": "0wDFiWgPfBeW7x5kVPBYTW"
+                    },
+                    {
+                        "name": "Alpha & Omega",
+                        "url": "4f5zpAAnOOsuhsX6LaLNfl"
+                    }
+                ],
+                "substyles": []
+            }
+        ]
+    },
+    {
         "style": "Breakbeat",
         "description": "Breakbeat is electronic music built on a broken drum pattern instead of the four-to-the-floor kick that runs through house and techno. The source material is the drum break: funk and soul records sampled and re-sequenced, which is why the rhythms swing and stumble rather than march. The UK made it a genre of its own in the early 1990s, when breakbeat hardcore split into jungle on one side and big beat on the other. This family covers acid breaks, Baltimore club, big beat, breakbeat hardcore, broken beat, nu skool breaks and psychedelic breakbeat: styles that share a rhythmic idea but not a tempo, a decade or a city.",
         "example": "The Future Sound Of London - Papua New Guinea",
@@ -5908,28 +5952,6 @@
                     }
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Funkot",
-                "substyles": []
-            },
-            {
-                "style": "Dub",
-                "description": "Dub is a music genre originating in Jamaica that emerged in the late 1960s and early 1970s as an experimental evolution of Reggae. It developed through the reinterpretation of original recordings into instrumental versions and alternative mixes, where producers and sound engineers began treating the mixing desk as a musical instrument. It is characterized by deep, dominant basslines, syncopated drum patterns, hypnotic rhythms and extensive sound manipulation through echo, reverb, delay and spatial effects. Vocals, instruments and percussion are frequently stripped away, rearranged and reintroduced, creating dynamic, atmospheric and psychedelic compositions. Pioneering figures such as King Tubby, Lee \"Scratch\" Perry and Augustus Pablo played a fundamental role in shaping the genre. Dub not only transformed Reggae production but also laid the foundations for numerous subsequent musical movements, profoundly influencing Electronic Music, Ambient, Trip-Hop, Downtempo, Jungle and global sound system culture.",
-                "example": "King Tubby - Dub From The Roots",
-                "spotify_track_id": "5e59hbW92JjVoqf2fnBSWy",
-                "key_artists": [
-                    {
-                        "name": "King Tubby",
-                        "url": "1AMMMSq3rJdZtFGnBXEkz7"
-                    },
-                    {
-                        "name": "Lee \"Scratch\" Perry",
-                        "url": "1TsG4AumsMt1Tcq2nHpov9"
-                    },
-                    {
-                        "name": "Augustus Pablo",
-                        "url": "5WwEQwX3ruZofwDDqtOXwI"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
                 "substyles": []
             }
         ]

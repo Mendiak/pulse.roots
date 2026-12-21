@@ -25,17 +25,17 @@ const COPY = {
     kicker: 'PULSEROOTS · ELECTRONIC MUSIC GENRE TREE',
     styles: 'styles',
     branches: 'branches',
-    all: '307 styles across 14 families',
+    all: ({ families, styles }) => `${styles} styles across ${families} families`,
     alt: name => `${name}: its styles and substyles on the PulseRoots electronic music genre tree`,
-    altAll: 'The PulseRoots electronic music genre tree: 14 families and 307 styles',
+    altAll: ({ families, styles }) => `The PulseRoots electronic music genre tree: ${families} families and ${styles} styles`,
   },
   es: {
     kicker: 'PULSEROOTS · ÁRBOL DE GÉNEROS DE MÚSICA ELECTRÓNICA',
     styles: 'estilos',
     branches: 'ramas',
-    all: '307 estilos en 14 familias',
+    all: ({ families, styles }) => `${styles} estilos en ${families} familias`,
     alt: name => `${name}: sus estilos y subestilos en el árbol de géneros de PulseRoots`,
-    altAll: 'El árbol de géneros de música electrónica de PulseRoots: 14 familias y 307 estilos',
+    altAll: ({ families, styles }) => `El árbol de géneros de música electrónica de PulseRoots: ${families} familias y ${styles} estilos`,
   },
 };
 
@@ -125,7 +125,7 @@ function familyCard({ name, styleCount, subCount }, copy) {
   </svg>`;
 }
 
-function overviewCard(families, copy) {
+function overviewCard(families, copy, totals) {
   const cx = 600;
   const cy = 380;
   const radiusInner = 108;
@@ -162,10 +162,10 @@ function overviewCard(families, copy) {
     <rect width="${WIDTH}" height="${HEIGHT}" fill="url(#bg)"/>
     <circle cx="${cx}" cy="${cy}" r="330" fill="url(#glow)"/>
     <text x="600" y="62" font-family="${FONT}" font-size="17" letter-spacing="2.5" fill="${PINK}" text-anchor="middle">${escapeXml(copy.kicker)}</text>
-    <text x="600" y="112" font-family="${FONT}" font-size="38" font-weight="700" fill="${TEXT}" text-anchor="middle">${escapeXml(copy.all)}</text>
+    <text x="600" y="112" font-family="${FONT}" font-size="38" font-weight="700" fill="${TEXT}" text-anchor="middle">${escapeXml(copy.all(totals))}</text>
     <g>${nodes}</g>
     <circle cx="${cx}" cy="${cy}" r="58" fill="none" stroke="${PINK}" stroke-width="2"/>
-    <text x="${cx}" y="${cy + 2}" font-family="${FONT}" font-size="38" font-weight="700" fill="${TEXT}" text-anchor="middle">307</text>
+    <text x="${cx}" y="${cy + 2}" font-family="${FONT}" font-size="38" font-weight="700" fill="${TEXT}" text-anchor="middle">${totals.styles}</text>
     <text x="${cx}" y="${cy + 26}" font-family="${FONT}" font-size="14" fill="${MUTED}" text-anchor="middle">${copy.styles}</text>
   </svg>`;
 }
@@ -206,7 +206,12 @@ async function main() {
       images.push(`family-${family.slug}-${lang}`);
     }
 
-    await write(`overview-${lang}`, overviewCard(prepared, copy));
+    const totals = {
+      families: prepared.length,
+      styles: prepared.reduce((sum, family) => sum + family.subCount, 0),
+    };
+
+    await write(`overview-${lang}`, overviewCard(prepared, copy, totals));
     images.push(`overview-${lang}`);
   }
 

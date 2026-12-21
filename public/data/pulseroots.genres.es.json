@@ -4641,6 +4641,50 @@
         ]
     },
     {
+        "style": "Dub",
+        "description": "El Dub es un género musical originario de Jamaica que surgió a finales de los años 60 y principios de los 70 como una evolución experimental del Reggae. Nació de la reinterpretación de grabaciones originales mediante versiones instrumentales y mezclas alternativas, en las que los productores y técnicos de sonido comenzaron a tratar la mesa de mezclas como un instrumento musical. Se caracteriza por sus líneas de bajo profundas y dominantes, baterías sincopadas, ritmos hipnóticos y una manipulación sonora basada en ecos, reverberaciones, delays y efectos espaciales. Es habitual eliminar y reintroducir fragmentos de voces, instrumentos y percusiones, creando composiciones dinámicas, atmosféricas y psicodélicas. Figuras pioneras como King Tubby, Lee \"Scratch\" Perry y Augustus Pablo fueron fundamentales en su desarrollo. El Dub no solo transformó la producción del Reggae, sino que sentó las bases de numerosas corrientes posteriores, influyendo profundamente en la música electrónica, el Ambient, el Trip-Hop, el Downtempo, el Jungle y la cultura de los sound systems.",
+        "example": "King Tubby - Dub From The Roots",
+        "spotify_track_id": "5e59hbW92JjVoqf2fnBSWy",
+        "key_artists": [
+            {
+                "name": "King Tubby",
+                "url": "1AMMMSq3rJdZtFGnBXEkz7"
+            },
+            {
+                "name": "Lee \"Scratch\" Perry",
+                "url": "1TsG4AumsMt1Tcq2nHpov9"
+            },
+            {
+                "name": "Augustus Pablo",
+                "url": "5WwEQwX3ruZofwDDqtOXwI"
+            }
+        ],
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
+        "substyles": [
+            {
+                "style": "Steppers / Digital Dub",
+                "description": "El Steppers (también llamado steppers dub o digital dub) es la rama británica del dub que surgió en los años ochenta y noventa de la cultura de sound systems de ciudades como Londres, Leicester y Leeds. Se caracteriza por un bombo contundente a cuatro por cuatro, subgraves profundos, redobles de caja marciales, sirenas de dub y densos efectos de eco, a menudo construidos con equipos digitales y reproducidos a gran volumen en equipos personalizados.\n\nImpulsado y difundido por Jah Shaka, Channel One Sound System e Iration Steppas, y producido por proyectos como Alpha & Omega, Vibronics y Zion Train, el steppers se convirtió en el puente rítmico entre el dub clásico jamaicano y el bass music moderno.",
+                "example": "Iration Steppas - What's Wrong",
+                "spotify_track_id": "33PgzKBPkTBJxHDalNsR8V",
+                "key_artists": [
+                    {
+                        "name": "Jah Shaka",
+                        "url": "3UdoO8DiElu02b95ig57cC"
+                    },
+                    {
+                        "name": "Iration Steppas",
+                        "url": "0wDFiWgPfBeW7x5kVPBYTW"
+                    },
+                    {
+                        "name": "Alpha & Omega",
+                        "url": "4f5zpAAnOOsuhsX6LaLNfl"
+                    }
+                ],
+                "substyles": []
+            }
+        ]
+    },
+    {
         "style": "Breakbeat",
         "description": "El breakbeat es música electrónica construida sobre un patrón de batería roto en lugar del bombo a cuatro tiempos que recorre el house y el techno. La materia prima es el break: discos de funk y soul sampleados y re-secuenciados, y por eso los ritmos balancean y tropiezan en vez de marchar. El Reino Unido lo convirtió en género propio a principios de los noventa, cuando el breakbeat hardcore se partió en jungle por un lado y big beat por el otro. Esta familia reúne acid breaks, Baltimore club, big beat, breakbeat hardcore, broken beat, nu skool breaks y psychedelic breakbeat: estilos que comparten una idea rítmica pero no un tempo, una década ni una ciudad.",
         "example": "The Future Sound Of London - Papua New Guinea",
@@ -5908,28 +5952,6 @@
                     }
                 ],
                 "wikipedia_url": "https://en.wikipedia.org/wiki/Funkot",
-                "substyles": []
-            },
-            {
-                "style": "Dub",
-                "description": "El Dub es un género musical originario de Jamaica que surgió a finales de los años 60 y principios de los 70 como una evolución experimental del Reggae. Nació de la reinterpretación de grabaciones originales mediante versiones instrumentales y mezclas alternativas, en las que los productores y técnicos de sonido comenzaron a tratar la mesa de mezclas como un instrumento musical. Se caracteriza por sus líneas de bajo profundas y dominantes, baterías sincopadas, ritmos hipnóticos y una manipulación sonora basada en ecos, reverberaciones, delays y efectos espaciales. Es habitual eliminar y reintroducir fragmentos de voces, instrumentos y percusiones, creando composiciones dinámicas, atmosféricas y psicodélicas. Figuras pioneras como King Tubby, Lee \"Scratch\" Perry y Augustus Pablo fueron fundamentales en su desarrollo. El Dub no solo transformó la producción del Reggae, sino que sentó las bases de numerosas corrientes posteriores, influyendo profundamente en la música electrónica, el Ambient, el Trip-Hop, el Downtempo, el Jungle y la cultura de los sound systems.",
-                "example": "King Tubby - Dub From The Roots",
-                "spotify_track_id": "5e59hbW92JjVoqf2fnBSWy",
-                "key_artists": [
-                    {
-                        "name": "King Tubby",
-                        "url": "1AMMMSq3rJdZtFGnBXEkz7"
-                    },
-                    {
-                        "name": "Lee \"Scratch\" Perry",
-                        "url": "1TsG4AumsMt1Tcq2nHpov9"
-                    },
-                    {
-                        "name": "Augustus Pablo",
-                        "url": "5WwEQwX3ruZofwDDqtOXwI"
-                    }
-                ],
-                "wikipedia_url": "https://en.wikipedia.org/wiki/Dub_music",
                 "substyles": []
             }
         ]
