@@ -28,7 +28,7 @@ function familyList(lang) {
     .map(family => {
       const name = family.style || family.name;
       if (!name) return null;
-      const styles = flattenGenres(family.substyles || [], lang).length + 1;
+      const styles = flattenGenres(family.substyles || [], lang).length;
       return { name, slug: slugify(name), styles };
     })
     .filter(Boolean)

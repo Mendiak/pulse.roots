@@ -16,7 +16,7 @@ const families = loadGenres('en')
     return {
       name,
       slug: slugify(name),
-      count: styles.length + 1,
+      count: styles.length,
       description: description.length > 180
         ? `${description.slice(0, 177).replace(/\s+\S*$/, '')}...`
         : description,
@@ -92,7 +92,7 @@ const jsonLd = JSON.stringify({
 
 <BaseLayout
   title={`Electronic Music Genres: All ${totalStyles} Styles in ${families.length} Families | PulseRoots`}
-  description={`The complete list of electronic music genres: ${totalStyles} styles and substyles in ${families.length} families, from Techno, House and Trance to Ambient, Bass and Experimental.`}
+  description={`The complete list of ${totalStyles} electronic music genres and subgenres in ${families.length} families, from techno and house to ambient, bass music and experimental.`}
   canonical={canonical}
   jsonLd={jsonLd}
   ogImage={`${SITE}/assets/maps/overview-en.jpg`}
@@ -104,7 +104,7 @@ const jsonLd = JSON.stringify({
     <article id="genres-hub" class="container">
       <h1>Electronic music genres: the complete list and family tree</h1>
       <p class="genres-lead">
-        PulseRoots groups {totalStyles}+ electronic music styles into {families.length} families.
+        PulseRoots groups {totalStyles} electronic music styles and substyles into {families.length} families.
         Start with a family to see how its styles and substyles evolved, or open the
         <a href="/pulse.roots/sitemap/">alphabetical list of every genre</a>.
       </p>
@@ -126,7 +126,7 @@ const jsonLd = JSON.stringify({
 
       <ul class="genres-stats">
         <li><strong>{families.length}</strong><span>families</span></li>
-        <li><strong>{totalStyles}+</strong><span>styles &amp; substyles</span></li>
+        <li><strong>{totalStyles}</strong><span>styles &amp; substyles</span></li>
         <li><strong>1</strong><span>example track per genre</span></li>
       </ul>
 

@@ -42,7 +42,7 @@ const families = loadGenres(lang)
     return {
       name,
       slug: slugify(name),
-      count: flattenGenres(family.substyles || [], lang).length + 1,
+      count: flattenGenres(family.substyles || [], lang).length,
       description: truncate(family.description || '', 96),
     };
   })
