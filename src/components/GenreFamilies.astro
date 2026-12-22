@@ -15,6 +15,7 @@ const labels = lang === 'es'
       heading: 'Explora por familia',
       intro: 'Las familias son el punto de partida del árbol. Cada una agrupa los estilos y subestilos que comparten origen, época o sonido.',
       styles: 'estilos',
+      styleOne: 'estilo',
       all: 'Ver los 300+ géneros de música electrónica',
       hub: '/es/genres/',
     }
@@ -22,6 +23,7 @@ const labels = lang === 'es'
       heading: 'Browse by family',
       intro: 'Families are the starting point of the tree. Each one groups the styles and substyles that share an origin, era or sound.',
       styles: 'styles',
+      styleOne: 'style',
       all: 'Browse all 300+ electronic music genres',
       hub: '/genres/',
     };
@@ -58,7 +60,7 @@ const families = loadGenres(lang)
       <li>
         <a href={`${genreBase}/${family.slug}/`}>
           <span class="family-name">{family.name}</span>
-          <span class="family-count">{family.count} {labels.styles}</span>
+          <span class="family-count">{family.count} {family.count === 1 ? labels.styleOne : labels.styles}</span>
           {family.description && <span class="family-desc">{family.description}</span>}
         </a>
       </li>

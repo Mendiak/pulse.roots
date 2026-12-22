@@ -42,6 +42,7 @@ export const guidesIndex = {
 export const guides = [
   {
     slug: 'electronic-music-history',
+    published: '2026-10-30',
     updated: '2026-10-30',
     en: {
       title: 'Electronic Music History: 1897 to Today | PulseRoots',
@@ -254,6 +255,7 @@ export const guides = [
   },
   {
     slug: 'types-of-electronic-music',
+    published: '2026-11-11',
     updated: '2026-12-22',
     en: {
       title: 'Types of Electronic Music: 15 Families & 300+ Styles | PulseRoots',

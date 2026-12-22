@@ -136,7 +136,7 @@ const jsonLd = JSON.stringify({
           <li>
             <a href={`/pulse.roots/es/genres/${family.slug}/`}>
               <h2>{family.name}</h2>
-              <p class="genres-family-count">{family.count} estilos</p>
+              <p class="genres-family-count">{family.count} {family.count === 1 ? 'estilo' : 'estilos'}</p>
               {family.description && <p class="genres-family-desc">{family.description}</p>}
             </a>
           </li>

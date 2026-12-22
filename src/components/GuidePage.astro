@@ -72,7 +72,7 @@ const jsonLd = JSON.stringify({
       headline: guide.h1,
       description: guide.description,
       inLanguage: lang,
-      datePublished: guide.updated,
+      datePublished: guide.published || guide.updated,
       dateModified: guide.updated,
       author: { '@id': `${SITE}/#person` },
       publisher: { '@id': `${SITE}/#website` },
@@ -89,6 +89,16 @@ const jsonLd = JSON.stringify({
         { '@type': 'ListItem', position: 3, name: guide.h1, item: canonical },
       ],
     },
+    ...(guide.faq?.length ? [{
+      '@type': 'FAQPage',
+      '@id': `${canonical}#faq`,
+      inLanguage: lang,
+      mainEntity: guide.faq.map(item => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    }] : []),
   ],
 });
 ---
