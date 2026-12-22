@@ -12,6 +12,30 @@ const linkAttrs = external ? { target: '_blank', rel: 'noopener noreferrer' } : 
 const title = 'Genre Tree Poster — Digital Download 300 DPI | PulseRoots';
 const description = 'Download the PulseRoots genre tree as a 300 DPI digital poster: every family and style in 50×70 and 61×91 cm, ES and EN.';
 
+const productLd = {
+  "@type": "Product",
+  "@id": `${canonical}#product`,
+  "name": "PulseRoots — Electronic Music Genre Tree Poster (digital download)",
+  "description": "Digital poster of the PulseRoots electronic music genre tree: every family and style in a radial layout. 300 DPI PNG in 50×70 and 61×91 cm plus SVG, in Spanish and English.",
+  "image": [
+    `${SITE}/assets/posters/poster-tree-en.jpg`,
+    `${SITE}/assets/posters/poster-zoom-ramas-en.jpg`,
+    `${SITE}/assets/posters/poster-zoom-estilos-en.jpg`
+  ],
+  "brand": { "@type": "Brand", "name": "PulseRoots" },
+  "category": "Poster",
+  ...(external ? {
+    "offers": {
+      "@type": "Offer",
+      "url": href,
+      "priceCurrency": "USD",
+      "price": "10.00",
+      "availability": "https://schema.org/InStock"
+    }
+  } : {}),
+  "isRelatedTo": { "@id": `${SITE}/#website` }
+};
+
 const jsonLd = JSON.stringify({
   "@context": "https://schema.org",
   "@graph": [
@@ -24,20 +48,7 @@ const jsonLd = JSON.stringify({
       "isPartOf": { "@id": `${SITE}/#website` },
       "inLanguage": "en"
     },
-    {
-      "@type": "Product",
-      "@id": `${canonical}#product`,
-      "name": "PulseRoots — Electronic Music Genre Tree Poster (digital download)",
-      "description": "Digital poster of the PulseRoots electronic music genre tree: every family and style in a radial layout. 300 DPI PNG in 50×70 and 61×91 cm plus SVG, in Spanish and English.",
-      "image": [
-        `${SITE}/assets/posters/poster-tree-en.jpg`,
-        `${SITE}/assets/posters/poster-zoom-ramas-en.jpg`,
-        `${SITE}/assets/posters/poster-zoom-estilos-en.jpg`
-      ],
-      "brand": { "@type": "Brand", "name": "PulseRoots" },
-      "category": "Poster",
-      "isRelatedTo": { "@id": `${SITE}/#website` }
-    },
+    ...(external ? [productLd] : []),
     {
       "@type": "BreadcrumbList",
       "itemListElement": [

@@ -12,6 +12,30 @@ const linkAttrs = external ? { target: '_blank', rel: 'noopener noreferrer' } : 
 const title = 'Póster del árbol de géneros — Descarga digital | PulseRoots';
 const description = 'Descarga el árbol de géneros de PulseRoots en póster digital a 300 DPI: todas las familias y estilos en 50×70 y 61×91 cm, en español e inglés.';
 
+const productLd = {
+  "@type": "Product",
+  "@id": `${canonical}#product`,
+  "name": "PulseRoots — Póster del árbol de géneros de música electrónica (descarga digital)",
+  "description": "Póster digital del árbol de géneros de música electrónica de PulseRoots: todas las familias y estilos en un diseño radial. PNG a 300 DPI en 50×70 y 61×91 cm más SVG, en español e inglés.",
+  "image": [
+    `${SITE}/assets/posters/poster-tree-es.jpg`,
+    `${SITE}/assets/posters/poster-zoom-ramas-es.jpg`,
+    `${SITE}/assets/posters/poster-zoom-estilos-es.jpg`
+  ],
+  "brand": { "@type": "Brand", "name": "PulseRoots" },
+  "category": "Póster",
+  ...(external ? {
+    "offers": {
+      "@type": "Offer",
+      "url": href,
+      "priceCurrency": "USD",
+      "price": "10.00",
+      "availability": "https://schema.org/InStock"
+    }
+  } : {}),
+  "isRelatedTo": { "@id": `${SITE}/#website` }
+};
+
 const jsonLd = JSON.stringify({
   "@context": "https://schema.org",
   "@graph": [
@@ -24,20 +48,7 @@ const jsonLd = JSON.stringify({
       "isPartOf": { "@id": `${SITE}/#website` },
       "inLanguage": "es"
     },
-    {
-      "@type": "Product",
-      "@id": `${canonical}#product`,
-      "name": "PulseRoots — Póster del árbol de géneros de música electrónica (descarga digital)",
-      "description": "Póster digital del árbol de géneros de música electrónica de PulseRoots: todas las familias y estilos en un diseño radial. PNG a 300 DPI en 50×70 y 61×91 cm más SVG, en español e inglés.",
-      "image": [
-        `${SITE}/assets/posters/poster-tree-es.jpg`,
-        `${SITE}/assets/posters/poster-zoom-ramas-es.jpg`,
-        `${SITE}/assets/posters/poster-zoom-estilos-es.jpg`
-      ],
-      "brand": { "@type": "Brand", "name": "PulseRoots" },
-      "category": "Póster",
-      "isRelatedTo": { "@id": `${SITE}/#website` }
-    },
+    ...(external ? [productLd] : []),
     {
       "@type": "BreadcrumbList",
       "itemListElement": [

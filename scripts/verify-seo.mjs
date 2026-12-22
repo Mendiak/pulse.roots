@@ -383,6 +383,15 @@ for (const page of pages) {
     }
     const graphs = data['@graph'] ? data['@graph'] : [data];
     for (const node of graphs) {
+      if (node['@type'] === 'Product') {
+        if (!node.offers && !node.review && !node.aggregateRating) {
+          fail(`${page.url} Product JSON-LD needs offers, review or aggregateRating`);
+        }
+        if (node.offers && (!node.offers.price || !node.offers.priceCurrency)) {
+          fail(`${page.url} Product Offer needs price and priceCurrency`);
+        }
+        continue;
+      }
       if (node['@type'] !== 'BreadcrumbList') continue;
       const items = node.itemListElement || [];
       items.forEach((item, i) => {
