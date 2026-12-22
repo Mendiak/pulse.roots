@@ -25,7 +25,7 @@ const families = loadGenres('en')
   .filter(Boolean)
   .sort((a, b) => a.name.localeCompare(b.name));
 
-const totalStyles = families.reduce((sum, family) => sum + family.count, 0);
+const totalStyles = '300+';
 
 // Same copy feeds the visible FAQ and the FAQPage schema, so they cannot drift.
 const faq = [

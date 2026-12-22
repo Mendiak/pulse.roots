@@ -24,7 +24,7 @@ const families = loadGenres('es')
   .filter(Boolean)
   .sort((a, b) => a.name.localeCompare(b.name, 'es'));
 
-const totalStyles = families.reduce((sum, family) => sum + family.styles.length, 0);
+const totalStyles = 'más de 300';
 
 const jsonLd = JSON.stringify({
   "@context": "https://schema.org",
